@@ -13,6 +13,13 @@ function initials(name) {
   return String(name || "?").split(" ").map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 }
 
+function telHref(phone) {
+  const digits = String(phone || "").replace(/\D/g, "");
+  if (digits.length === 11 && digits.startsWith("1")) return `tel:+${digits}`;
+  if (digits.length === 10) return `tel:+1${digits}`;
+  return `tel:${digits}`;
+}
+
 export default async function AttorneyPage({ params }) {
   const session = await getServerSession(authOptions);
   let attorney = null;
@@ -43,6 +50,11 @@ export default async function AttorneyPage({ params }) {
               <p className="small mt-1" style={{ color: "var(--gold)" }}>
                 {[attorney.city, stateName(attorney.state)].filter(Boolean).join(", ")}
               </p>
+              {attorney.phone && (
+                <p className="profile-phone">
+                  <a href={telHref(attorney.phone)}>{attorney.phone}</a>
+                </p>
+              )}
             </div>
             <div style={{ marginLeft: "auto" }}>
               <FavoriteButton attorneyId={attorney.id} initialFav={fav} />
@@ -60,7 +72,7 @@ export default async function AttorneyPage({ params }) {
             <h2 className="mt-3">Details</h2>
             <dl className="detail-list">
               {attorney.firm && <div><dt>Firm</dt><dd>{attorney.firm}</dd></div>}
-              {attorney.phone && <div><dt>Phone</dt><dd><a href={`tel:${attorney.phone}`}>{attorney.phone}</a></dd></div>}
+              {attorney.phone && <div><dt>Phone</dt><dd><a href={telHref(attorney.phone)}>{attorney.phone}</a></dd></div>}
               {attorney.email && <div><dt>Email</dt><dd><a href={`mailto:${attorney.email}`}>{attorney.email}</a></dd></div>}
               {attorney.website && <div><dt>Website</dt><dd><a href={attorney.website} target="_blank" rel="noreferrer">{attorney.website}</a></dd></div>}
               {attorney.address && <div><dt>Address</dt><dd>{attorney.address}{attorney.city ? `, ${attorney.city}` : ""}, {stateName(attorney.state)}</dd></div>}
@@ -97,7 +109,7 @@ export default async function AttorneyPage({ params }) {
             <div className="side-card">
               <h3>Contact</h3>
               {attorney.phone ? (
-                <a href={`tel:${attorney.phone}`} className="btn btn-solid" style={{ width: "100%", textAlign: "center" }}>Call {attorney.phone}</a>
+                <a href={telHref(attorney.phone)} className="btn btn-solid" style={{ width: "100%", textAlign: "center" }}>Call {attorney.phone}</a>
               ) : <p className="muted small">No phone listed.</p>}
               {attorney.email && <p className="small mt-2"><a href={`mailto:${attorney.email}`}>{attorney.email}</a></p>}
             </div>
