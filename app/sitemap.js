@@ -50,6 +50,8 @@ export default async function sitemap() {
 
     "/blog/what-happens-at-a-deposition",
 
+    "/blog/what-happens-at-an-arraignment",
+
     "/blog/what-happens-if-you-die-without-a-will",
 
     "/blog/what-happens-if-you-ignore-a-court-summons",
