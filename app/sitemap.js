@@ -25,9 +25,18 @@ export default async function sitemap() {
 
     "/blog/attorney-client-privilege-explained",
 
+    "/blog/bicycle-accident-claims",
+    "/blog/birth-injury-claims",
+    "/blog/burn-injury-claims",
+
     "/blog/cannot-afford-attorney-options",
 
+    "/blog/construction-accident-claims",
+
     "/blog/choose-right-type-attorney",
+
+    "/blog/defective-product-claims",
+    "/blog/dog-bite-claims",
 
     "/blog/felony-vs-misdemeanor-whats-the-difference",
 
@@ -42,9 +51,19 @@ export default async function sitemap() {
 
     "/blog/mediation-vs-arbitration",
 
+    "/blog/motorcycle-accident-claims",
+    "/blog/nursing-home-abuse-claims",
+
     "/blog/organise-documents-before-meeting-attorney",
 
+    "/blog/pedestrian-accident-claims",
+
     "/blog/red-flags-choosing-attorney",
+
+    "/blog/slip-and-fall-claims",
+    "/blog/spinal-cord-injury-claims",
+    "/blog/traumatic-brain-injury-claims",
+    "/blog/truck-accident-claims",
 
     "/blog/verify-attorney-license-disciplinary-history",
 
@@ -84,9 +103,13 @@ export default async function sitemap() {
 
     "/blog/what-is-small-claims-court",
 
+    "/blog/what-to-do-after-a-car-accident",
+
     "/blog/what-to-do-if-you-receive-a-subpoena",
 
     "/blog/what-to-expect-first-consultation",
+
+    "/blog/wrongful-death-claims",
 
     "/search",
 
