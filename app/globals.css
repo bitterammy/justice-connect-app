@@ -178,6 +178,9 @@ a:hover { color: var(--gold); }
 .attorney-card h3 { font-size: 1.2rem; margin-bottom: 0.15rem; }
 .attorney-firm { color: var(--muted); font-size: 0.88rem; }
 .attorney-loc { font-size: 0.85rem; color: var(--gold); margin: 0.5rem 0; }
+.attorney-phone { margin: 0.1rem 0 0.2rem; }
+.attorney-phone a { color: var(--gold-light); font-weight: 600; font-size: 1.02rem; letter-spacing: 0.02em; }
+.attorney-phone a:hover { color: var(--gold); }
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.7rem 0; }
 .tag {
   font-size: 0.75rem; letter-spacing: 0.06em; padding: 0.25rem 0.7rem;
@@ -253,6 +256,9 @@ table.data tr:hover td { background: rgba(201, 164, 92, 0.04); }
 
 /* ── Profile / detail ───────────────────────────────────── */
 .profile-hero { background: var(--charcoal-2); border-bottom: 1px solid var(--line); padding: 3rem 0; }
+.profile-phone { margin-top: 0.7rem; }
+.profile-phone a { color: var(--gold-light); font-weight: 600; font-size: 1.3rem; letter-spacing: 0.02em; }
+.profile-phone a:hover { color: var(--gold); }
 .profile-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; }
 .detail-list { margin: 1.2rem 0; }
 .detail-list div { display: flex; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px dashed rgba(246, 241, 230, 0.1); font-size: 0.93rem; }
