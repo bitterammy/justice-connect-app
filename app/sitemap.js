@@ -148,7 +148,7 @@ export default async function sitemap() {
   let attorneyRoutes = [];
   try {
     const { listAttorneys } = await import("@/lib/db");
-    const attorneys = await listAttorneys({ limit: 500, publishedOnly: true });
+    const attorneys = await listAttorneys({ limit: 5000, publishedOnly: true });
 
     attorneyRoutes = attorneys.map((a) => ({
       url: `${BASE}/attorneys/${a.id}`,
