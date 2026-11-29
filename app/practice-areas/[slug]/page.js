@@ -24,7 +24,7 @@ export default async function PracticeAreaPage({ params }) {
   const area = practiceAreaBySlug(params.slug);
   if (!area) notFound();
   let attorneys = [];
-  try { attorneys = await listAttorneys({ practiceArea: area.slug, limit: 12 }); } catch {}
+  try { attorneys = await listAttorneys({ practiceArea: area.slug, limit: 12, sort: "newest" }); } catch {}
 
   return (
     <div className="container section">
