@@ -7,6 +7,13 @@ function initials(name) {
   return String(name || "?").split(" ").map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 }
 
+function telHref(phone) {
+  const digits = String(phone || "").replace(/\D/g, "");
+  if (digits.length === 11 && digits.startsWith("1")) return `tel:+${digits}`;
+  if (digits.length === 10) return `tel:+1${digits}`;
+  return `tel:${digits}`;
+}
+
 export default function AttorneyCard({ attorney }) {
   const areas = (attorney.practiceAreas || []).slice(0, 3).map((slug) => {
     const p = practiceAreaBySlug(slug);
@@ -22,6 +29,11 @@ export default function AttorneyCard({ attorney }) {
           <Stars rating={attorney.rating} count={attorney.reviewCount} />
         </div>
       </div>
+      {attorney.phone && (
+        <div className="attorney-phone">
+          <a href={telHref(attorney.phone)}>{attorney.phone}</a>
+        </div>
+      )}
       <div className="attorney-loc">
         {[attorney.city, stateName(attorney.state)].filter(Boolean).join(", ")}
       </div>
@@ -31,7 +43,7 @@ export default function AttorneyCard({ attorney }) {
       )}
       <div className="attorney-actions">
         <Link href={`/attorneys/${attorney.id}`} className="btn btn-sm">View Profile</Link>
-        {attorney.phone && <a href={`tel:${attorney.phone}`} className="btn btn-sm btn-ghost">Call</a>}
+        {attorney.phone && <a href={telHref(attorney.phone)} className="btn btn-sm btn-ghost">Call</a>}
       </div>
     </div>
   );
