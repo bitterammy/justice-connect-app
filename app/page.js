@@ -3,7 +3,7 @@ import SearchForm from "@/components/SearchForm";
 import AttorneyCard from "@/components/AttorneyCard";
 import EmptyState from "@/components/EmptyState";
 import { PRACTICE_AREAS, STATES } from "@/lib/content";
-import { listAttorneys, listBlogPosts, getSettings } from "@/lib/db";
+import { listAttorneys, listBlogPosts, getSettings, countAttorneys } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
@@ -69,7 +69,7 @@ const jsonLd = {
           name: "How do I find an attorney on Justice Connect?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Use the search at the top of this page to filter by state and practice area. The directory covers all 50 states and 16 practice areas, and you can browse all listings from the Directory section.",
+            text: `Use the search at the top of this page to filter by state and practice area. The directory covers all 50 states and ${PRACTICE_AREAS.length} practice areas, and you can browse all listings from the Directory section.`,
           },
         },
         {
@@ -121,13 +121,19 @@ export default async function Home() {
   let attorneys = [];
   let posts = [];
   let settings = {};
+  let total = 0;
   try {
-    [attorneys, posts, settings] = await Promise.all([
-      listAttorneys({ limit: 6 }),
+    [attorneys, posts, settings, total] = await Promise.all([
+      listAttorneys({ limit: 100 }),
       listBlogPosts({ limit: 3 }),
       getSettings(),
+      countAttorneys(),
     ]);
   } catch { /* db not configured yet */ }
+  // Feature attorneys who show a phone number up front, so visitors can
+  // call straight from the homepage.
+  const withPhone = attorneys.filter((a) => a.phone);
+  const featured = (withPhone.length >= 6 ? withPhone : attorneys).slice(0, 6);
 
   const siteName = settings.site_name || "Justice Connect";
   const tagline = settings.tagline || "Find a USA Attorney You Can Trust";
@@ -145,8 +151,9 @@ export default async function Home() {
           <p className="lead">{tagline}. Search real law firms by state and practice area — free for clients, free for firms to list.</p>
           <SearchForm />
           <div className="hero-stats">
+            {total > 0 && <div className="hero-stat"><b>{total.toLocaleString("en-US")}</b><span>Attorneys Listed</span></div>}
             <div className="hero-stat"><b>50</b><span>States Covered</span></div>
-            <div className="hero-stat"><b>16</b><span>Practice Areas</span></div>
+            <div className="hero-stat"><b>{PRACTICE_AREAS.length}</b><span>Practice Areas</span></div>
             <div className="hero-stat"><b>100%</b><span>Free Listings</span></div>
           </div>
         </div>
@@ -193,7 +200,7 @@ export default async function Home() {
             </div>
             <Link href="/search" className="btn btn-ghost">Browse all</Link>
           </div>
-          {attorneys.length === 0 ? (
+          {featured.length === 0 ? (
             <EmptyState
               title="Attorney listings are coming soon"
               text="Our directory is brand new. Law firms can list themselves for free — listings go live instantly."
@@ -202,7 +209,7 @@ export default async function Home() {
             />
           ) : (
             <div className="card-grid">
-              {attorneys.map((a) => <AttorneyCard key={a.id} attorney={a} />)}
+              {featured.map((a) => <AttorneyCard key={a.id} attorney={a} />)}
             </div>
           )}
         </div>
@@ -258,7 +265,7 @@ export default async function Home() {
           <div className="gold-rule" />
           <div className="card mt-3">
             <h3>How do I find an attorney on Justice Connect?</h3>
-            <p>Use the search at the top of this page to filter by state and practice area. The directory covers all 50 states and 16 practice areas, and you can browse all listings from the Directory section.</p>
+            <p>Use the search at the top of this page to filter by state and practice area. The directory covers all 50 states and {PRACTICE_AREAS.length} practice areas, and you can browse all listings from the Directory section.</p>
           </div>
           <div className="card mt-3">
             <h3>Are there attorneys listed on Justice Connect right now?</h3>
