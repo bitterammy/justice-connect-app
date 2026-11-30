@@ -124,7 +124,7 @@ export default async function Home() {
   let total = 0;
   try {
     [attorneys, posts, settings, total] = await Promise.all([
-      listAttorneys({ limit: 100 }),
+      listAttorneys({ limit: 500 }),
       listBlogPosts({ limit: 3 }),
       getSettings(),
       countAttorneys(),
