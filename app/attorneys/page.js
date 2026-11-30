@@ -1,7 +1,7 @@
 import Link from "next/link";
 import AttorneyCard from "@/components/AttorneyCard";
 import EmptyState from "@/components/EmptyState";
-import { listAttorneys } from "@/lib/db";
+import { listAttorneys, countAttorneys } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
@@ -16,8 +16,10 @@ export const metadata = {
 
 export default async function AttorneysPage() {
   let attorneys = [];
+  let total = 0;
   try {
     attorneys = await listAttorneys({ limit: 500 });
+    total = await countAttorneys();
   } catch { /* db not configured */ }
 
   return (
@@ -28,7 +30,8 @@ export default async function AttorneysPage() {
       <div className="gold-rule" />
       {attorneys.length > 0 && (
         <p className="muted mt-3 mb-2">
-          {attorneys.length} attorney{attorneys.length === 1 ? "" : "s"} listed
+          {total > 0 ? total : attorneys.length} attorney{(total > 0 ? total : attorneys.length) === 1 ? "" : "s"} listed
+          {total > attorneys.length ? <> — showing first {attorneys.length}</> : null}
           {" · "}<Link href="/search">Search by state or practice area →</Link>
         </p>
       )}
