@@ -1,4 +1,5 @@
 import { PRACTICE_AREAS, STATES, stateSlug } from "@/lib/content";
+import { STATIC_GUIDES } from "@/lib/static-guides";
 
 
 const BASE = "https://www.tasdi.foo";
@@ -18,104 +19,21 @@ export default async function sitemap() {
 
     "/blog",
 
-    // Blog guides (static pages under app/blog/<slug>). Every published
-    // guide must be listed here, or Google cannot discover it via the
-    // sitemap — keep this list in step with app/blog. The daily site-pages
-    // routine adds each new guide's slug here as part of publishing it.
-
-    "/blog/attorney-client-privilege-explained",
-
-    "/blog/bicycle-accident-claims",
-    "/blog/birth-injury-claims",
-    "/blog/burn-injury-claims",
-
-    "/blog/cannot-afford-attorney-options",
-
-    "/blog/construction-accident-claims",
-
-    "/blog/choose-right-type-attorney",
-
-    "/blog/defective-product-claims",
-    "/blog/dog-bite-claims",
-
-    "/blog/felony-vs-misdemeanor-whats-the-difference",
-
-    "/blog/how-attorney-fees-work",
-    "/blog/how-to-appeal-a-court-decision",
-
-    "/blog/how-to-file-a-complaint-against-an-attorney",
-
-    "/blog/how-to-respond-to-a-cease-and-desist-letter",
-
-    "/blog/living-will-vs-advance-directive",
-
-    "/blog/mediation-vs-arbitration",
-
-    "/blog/motorcycle-accident-claims",
-    "/blog/nursing-home-abuse-claims",
-
-    "/blog/organise-documents-before-meeting-attorney",
-
-    "/blog/pedestrian-accident-claims",
-
-    "/blog/red-flags-choosing-attorney",
-
-    "/blog/slip-and-fall-claims",
-    "/blog/spinal-cord-injury-claims",
-    "/blog/traumatic-brain-injury-claims",
-    "/blog/truck-accident-claims",
-
-    "/blog/verify-attorney-license-disciplinary-history",
-
-    "/blog/what-happens-at-a-deposition",
-
-    "/blog/what-happens-at-an-arraignment",
-
-    "/blog/what-happens-if-you-die-without-a-will",
-
-    "/blog/what-happens-if-you-ignore-a-court-summons",
-
-    "/blog/what-happens-if-you-lose-a-lawsuit",
-
-    "/blog/what-is-a-class-action-lawsuit",
-
-    "/blog/what-is-a-demand-letter",
-
-    "/blog/what-is-bail-and-how-does-it-work",
-
-    "/blog/what-is-discovery-in-a-lawsuit",
-
-    "/blog/what-is-a-plea-bargain-and-should-you-accept-one",
-
-    "/blog/what-is-a-power-of-attorney-and-when-do-you-need-one",
-
-    "/blog/what-is-a-restraining-order-and-how-to-get-one",
-
-    "/blog/what-is-a-retainer-agreement",
-
-    "/blog/what-is-a-statute-of-limitations",
-
-    "/blog/what-is-a-trust-and-do-you-need-one",
-
-    "/blog/what-is-negligence-and-how-do-you-prove-it",
-
-    "/blog/what-is-probate-and-how-long-does-it-take",
-
-    "/blog/what-is-small-claims-court",
-
-    "/blog/what-to-do-after-a-car-accident",
-
-    "/blog/what-to-do-if-you-receive-a-subpoena",
-
-    "/blog/what-to-expect-first-consultation",
-
-    "/blog/wrongful-death-claims",
+    // Blog guides (static pages under app/blog/<slug>). The list lives in
+    // lib/static-guides.js — the single source of truth shared with the
+    // blog listing page. The daily site-pages routine adds each new
+    // guide's slug, title and date there as part of publishing it, so
+    // Google can discover it via the sitemap and readers can find it
+    // on /blog. Do not hardcode guide slugs here.
+    ...STATIC_GUIDES.map((g) => `/blog/${g.slug}`),
 
     "/search",
 
     "/list-firm",
 
     "/contact",
+
+    "/about",
 
     "/login",
 
