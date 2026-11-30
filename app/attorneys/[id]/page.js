@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   const loc = [attorney.city, stateName(attorney.state)].filter(Boolean).join(", ");
   const areas = (attorney.practiceAreas || []).map((s) => practiceAreaBySlug(s)?.name || s).slice(0, 3);
   const areaText = areas.join(", ");
-  const title = `${attorney.name}${areaText ? ` — ${areaText}` : ""}${loc ? ` in ${loc}` : ""} | Justice Connect`;
+  const title = `${attorney.name}${areaText ? ` — ${areaText}` : ""}${loc ? ` in ${loc}` : ""}`;
   const description = `${attorney.name}${attorney.firm ? ` of ${attorney.firm}` : ""}${areaText ? ` — ${areaText}` : ""}${loc ? ` serving ${loc}` : ""}. ${attorney.phone ? `Call ${attorney.phone}. ` : ""}Real attorney profile with credentials and client reviews on Justice Connect.`;
   return { title, description, openGraph: { title, description } };
 }
