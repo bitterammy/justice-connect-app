@@ -15,6 +15,10 @@ export const metadata = {
   },
   description:
     "Justice Connect is a free USA attorney directory. Search by state and practice area, read guides, and connect with real attorneys — free listings for law firms.",
+  icons: {
+    icon: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
   openGraph: {
     title: "Justice Connect — Find a USA Attorney You Can Trust",
     description:
@@ -29,6 +33,10 @@ export const metadata = {
     description:
       "Free USA attorney directory. Search by state and practice area, read legal guides, and connect with real attorneys.",
   },
+};
+
+export const viewport = {
+  themeColor: "#f6f1e6",
 };
 
 export default async function RootLayout({ children }) {
@@ -53,3 +61,4 @@ export default async function RootLayout({ children }) {
     </html>
   );
 }
+
