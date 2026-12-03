@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import { apiUrl } from "@/lib/api-url";
 
 export default function BlogTable({ posts }) {
   const router = useRouter();
@@ -11,7 +12,7 @@ export default function BlogTable({ posts }) {
   async function remove(id, title) {
     if (!confirm(`Delete "${title}" permanently?`)) return;
     setBusy(id);
-    await fetch(`/api/blog/${id}`, { method: "DELETE" });
+    await fetch(apiUrl(["blog", id]), { method: "DELETE" });
     setBusy(null); router.refresh();
   }
 
@@ -41,3 +42,4 @@ export default function BlogTable({ posts }) {
     </div>
   );
 }
+
