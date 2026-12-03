@@ -3,6 +3,7 @@
 import { useEffect, useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
+import { apiUrl } from "@/lib/api-url";
 
 export const dynamic = "force-dynamic";
 
@@ -18,7 +19,7 @@ function ResetPasswordForm() {
 
   useEffect(() => {
     if (!token) { setValid(false); return; }
-    fetch(`/api/admin/reset-password?token=${encodeURIComponent(token)}`)
+    fetch(apiUrl(["admin", "reset-password"], { token }))
       .then((r) => r.json())
       .then((d) => setValid(!!d.valid))
       .catch(() => setValid(false));
@@ -89,3 +90,4 @@ export default function ResetPasswordPage() {
     </div>
   );
 }
+
