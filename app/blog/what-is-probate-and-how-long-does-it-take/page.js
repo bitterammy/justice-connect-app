@@ -123,29 +123,31 @@ export default function WhatIsProbatePage() {
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Probate law varies by state, and whether an estate needs probate, which procedure applies and how long it takes depend on the law of the state where the person lived and where the property is located. Only a licensed attorney in your state can advise you.</p>
 
-          <p><strong>Short answer:</strong> probate is the court-supervised process of settling a deceased person&#39;s estate — validating the will if there is one, appointing someone to manage the estate, identifying and valuing the assets, paying valid debts and taxes, and distributing what remains to the beneficiaries or heirs. A typical uncontested estate takes about 6 to 18 months.</p>
+          <p><strong>Short answer:</strong> probate is the court-supervised process of settling a deceased person&#39;s estate — validating the will, appointing someone to manage it, paying valid debts and taxes, and distributing what remains. A typical uncontested estate takes about 6 to 18 months and costs 3 to 8% of the estate&#39;s gross value. Simple small estates can close faster and cheaper; contested estates can take years.</p>
 
           <h2>What probate is</h2>
-          <p>Probate is the court-supervised process of settling a deceased person&#39;s estate. When a person dies, their property does not automatically pass to their family. Someone needs legal authority to collect the assets, pay what is owed, and hand the rest to the right people.</p>
-          <p>The person appointed to manage the estate is called an executor when a will names one, and an administrator when there is no will. The court issues a document — letters testamentary or letters of administration — proving that authority. Banks will ask to see it before releasing funds.</p>
-          <p>Probate protects everyone involved. It protects beneficiaries, because the court checks the will is valid; creditors, by giving them a formal way to claim; and the executor, because the court&#39;s final approval is a clear record that they acted properly.</p>
+          <p>Probate is the court-supervised process of settling a deceased person&#39;s estate. When a person dies, their property does not automatically pass to their family: someone needs legal authority to collect the assets, pay what is owed, and hand the rest to the right people. Probate is administered at the state level — there is no federal probate court, and each state has its own rules, timelines, and fee structures.</p>
+          <p>The person appointed to manage the estate is called an executor when a will names one, and an administrator when there is no will. The court issues letters testamentary or letters of administration proving that authority, and banks will ask to see them. Both are fiduciaries, legally required to put the estate&apos;s interests ahead of their own. Probate is also public record: a filed will, the asset inventory, and the beneficiaries and amounts become public — one reason many people choose living trusts.</p>
 
           <h2>When probate is needed — and when it is not</h2>
           <p>Probate is needed when the deceased owned assets in their own name alone — a house, a bank account, or a car titled only in their name. If the estate consists only of assets that pass automatically, such as jointly owned property or accounts with named beneficiaries, probate may not be needed at all.</p>
 
           <h2>The probate process, step by step</h2>
-          <p>Probate follows a similar sequence in most states, although the forms and deadlines differ.</p>
-          <p><strong>1. File a petition with the probate court.</strong> The person named as executor — or a close family member if there is no will — files a petition to open probate. The petition includes the death certificate and the original will.</p>
-          <p><strong>2. Validate the will.</strong> The court examines the will to confirm it is genuine and was properly made — signed, witnessed as the state requires, and made when the person had the mental capacity to do so.</p>
-          <p><strong>3. Appoint the executor or administrator.</strong> Once the will is accepted, the court appoints the executor named in it. If there is no will, the court appoints an administrator, usually a close relative, following the priority order set by state law.</p>
-          <p><strong>4. Notify heirs, beneficiaries and creditors.</strong> The executor must notify the people named in the will, the heirs who would inherit without one, and the creditors. Creditors then have a limited period to file claims, typically 3 to 6 months depending on the state.</p>
-          <p><strong>5. Inventory and value the assets.</strong> The executor must identify everything the deceased owned, have it valued, and file an inventory with the court.</p>
-          <p><strong>6. Pay debts and taxes.</strong> Valid creditor claims are paid from the estate&#39;s funds, in the order of priority set by state law. The executor also files the deceased person&#39;s final income tax return. Debts are paid before anything is distributed.</p>
-          <p><strong>7. Distribute the remaining assets.</strong> Once debts and taxes are settled, the executor distributes what remains according to the will, or according to state intestacy law if there is no will. This can involve transferring titles and selling assets that cannot easily be divided, such as a house.</p>
-          <p><strong>8. Close the estate.</strong> Finally, the executor files a final account with the court, showing everything that came in, was paid out, and was distributed. If the court approves it, the estate is closed and the executor is discharged.</p>
+          <p>Probate follows a similar sequence in most states, although the forms and deadlines differ. The order matters: executors who distribute assets before paying creditors can face personal financial liability.</p>
+          <table>
+            <tr><th>Step</th><th>What happens</th></tr>
+            <tr><td>1. File a petition</td><td>Open probate in the county where the deceased lived, with the death certificate and the original will.</td></tr>
+            <tr><td>2. Validate the will</td><td>The court confirms the will is genuine and was properly made — signed, witnessed, and made with mental capacity.</td></tr>
+            <tr><td>3. Appoint the executor</td><td>The court appoints the executor named in the will, or an administrator if there is no will. Many courts also require a surety bond.</td></tr>
+            <tr><td>4. Notify heirs and creditors</td><td>Direct notice to known creditors plus a published newspaper notice. Creditors typically have 3 to 6 months to claim.</td></tr>
+            <tr><td>5. Inventory the assets</td><td>Identify and value everything the deceased owned, file the inventory, and open a dedicated estate bank account.</td></tr>
+            <tr><td>6. Pay debts and taxes</td><td>Pay valid creditor claims in the state&apos;s priority order and file the final income tax return. Debts come before distribution.</td></tr>
+            <tr><td>7. Distribute the assets</td><td>Distribute what remains under the will or intestacy law. Get signed receipts.</td></tr>
+            <tr><td>8. Close the estate</td><td>File a final account. Once approved, the estate is closed and the executor is discharged. Keep records for at least 7 years.</td></tr>
+          </table>
 
           <h2>How long does probate take?</h2>
-          <p>The timeline depends on the size and complexity of the estate, whether anyone contests it, and the court&#39;s workload.</p>
+          <p>The timeline depends on the size and complexity of the estate, whether anyone contests it, and the court&apos;s workload.</p>
           <table>
             <tr><th>Stage</th><th>Typical time</th><th>What can slow it down</th></tr>
             <tr><td>Opening probate; appointing executor</td><td>1 to 2 months</td><td>Court delays</td></tr>
@@ -155,32 +157,57 @@ export default function WhatIsProbatePage() {
             <tr><td>Distribution and closing</td><td>1 to 3 months</td><td>Family disputes</td></tr>
           </table>
           <p>Taken together, the stages give the familiar overall picture: a typical uncontested estate takes about 6 to 18 months from filing to closing. Simple small estates can close in as little as 4 to 6 months in some states. A commonly cited expectation is roughly 18 months, but that is an expectation, not a promise. Complex or contested estates can take two years or more.</p>
-          <p>The creditor claim period is the single biggest reason probate cannot be rushed. Creditors typically have 3 to 6 months to make a claim, depending on the state, so the estate cannot be safely closed before that period ends.</p>
+          <table>
+            <tr><th>State</th><th>Average timeline</th><th>Small-estate threshold</th></tr>
+            <tr><td>California</td><td>12 to 18 months</td><td>$184,500</td></tr>
+            <tr><td>Texas</td><td>6 to 9 months</td><td>$75,000</td></tr>
+            <tr><td>Florida</td><td>9 to 12 months</td><td>$75,000</td></tr>
+            <tr><td>New York</td><td>12 to 24 months</td><td>$50,000</td></tr>
+            <tr><td>Illinois</td><td>9 to 15 months</td><td>$100,000</td></tr>
+            <tr><td>Georgia</td><td>6 to 9 months</td><td>$10,000</td></tr>
+          </table>
 
           <h2>What makes probate take longer</h2>
-          <p><strong>Disputes.</strong> A contested will, a disagreement among beneficiaries, or a challenge to the executor&#39;s decisions can turn a straightforward estate into a long court case. Even a single objection can add many months.</p>
-          <p><strong>Debts and claims.</strong> If the estate has more debts than expected, or if a creditor files a claim the executor disputes, the estate cannot close until the claim is resolved.</p>
-          <p><strong>Property that is hard to sell or divide.</strong> A house that needs repairs before it can be sold, a family business with no obvious buyer, or property in more than one state — each adds time. Property in another state usually requires a second proceeding there.</p>
-          <p><strong>Missing information and court backlogs.</strong> An executor who cannot find the will, does not know where the accounts are, or cannot locate the heirs will lose months to searching. Court backlogs add delay too.</p>
+          <p><strong>Disputes.</strong> A contested will, a disagreement among beneficiaries, or a challenge to the executor&apos;s decisions can turn a straightforward estate into a long court case. Will contests are covered below.</p>
+          <p><strong>Debts and claims.</strong> If the estate has more debts than expected, or a creditor files a disputed claim, the estate cannot close until the claim is resolved.</p>
+          <p><strong>Hard-to-sell property.</strong> A house needing repairs, a family business with no buyer, or property in another state — each adds time. Out-of-state real estate usually requires a separate ancillary probate proceeding there.</p>
+          <p><strong>Missing information and court backlogs.</strong> An executor who cannot find the will, the accounts, or the heirs loses months to searching, and busy city courts often take longer than rural ones.</p>
+
+          <h2>Will contests: the biggest timeline wildcard</h2>
+          <p>A will contest is the single biggest wildcard in the probate timeline. Someone who believes the will is invalid can challenge it for lack of mental capacity, undue influence, fraud, or improper execution. These challenges are essentially lawsuits within the probate case and can add 12 months or more. Most settle before trial, but the delay hits even when a settlement comes quickly. The filing window is typically limited — missing it usually bars the challenge entirely.</p>
+          
 
           <h2>Probate without a will: dying intestate</h2>
-          <p>When a person dies without a valid will, they have died intestate, and the estate is settled under the state&#39;s intestacy law. The court appoints an administrator, usually a close relative, who performs the same tasks an executor would.</p>
-          <p>The difference is who receives what. Without a will, the state decides: typically the surviving spouse and children first, then parents, then siblings, then more distant relatives, in proportions fixed by the state. The result may not match what the person would have wanted — a long-term partner who was never married to the deceased, for example, usually receives nothing. Because the state decides the distribution, intestate estates typically take longer than comparable estates with a will.</p>
+          <p>When a person dies without a valid will, they have died intestate, and the estate is settled under the state&apos;s intestacy law. The court appoints an administrator, usually a close relative, and the state decides who receives what — typically the surviving spouse and children first. A long-term partner who was never married to the deceased usually receives nothing, and intestate estates typically take longer than estates with a will.</p>
 
           <h2>Small estates and simplified procedures</h2>
-          <p>Many states offer a simplified or summary probate procedure for small estates, designed to let modest estates be settled without the full court process. Each state sets its own value threshold below which it is available, and the threshold varies from state to state, so no single figure applies everywhere. Some states allow the heirs to collect the assets with a sworn affidavit. But it applies only below the state threshold and when there is no dispute among the heirs.</p>
+          <p>Many states offer a simplified procedure for small estates. In 42 states, estates below a dollar threshold can bypass formal probate using a small estate affidavit — a sworn statement presented to whoever holds the property. Thresholds range from $10,000 in Georgia to $184,500 in California. In addition, 18 states have adopted all or part of the Uniform Probate Code, allowing informal probate if no one contests the will.</p>
 
           <h2>What assets skip probate</h2>
-          <p>Not everything a person owns goes through probate. Jointly owned property — a house or bank account held jointly with a right of survivorship — passes automatically to the surviving owner. Accounts with named beneficiaries, such as life insurance policies and retirement accounts like an IRA or a 401(k), pay directly to the named beneficiary — but only if the designation is up to date. Assets held in a living trust are owned by the trust, not by the person, so they pass to the named beneficiaries without going through probate. And payable-on-death and transfer-on-death accounts let a named person claim the asset by presenting a death certificate, bypassing probate entirely.</p>
-          <p>Because these assets pass outside probate, a person whose wealth is mostly held in this way may leave very little for the probate court to deal with. But the will has no power over these assets: a life insurance policy with an ex-spouse still named as beneficiary will pay that person, whatever the will says. Keeping beneficiary designations in line with the will matters.</p>
+          <p>Not everything a person owns goes through probate. Jointly owned property passes automatically to the surviving owner, and accounts with named beneficiaries pay directly to the beneficiary if the designation is up to date. Assets in a living trust pass without probate, and payable-on-death and transfer-on-death accounts let a named person claim the asset with a death certificate. Transfer-on-death deeds for real property are available in 31 states. But the will has no power over these assets: a life insurance policy with an ex-spouse still named as beneficiary will pay that person, whatever the will says.</p>
 
           <h2>How much does probate cost?</h2>
-          <p>Probate costs vary by state and by the size and complexity of the estate, and there is no single figure that applies everywhere. The costs typically include court filing fees, the executor&#39;s fee, attorney fees, and valuation costs. Some states set fees by statute as a percentage of the estate&#39;s value; in others, fees must simply be reasonable, and the court approves them. Because the rules differ so much, this guide quotes no specific fee amount or percentage for any state.</p>
-          <p>The cost tends to rise with the size and complexity of the estate: a small estate with a valid will and cooperative beneficiaries will cost far less than a large estate with property in several states or a contested will. Attorney fees are usually the largest single cost, and in many states they are paid from the estate itself rather than by the family. Our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right lawyer for an estate matter, and our guide to <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link> explains what that first meeting looks like. Filing deadlines vary by state too, and our guide to <Link href="/blog/what-is-a-statute-of-limitations">the statute of limitations</Link> explains why deadlines differ.</p>
+          <p>Probate typically costs 3 to 8% of the estate&apos;s gross value. Attorney fees are typically 2 to 4% of estate value, with hourly rates typically between $150 and $500; total attorney fees of $3,000 to $10,000 are common for a moderately complex estate. Court filing fees run $150 to $1,000 or more, and executor compensation is typically 2 to 4%.</p>
+          <p>California illustrates how statutory fees work: 4% on the first $100,000, 3% on the next $100,000, and 2% on the next $800,000. For a $500,000 estate, statutory attorney fees alone reach $13,000 ($4,000 + $3,000 + $6,000) before court fees, executor compensation, or appraisal costs. Arkansas, California, Florida, Iowa, Missouri, and Wyoming allow percentage fees in this way.</p>
+          <p>One detail catches people off guard: in statutory-percentage states, both the attorney and the executor can each collect the full percentage, effectively doubling the fee-related cost. And percentage fees are calculated on the gross estate — a house worth $500,000 with a $400,000 mortgage counts as a $500,000 asset. Our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right lawyer for an estate matter.</p>
+
+          <h2>Surety bonds</h2>
+          <p>Many courts require the personal representative to post a surety bond before receiving authority to act — an insurance policy protecting beneficiaries and creditors if the representative mishandles estate funds. The premium is often 0.5% to 1% of the bond amount annually, paid from estate funds. A will can waive the bond, and courts sometimes waive it for small estates.</p>
+
+          <h2>Executor personal liability</h2>
+          <p>Serving as executor is real work, and the fiduciary duty is not abstract. A court that finds an executor failed in their duties can halt or reverse their actions, order them to personally compensate the estate, or remove them. Unreasonable fees, lending estate money to yourself, or mixing estate funds with personal accounts is a breach, and outright theft or fraud can bring criminal charges. The surety bond provides funds to make the estate whole.</p>
+          <p>Distributing assets before the creditor period expires is the leading cause of executor personal liability. Other triggers are missing notification deadlines, commingling funds, and failing to file tax returns. Beneficiaries can petition the court to compel an accounting, suspend the executor&apos;s authority, or request removal — unreasonable delay or sloppy recordkeeping can be enough.</p>
+
+          <h2>Tax obligations during probate</h2>
+          <p>The personal representative has three distinct tax obligations. First, the final income tax return: Form 1040 covers income from January 1 through the date of death, typically due by April 15 of the following year; Form 1310 claims any refund if the representative was not court-appointed.</p>
+          <p>Second, estate income tax: the estate is a separate taxpaying entity. If its assets generate more than $600 in gross income during administration, the representative must file Form 1041, and the estate needs its own tax identification number (EIN) from the IRS.</p>
+          <p>Third, federal estate tax: Form 706 applies only above the basic exclusion — $15,000,000 per person for decedents dying in 2026, up from about $13.99 million in 2025. It is due nine months after death, with an automatic six-month extension, and married couples can double the exemption through &quot;portability&quot;. Most estates never owe federal estate tax, but 13 states impose their own estate or inheritance taxes at much lower thresholds.</p>
+
+          <h2>Digital assets in probate</h2>
+          <p>Cryptocurrency, online accounts, email, social media, and cloud files are all assets that may need addressing during probate — and they are often invisible, with no paper trail. Most states have adopted some version of the Revised Uniform Fiduciary Access to Digital Assets Act (RUFADAA), giving executors legal authority over a deceased person&apos;s digital property. But custodians need not share passwords or decrypt devices, so keep a secure list of digital accounts where an executor can find it.</p>
 
           <h2>How people avoid probate</h2>
-          <p>Many people plan their affairs so that little or nothing needs to go through probate, usually to save their family time and cost and to keep the estate private — probate records are public. The main methods are the ones described above: owning property jointly with a right of survivorship, naming beneficiaries on life insurance and retirement accounts, using payable-on-death and transfer-on-death designations, and placing assets in a living trust. A living trust is the most complete method, because it can cover almost any asset — but assets must actually be transferred into it, and a trust that is never funded does nothing.</p>
-          <p>None of these methods is right for everyone: probate provides court supervision that protects beneficiaries, and the right approach depends on the assets, the family situation, and the law of the state. An estate planning attorney can explain which combination fits a particular situation, and our guide to <Link href="/blog/what-is-a-power-of-attorney-and-when-do-you-need-one">what a power of attorney is and when you need one</Link> covers another document that forms part of the same planning.</p>
+          <p>Many people plan their affairs so that little or nothing needs to go through probate, usually to save time and cost and to keep the estate private. The main methods are joint ownership, beneficiary designations, payable-on-death and transfer-on-death designations, and living trusts. A living trust is the most complete method — but assets must actually be transferred into it. Probate provides court supervision that protects beneficiaries, so the right approach depends on the assets, the family, and the state. Our guide to <Link href="/blog/what-is-a-power-of-attorney-and-when-do-you-need-one">what a power of attorney is and when you need one</Link> covers another document in the same planning.</p>
 
           <h2>Frequently asked questions</h2>
           <h3>How long does probate take?</h3>
@@ -196,15 +223,16 @@ export default function WhatIsProbatePage() {
 
           <h2>Quick checklist</h2>
           <ul>
-            <li>Have you found the will, if there is one, and the death certificate?</li>
-            <li>Have you checked whether the estate needs probate?</li>
-            <li>Have you identified who should file the petition?</li>
-            <li>Have you organised a list of all the assets, accounts, policies and debts?</li>
-            <li>Have you noted your state&#39;s deadlines, including the creditor claim period?</li>
-            <li>Have you checked whether a simplified procedure for small estates is available?</li>
-            <li>Have you spoken to a licensed attorney in your state before distributing anything?</li>
+            <li>Will and death certificate found?</li>
+            <li>Checked whether the estate needs probate?</li>
+            <li>Identified who should file the petition?</li>
+            <li>Listed all assets, accounts, policies and debts?</li>
+            <li>Noted your state&apos;s deadlines, including the creditor claim period?</li>
+            <li>Checked for a simplified small-estate procedure?</li>
+            <li>Budgeted for the 3 to 8% typical cost?</li>
+            <li>Spoken to a licensed attorney before distributing anything?</li>
           </ul>
-          <p>Probate is a process, not a single event: a sequence of steps, each done in the right order, under the court&#39;s supervision, and on the law&#39;s timetable. If you are settling an estate, start by finding the will and listing the assets, and get advice from a licensed attorney early. If you need help finding one, our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right lawyer, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
+          <p>Probate is a process, not a single event: steps done in the right order, under the court&apos;s supervision, and on the law&apos;s timetable. Start by finding the will and listing the assets, and get advice from a licensed attorney early. Our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
           <h2 className="mt-0">Sources</h2>
