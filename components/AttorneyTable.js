@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { stateName } from "@/lib/content";
+import { apiUrl } from "@/lib/api-url";
 
 export default function AttorneyTable({ attorneys }) {
   const router = useRouter();
@@ -11,7 +12,7 @@ export default function AttorneyTable({ attorneys }) {
 
   async function patch(id, data) {
     setBusy(id);
-    await fetch(`/api/attorneys/${id}`, {
+    await fetch(apiUrl(["attorneys", id]), {
       method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data),
     });
     setBusy(null); router.refresh();
@@ -20,7 +21,7 @@ export default function AttorneyTable({ attorneys }) {
   async function remove(id, name) {
     if (!confirm(`Delete "${name}" permanently?`)) return;
     setBusy(id);
-    await fetch(`/api/attorneys/${id}`, { method: "DELETE" });
+    await fetch(apiUrl(["attorneys", id]), { method: "DELETE" });
     setBusy(null); router.refresh();
   }
 
@@ -57,3 +58,4 @@ export default function AttorneyTable({ attorneys }) {
     </div>
   );
 }
+
