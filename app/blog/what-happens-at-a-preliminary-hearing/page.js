@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-happens-at-a-preliminary-hearing",
   },
+  openGraph: {
+    title: "What Happens at a Preliminary Hearing?",
+    description: "A preliminary hearing is an early court check on a criminal charge. Learn what happens, what the judge decides, and how it differs from a trial.",
+    url: "https://www.tasdi.foo/blog/what-happens-at-a-preliminary-hearing",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Happens at a Preliminary Hearing?",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-happens-at-a-preliminary-hearing"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a preliminary hearing in simple terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A preliminary hearing is an early court proceeding where a judge decides whether there is enough evidence — probable cause — to send a criminal case to trial. It does not decide guilt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a preliminary hearing take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most preliminary hearings take an hour or two, because the prosecution usually calls only one or a few witnesses. A complex case with several witnesses can take longer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to attend a preliminary hearing if I am the defendant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in most cases the defendant is expected to attend, and the hearing cannot normally go ahead without them unless they have waived it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a case be dismissed at a preliminary hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. If the judge finds that the prosecution has not shown probable cause, the complaint is dismissed and the defendant is discharged. In federal court this is the result under Rule 5.1(f)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a preliminary hearing and a grand jury?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both test whether there is probable cause to charge someone, but a preliminary hearing is a public proceeding before a judge where the defence is present and can cross-examine witnesses. A grand jury is a secret proceeding before a panel of citizens where only the prosecutor presents evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I waive my preliminary hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That depends on the facts of your case and the strength of the prosecution's evidence. Waiving can be sound strategy when the hearing would reveal nothing useful Decide with a licensed attorney, not on your own."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Happens at a Preliminary Hearing?",
+          "item": "https://www.tasdi.foo/blog/what-happens-at-a-preliminary-hearing"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatHappensAtAPreliminaryHearingPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Happens at a Preliminary Hearing?</h1>
-        <p className="small muted mb-3">2 December 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-12-02">2 December 2026</time> · Last updated 2 December 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Preliminary hearing rules vary by state and between state and federal courts. For advice about your own situation, speak to a licensed attorney.</p>
@@ -29,7 +139,7 @@ export default function WhatHappensAtAPreliminaryHearingPage() {
           <p>A preliminary hearing — sometimes called a preliminary examination or a probable cause hearing — is a court proceeding held early in a criminal case. Its purpose is narrow: a judge decides whether there is probable cause to believe that a crime was committed and that the defendant committed it. If the judge finds probable cause, the case proceeds toward trial. If not, the charge is dismissed, at least for now.</p>
 
           <h2>Why does the preliminary hearing exist?</h2>
-          <p>The preliminary hearing exists because the American legal system does not let the government take a person to trial on a serious charge without first showing a judge that there is a real basis for the charge. The idea has a constitutional root: the Supreme Court held in Gerstein v. Pugh, 420 U.S. 103 (1975), that the Fourth Amendment requires a neutral judge to make a prompt determination of probable cause after a warrantless arrest.</p>
+          <p>The preliminary hearing exists because the American legal system does not let the government take a person to trial on a serious charge without first showing a judge that there is a real basis for the charge. The idea has a constitutional root: the Supreme Court held in <a href="https://www.law.cornell.edu/supremecourt/text/420/103" target="_blank" rel="noreferrer">Gerstein v. Pugh</a>, 420 U.S. 103 (1975), that the <a href="https://www.law.cornell.edu/constitution/fourth_amendment" target="_blank" rel="noreferrer">Fourth Amendment</a> requires a neutral judge to make a prompt determination of probable cause after a warrantless arrest.</p>
 
           <h2>Where does a preliminary hearing fit in the criminal case timeline?</h2>
           <p>A criminal case moves through a series of steps, and the preliminary hearing comes early. The usual order is: arrest, then an initial appearance before a judge, then the preliminary hearing, then arraignment, then trial or a negotiated resolution. Our guide to <Link href="/blog/what-is-bail-and-how-does-it-work">what bail is and how it works</Link> explains that step. After it, if probable cause is found, the case moves to arraignment, where the defendant formally enters a plea. Our guide to <Link href="/blog/what-happens-at-an-arraignment">what happens at an arraignment</Link> explains that stage. See our guide to <Link href="/blog/what-is-a-plea-bargain-and-should-you-accept-one">plea bargains and whether you should accept one</Link>.</p>
@@ -38,7 +148,7 @@ export default function WhatHappensAtAPreliminaryHearingPage() {
           <p>The judge at a preliminary hearing is deciding one question: is there probable cause to believe that a crime was committed and that the defendant committed it? Probable cause is a low standard. It does not mean the judge believes the defendant is guilty, and it does not mean the judge thinks the prosecution would win at trial. It means there is enough evidence for a reasonable person to believe the charge has a factual basis.</p>
 
           <h2>What does the federal law require?</h2>
-          <p>In federal court, the preliminary hearing is governed by Federal Rule of Criminal Procedure 5.1. Under that rule, a defendant charged with a federal offence is entitled to a preliminary hearing unless they waive it, the government has already obtained a grand jury indictment, or the charge is a petty offence. The rule sets deadlines: the hearing must be held within 14 days of the initial appearance if the defendant is in custody, and within 21 days if the defendant has been released. Rule 5.1 also requires the hearing to be recorded, and it gives the defendant the right to cross-examine the government&apos;s witnesses, to introduce evidence, and to be present.</p>
+          <p>In federal court, the preliminary hearing is governed by <a href="https://www.law.cornell.edu/rules/frcrmp/rule_5.1" target="_blank" rel="noreferrer">Federal Rule of Criminal Procedure 5.1</a>. Under that rule, a defendant charged with a federal offence is entitled to a preliminary hearing unless they waive it, the government has already obtained a grand jury indictment, or the charge is a petty offence. The rule sets deadlines: the hearing must be held within 14 days of the initial appearance if the defendant is in custody, and within 21 days if the defendant has been released. Rule 5.1 also requires the hearing to be recorded, and it gives the defendant the right to cross-examine the government&apos;s witnesses, to introduce evidence, and to be present.</p>
 
           <h2>What happens at a preliminary hearing, step by step?</h2>
           <p>Although the details vary by court, most preliminary hearings follow a similar pattern. Then the prosecution presents its evidence. In many hearings, the prosecution calls a single witness — usually the arresting officer or the lead detective — who describes the investigation, the evidence collected, and what witnesses told the police. Next, the defence cross-examines the prosecution&apos;s witnesses. Finally, each side makes a short argument, and the judge rules.</p>
@@ -97,9 +207,18 @@ export default function WhatHappensAtAPreliminaryHearingPage() {
           <p>A preliminary hearing is a modest proceeding with an important job. It is not a trial, and it does not decide whether anyone is guilty. If a preliminary hearing is part of your own case, speak to a licensed attorney before you act.</p>
 
           <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+            <h2 className="mt-0">Sources</h2>
+            <ul>
+              <li><a href="https://www.law.cornell.edu/rules/frcrmp/rule_5.1" target="_blank" rel="noreferrer">Rule 5.1. Preliminary Hearing — Cornell LII</a></li>
+              <li><a href="https://www.law.cornell.edu/supremecourt/text/420/103" target="_blank" rel="noreferrer">Gerstein v. Pugh, 420 U.S. 103 — Cornell LII</a></li>
+              <li><a href="https://www.law.cornell.edu/constitution/fourth_amendment" target="_blank" rel="noreferrer">Fourth Amendment — Cornell LII</a></li>
+            </ul>
+          </div>
+          <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
             <h2 className="mt-0">Need legal help?</h2>
             <p>If you are facing a criminal charge, have been called as a witness, or are deciding whether to waive a preliminary hearing, speak to a licensed attorney in your state before you take your next step.</p>
             <p><Link href="/attorneys">Browse attorneys</Link> or <Link href="/blog">read more guides</Link>.</p>
+            <p><Link href="/search?practiceArea=criminal-defense">Find a criminal defense attorney →</Link></p>
           </div>
         </div>
       </div>

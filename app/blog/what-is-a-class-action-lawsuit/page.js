@@ -3,20 +3,154 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is a Class Action Lawsuit — and Should You Join One?",
   description:
-    "What is a class action lawsuit, how one works, what it costs to join, and how to decide whether to stay in or opt out. General information, not legal advice.",
+    "What is a class action lawsuit, how one works, what it costs to join, and how to decide whether to stay in or opt out. General information, not legal",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-class-action-lawsuit",
   },
+  openGraph: {
+    title: "What Is a Class Action Lawsuit — and Should You Join One?",
+    description: "What is a class action lawsuit, how one works, what it costs to join, and how to decide whether to stay in or opt out. General information, not legal",
+    url: "https://www.tasdi.foo/blog/what-is-a-class-action-lawsuit",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Class Action Lawsuit — and Should You Join One?",
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-11-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-class-action-lawsuit"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I have to do anything to join a class action?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most cases for money damages, no. You are in the class automatically if you meet the definition set out in the notice, and you only need to act if you want to opt out, object, or file a claim form. In some cases — particularly certain employment claims — you must opt in by returning a form. The notice will say which system applies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will joining a class action cost me anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Normally nothing upfront. The lawyers are paid from any settlement or judgment, and only if the case succeeds. Their fees must be approved by the court. You should never be asked to pay a fee to join a class action; if you are, it is almost certainly a scam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a class action take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It varies widely. A straightforward case may settle within a year or two; a large or heavily contested case can take several years, particularly if certification is disputed or if the settlement is appealed. Distribution of any recovery can add further months after the case itself is resolved. You should not expect a quick payment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the class action loses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the case is dismissed or the defendant wins at trial, the class members receive nothing, and they cannot sue again over the same harm. Class members do not owe the lawyers anything if the case loses. If you opted out before the deadline, you keep your right to bring your own claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I be in a class action and also sue on my own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not over the same harm. If you stay in the class, the result binds you and you give up the right to sue separately about the same conduct. If you want to pursue your own claim, you must opt out by the deadline in the notice. You can still bring a different claim against the same defendant about unrelated conduct."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if I am part of a class action?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You will usually be told by notice, sent by post or email to the address the defendant has for you. If you think you may be a member but have not received a notice, you can search for the case name or the settlement administrator online, or check the court where the case was filed. The notice is sent to the addresses the defendant holds, so if you have moved or changed email addresses, it may not reach you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I miss the deadline to file a claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A late claim is usually rejected, and there is generally no second chance. The deadlines in the notice are strict. If you believe you missed a deadline for a good reason, you can contact the settlement administrator, but extensions are rare and are granted at the court's discretion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are class action settlements taxable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the nature of the recovery and on your individual tax situation, and the tax treatment of a settlement can be complicated. A payment that compensates you for a physical injury is generally treated differently from a payment that refunds a purchase price or compensates for lost wages. This guide cannot advise you on tax, and you should speak to a tax professional or an attorney about the treatment of any payment you receive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find an attorney if I want advice about a class action?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can search for an attorney near you on Justice Connect, and our guide to how attorney fees work explains the fee arrangements you may be offered, including contingency fees for individual claims."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Class Action Lawsuit — and Should You Join One?",
+          "item": "https://www.tasdi.foo/blog/what-is-a-class-action-lawsuit"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsAClassActionLawsuitPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Class Action Lawsuit — and Should You Join One?</h1>
-        <p className="small muted mb-3">22 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-22">22 November 2026</time> · Last updated 22 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Class action law is complex and varies by state and by court. Only a licensed attorney can advise you about your own situation.</p>
@@ -27,7 +161,7 @@ export default function WhatIsAClassActionLawsuitPage() {
 
           <h2>What is a class action, in plain language?</h2>
           <p>A class action is a lawsuit in which one person, or a small number of people, sues on behalf of a larger group — the "class" — of people harmed in the same way by the same defendant. The people who file the case are called the class representatives, or lead plaintiffs. The rest of the group are class members. Class members usually do not hire their own lawyers, do not attend court, and do not make the strategic decisions. The lead plaintiffs and the lawyers representing the class do that work, and the court supervises them throughout.</p>
-          <p>The central bargain is this: in exchange for letting others run the case, class members share in whatever it produces, whether a settlement or a judgment after trial. And the result binds the whole class. If the case settles or is decided, a class member who stayed in cannot then sue the same defendant over the same harm a second time. That binding effect is why the court takes such care at the start to decide whether the group is really suited to being treated as one, and why the court must approve any settlement before it can take effect. Class actions are most common in the federal courts, where they are governed by Federal Rule of Civil Procedure 23, usually shortened to "Rule 23". Most states have their own class action rules that follow a similar pattern.</p>
+          <p>The central bargain is this: in exchange for letting others run the case, class members share in whatever it produces, whether a settlement or a judgment after trial. And the result binds the whole class. If the case settles or is decided, a class member who stayed in cannot then sue the same defendant over the same harm a second time. That binding effect is why the court takes such care at the start to decide whether the group is really suited to being treated as one, and why the court must approve any settlement before it can take effect. Class actions are most common in the federal courts, where they are governed by <a href="https://www.law.cornell.edu/rules/frcp/rule_23" target="_blank" rel="noreferrer">Federal Rule of Civil Procedure 23</a>, usually shortened to "Rule 23". Most states have their own class action rules that follow a similar pattern.</p>
 
           <h2>How does a class action work, step by step?</h2>
           <p>A class action moves through stages that differ from an ordinary lawsuit, because the court must first decide whether the case can proceed as a group claim at all.</p>
@@ -50,7 +184,7 @@ export default function WhatIsAClassActionLawsuitPage() {
           <h3>6. Distribution of any recovery</h3>
           <p>If the case produces money, it is distributed to class members under a plan the court approves. The plan may pay members automatically, based on the defendant's records, or require members to submit a claim form with proof of purchase or membership. The court also decides the lawyers' fees and any payment to the class representatives for their time, and those amounts come out of the fund. Distribution can take months, and sometimes more than a year, after the settlement is approved.</p>
 
-          <h2>The four certification requirements under Rule 23(a)</h2>
+          <h2>The four certification requirements under <a href="https://www.law.cornell.edu/rules/frcp/rule_23" target="_blank" rel="noreferrer">Rule 23(a)</a></h2>
           <p>Before a federal court will certify a class, the plaintiffs must show that four conditions are met, set out in Rule 23(a).</p>
           <table>
             <tr><th>Requirement</th><th>Plain-language meaning</th><th>Why it matters</th></tr>
@@ -63,7 +197,7 @@ export default function WhatIsAClassActionLawsuitPage() {
           <p><strong>Commonality</strong> asks whether at least one question is common to the class and capable of being answered once, for the whole group, in a way that resolves an issue central to each member's claim. "Did the defendant use the same misleading statement in its advertising to every buyer?" can satisfy commonality. A question each member would answer differently, such as "did each buyer rely on that statement?", often cannot — and is a common reason certification fails.</p>
           <p><strong>Typicality</strong> focuses on the representatives: their claims must come from the same event or course of conduct as the other members' claims, and rest on the same legal theory. They need not have suffered exactly the same loss, but their claim must be of the same kind. If a representative's situation is unusual — for example, they face a defence that does not apply to the rest of the class — the court may doubt whether they can fairly represent the group.</p>
           <p><strong>Adequacy of representation</strong> covers both the representatives and the lawyers. The court asks whether the representatives have any interest that conflicts with the class, and whether the lawyers are qualified and experienced enough to handle a case of this size. This is the court's main protection for absent class members — the people who never appear in court yet are bound by the result.</p>
-          <p>Beyond these four, the plaintiffs must also fit the case into one of the categories in Rule 23(b). The most common is the category for money-damages cases, which requires the court to find that the questions common to the class predominate over questions affecting individual members, and that a class action is superior to other ways of resolving the dispute. That is the requirement that most often decides certification: even if a group shares some common questions, the court may refuse certification if each member's case would still turn on individual facts — different contracts, different injuries, different reliance — that would overwhelm the common ones.</p>
+          <p>Beyond these four, the plaintiffs must also fit the case into one of the categories in <a href="https://www.law.cornell.edu/rules/frcp/rule_23" target="_blank" rel="noreferrer">Rule 23(b)</a>. The most common is the category for money-damages cases, which requires the court to find that the questions common to the class predominate over questions affecting individual members, and that a class action is superior to other ways of resolving the dispute. That is the requirement that most often decides certification: even if a group shares some common questions, the court may refuse certification if each member's case would still turn on individual facts — different contracts, different injuries, different reliance — that would overwhelm the common ones.</p>
 
           <h2>Common types of class action</h2>
           <p><strong>Consumer protection.</strong> Claims that a company misled consumers, charged hidden fees, or sold a product that did not do what was promised — a misleading advertisement, a charge that appeared on bills without clear disclosure, or a product that failed to meet its advertised specifications. Our guide to <Link href="/blog/what-is-a-demand-letter">what a demand letter is</Link> explains a lower-cost step an individual consumer can take before any lawsuit is filed.</p>
@@ -146,6 +280,14 @@ export default function WhatIsAClassActionLawsuitPage() {
           <p>It depends on the nature of the recovery and on your individual tax situation, and the tax treatment of a settlement can be complicated. A payment that compensates you for a physical injury is generally treated differently from a payment that refunds a purchase price or compensates for lost wages. This guide cannot advise you on tax, and you should speak to a tax professional or an attorney about the treatment of any payment you receive.</p>
           <h3>Where can I find an attorney if I want advice about a class action?</h3>
           <p>You can <Link href="/search">search for an attorney near you</Link> on Justice Connect, and our guide to <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> explains the fee arrangements you may be offered, including contingency fees for individual claims.</p>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_23" target="_blank" rel="noreferrer">Rule 23. Class Actions — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/class_action" target="_blank" rel="noreferrer">Class Action — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure" target="_blank" rel="noreferrer">Federal Rules of Civil Procedure — uscourts.gov</a></li>
+          </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>

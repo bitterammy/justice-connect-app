@@ -3,20 +3,77 @@ import Link from "next/link";
 export const metadata = {
   title: "How to Verify an Attorney's License and Disciplinary History Before You Hire",
   description:
-    "General guidance on checking an attorney's bar admission and disciplinary record through your state bar association before you hire — what to look for and what to ask.",
+    "General guidance on checking an attorney's bar admission and disciplinary record through your state bar association before you hire — what to look for and",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/verify-attorney-license-disciplinary-history",
   },
+  openGraph: {
+    title: "How to Verify an Attorney's License and Disciplinary History Before You Hire",
+    description: "General guidance on checking an attorney's bar admission and disciplinary record through your state bar association before you hire — what to look for and",
+    url: "https://www.tasdi.foo/blog/verify-attorney-license-disciplinary-history",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Verify an Attorney's License and Disciplinary History Before You Hire",
+      "datePublished": "2026-10-27",
+      "dateModified": "2026-10-27",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/verify-attorney-license-disciplinary-history"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Verify an Attorney's License and Disciplinary History Before You Hire",
+          "item": "https://www.tasdi.foo/blog/verify-attorney-license-disciplinary-history"
+        }
+      ]
+    }
+  ]
 };
 
 export default function VerifyAttorneyGuidePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">How to Verify an Attorney&apos;s License and Disciplinary History Before You Hire</h1>
-        <p className="small muted mb-3">27 October 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-10-27">27 October 2026</time> · Last updated 27 October 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Licensing and disciplinary rules vary by state, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -52,6 +109,14 @@ export default function VerifyAttorneyGuidePage() {
           <p>— Fee arrangement discussed and put in writing before work begins</p>
         </div>
 
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/attorney" target="_blank" rel="noreferrer">Attorney — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.calbar.ca.gov/public/file-complaints-claims" target="_blank" rel="noreferrer">File Complaints &amp; Claims — The State Bar of California</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/legal_ethics" target="_blank" rel="noreferrer">Legal Ethics — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
         </div>

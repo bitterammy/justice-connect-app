@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "What Happens If You Ignore a Court Summons?",
   description:
-    "Ignoring a court summons does not make the case go away. In a civil case it can lead to a default judgment against you; in a criminal case it can lead to a bench warrant. What each kind of summons means, the deadlines, and what to do if you already missed one.",
+    "Ignoring a court summons does not make the case go away. In a civil case it can lead to a default judgment against you; in a criminal case it can lead to",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-happens-if-you-ignore-a-court-summons",
   },
+  openGraph: {
+    title: "What Happens If You Ignore a Court Summons?",
+    description: "Ignoring a court summons does not make the case go away. In a civil case it can lead to a default judgment against you; in a criminal case it can lead to",
+    url: "https://www.tasdi.foo/blog/what-happens-if-you-ignore-a-court-summons",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Happens If You Ignore a Court Summons?",
+      "datePublished": "2026-11-07",
+      "dateModified": "2026-11-07",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-happens-if-you-ignore-a-court-summons"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens if I ignore a civil summons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The other side can ask the court for a default judgment, which means they win without you ever presenting a defence. The judgment can then be enforced through wage garnishment, bank levies, or property liens, and it can include interest, court costs, and attorney fees on top of the original amount."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I go to jail for ignoring a summons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a civil lawsuit summons, no — the consequence is a default judgment, not jail. For a criminal summons, yes, in effect: the court can issue a bench warrant for your arrest. For a subpoena or a jury summons, a judge can hold you in contempt, which can lead to fines and, in some cases, jail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to respond to a summons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In a federal civil case, you generally have 21 days from the date you are served. State deadlines are usually 20 to 30 days. The exact deadline is printed on the summons — count from the date of service, not from the date you opened it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if I already missed the deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Act immediately. In a civil case, you can ask the court to set aside the default judgment by filing a motion to vacate, showing a good reason for the delay and a real defence. In a criminal case, appear before the court as soon as possible, ideally with an attorney, and ask the judge to recall the bench warrant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I never received the summons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Service must be proper — delivered in a way reasonably likely to reach you. If it was sent to an old address or served incorrectly, you may be able to challenge the judgment, but you must act quickly and you will need to prove the service was defective. Contact the court clerk for the case file and speak to an attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if a summons is real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A real summons names a real court and case number, is delivered in person or by mail, and never demands immediate payment by gift card, wire, or cryptocurrency. If in doubt, call the court clerk on the court's published number and ask whether the case exists."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Happens If You Ignore a Court Summons?",
+          "item": "https://www.tasdi.foo/blog/what-happens-if-you-ignore-a-court-summons"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatHappensIfYouIgnoreACourtSummonsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Happens If You Ignore a Court Summons?</h1>
-        <p className="small muted mb-3">7 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-07">7 November 2026</time> · Last updated 7 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Court procedures and deadlines vary by state and by county, and only a licensed attorney in your state can advise you on your specific situation. If you have received a summons, treat the deadline on it as urgent.</p>
@@ -29,7 +139,7 @@ export default function WhatHappensIfYouIgnoreACourtSummonsPage() {
           <p>People use the word "summons" for several different documents, and the consequences of ignoring each one are different. A civil summons starts a lawsuit against you. A criminal summons orders you to appear to answer a criminal charge. A jury summons orders you to report for jury service. A subpoena orders you to appear as a witness or to hand over documents, and although it is technically a different document from a summons, ignoring it carries its own penalties. Before you decide what to do, work out which kind of document you have — the name of the court, the case number, and the deadline are all printed on it.</p>
 
           <h2>Civil cases: a default judgment</h2>
-          <p>In a civil case — a lawsuit over a debt, a contract, an injury, or property — ignoring the summons is the most expensive mistake you can make. When you do not file a written response by the deadline, the other side can ask the court to enter a default against you. A default is the court's official record that you failed to respond. Once a default is entered, the other side can ask for a default judgment: a court decision in their favour, made without ever hearing your side of the story. In federal court this process is governed by Rule 55 of the Federal Rules of Civil Procedure, and most states have a similar rule.</p>
+          <p>In a civil case — a lawsuit over a debt, a contract, an injury, or property — ignoring the summons is the most expensive mistake you can make. When you do not file a written response by the deadline, the other side can ask the court to enter a default against you. A default is the court's official record that you failed to respond. Once a default is entered, the other side can ask for a default judgment: a court decision in their favour, made without ever hearing your side of the story. In federal court this process is governed by <a href="https://www.law.cornell.edu/rules/frcp/rule_55" target="_blank" rel="noreferrer">Rule 55 of the Federal Rules of Civil Procedure</a>, and most states have a similar rule.</p>
           <p>The deadlines are short. In a federal civil case, you generally have 21 days from the date you are served to file your response. State deadlines are usually in the same range — commonly 20 to 30 days, depending on the state — and the exact number is printed on the summons itself. Missing that deadline by even a few days can be enough: the other side does not need to wait for you, and the court does not need to remind you.</p>
           <p>A default judgment is a real judgment, with real consequences. The winning side can enforce it the same way they would enforce any court judgment. That can mean wage garnishment — a court order directing your employer to deduct a portion of each paycheck until the debt is paid — and federal law generally limits garnishment to 25% of your disposable earnings, with some states setting lower limits. It can mean a bank levy, in which funds are taken directly from your bank account. It can mean a lien placed on property you own, which must be paid before you can sell or refinance. And it can include interest, court costs, and the other side's attorney fees on top of the original amount, so a disputed debt of a few thousand dollars can grow into a much larger judgment. The judgment is also a public court record. None of this requires the other side to prove their case to a judge in a hearing — by ignoring the summons, you gave up the chance to dispute the amount, raise a defence, or argue that the claim is wrong.</p>
 
@@ -80,6 +190,14 @@ export default function WhatHappensIfYouIgnoreACourtSummonsPage() {
             <li>Have you kept copies of everything you filed and proof of how you sent it?</li>
             <li>If you already missed the deadline, have you contacted the court clerk and an attorney today?</li>
             <li>Have you checked that the summons is genuine with the court clerk, and not a payment scam?</li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_55" target="_blank" rel="noreferrer">Rule 55. Default; Default Judgment — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_4" target="_blank" rel="noreferrer">Rule 4. Summons — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/default_judgment" target="_blank" rel="noreferrer">Default Judgment — Cornell LII (Wex)</a></li>
           </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>

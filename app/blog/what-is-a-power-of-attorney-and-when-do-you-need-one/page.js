@@ -3,20 +3,138 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is a Power of Attorney and When Do You Need One?",
   description:
-    "A power of attorney lets someone you trust act on your behalf. The types — general, durable, limited, springing, and health care — when you need one, how to choose an agent, and what happens without one.",
+    "A power of attorney lets someone you trust act on your behalf. The types — general, durable, limited, springing, and health care — when you need one, how",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-power-of-attorney-and-when-do-you-need-one",
   },
+  openGraph: {
+    title: "What Is a Power of Attorney and When Do You Need One?",
+    description: "A power of attorney lets someone you trust act on your behalf. The types — general, durable, limited, springing, and health care — when you need one, how",
+    url: "https://www.tasdi.foo/blog/what-is-a-power-of-attorney-and-when-do-you-need-one",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Power of Attorney and When Do You Need One?",
+      "datePublished": "2026-11-14",
+      "dateModified": "2026-11-14",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-power-of-attorney-and-when-do-you-need-one"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a durable and a general power of attorney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A general power of attorney gives broad authority over financial and legal matters, but it usually ends if you become incapacitated. A durable power of attorney is the same broad grant with a durability clause, so it continues even if you become incapacitated. In many states, a power of attorney is durable by default unless the document says otherwise, but the document should state it clearly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a power of attorney have to be notarised?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your state. Many states require the principal's signature to be witnessed, notarised, or both. Some states have their own statutory form with specific requirements. Because the rules vary, and because banks and other institutions may have their own requirements, the safest course is to have the document prepared or reviewed by an attorney in your state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still make my own decisions after signing a power of attorney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. As long as you have mental capacity, you keep full control of your own property and decisions. The agent's authority sits alongside yours. The agent acts for you when you cannot, or when you ask them to — the document does not take your rights away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a power of attorney be revoked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, as long as you still have mental capacity. Put the revocation in writing, give a copy to the agent, and tell every bank, broker or other institution that holds a copy of the original document. A new power of attorney should state that it revokes the earlier one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to a power of attorney when the person dies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It ends immediately. The agent's authority stops at the principal's death, and the executor named in the will takes over the estate. A power of attorney is not a substitute for a will."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a lawyer to make a power of attorney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You are not always legally required to use a lawyer, but the requirements vary by state, and a mistake in the form can make the document useless when it is needed most. For most people, having an attorney draft or review the document is worth it — and if cost is a concern, legal aid organisations and law school clinics can help. Our guide to what a retainer agreement is and what it should include explains how lawyers charge for this kind of work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one person be both my financial agent and my health care agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the same person can serve in both roles, and many people choose that. But the two documents are separate: a financial power of attorney does not give authority over medical decisions, and a health care power of attorney does not give authority over money. You can name the same person in both documents, or different people."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Power of Attorney and When Do You Need One?",
+          "item": "https://www.tasdi.foo/blog/what-is-a-power-of-attorney-and-when-do-you-need-one"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsAPowerOfAttorneyPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Power of Attorney and When Do You Need One?</h1>
-        <p className="small muted mb-3">14 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-14">14 November 2026</time> · Last updated 14 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. A power of attorney is a legal document, and the rules for making one, what it can cover, and when it takes effect vary by state. Only a licensed attorney in your state who has reviewed your situation can advise you on the right type of document for you. If you are planning for incapacity, managing a parent's affairs, or dealing with a bank or hospital that has asked for a power of attorney, consider speaking to an attorney before you sign anything.</p>
@@ -42,7 +160,7 @@ export default function WhatIsAPowerOfAttorneyPage() {
           <h3>General power of attorney</h3>
           <p>A general power of attorney gives your agent broad authority over your financial and legal affairs. The agent can pay bills, manage bank accounts, handle investments, buy or sell property, file tax returns, collect benefits, and enter into contracts on your behalf. It is useful when you need someone to handle your affairs while you are away or temporarily unavailable — for example, while travelling abroad for several months. Its main limitation is that, in most states, a general power of attorney that is not durable ends the moment you become incapacitated. That makes it a poor tool for long-term planning, because incapacity is exactly the moment when an agent is most needed.</p>
           <h3>Durable power of attorney</h3>
-          <p>A durable power of attorney is the same broad grant of authority, with one crucial difference: it survives your incapacity. If you suffer a stroke, develop dementia, or are injured badly enough that you cannot manage your affairs, a durable power of attorney lets your chosen agent keep paying your mortgage, managing your investments, and handling your tax filings without any court involvement. That is why it is the workhorse of estate planning, and the type most attorneys recommend for most adults. In many states that have adopted the Uniform Power of Attorney Act, a power of attorney is durable by default unless the document says otherwise — but the rule varies by state, so the document itself should state clearly that it is durable.</p>
+          <p>A durable power of attorney is the same broad grant of authority, with one crucial difference: it survives your incapacity. If you suffer a stroke, develop dementia, or are injured badly enough that you cannot manage your affairs, a durable power of attorney lets your chosen agent keep paying your mortgage, managing your investments, and handling your tax filings without any court involvement. That is why it is the workhorse of estate planning, and the type most attorneys recommend for most adults. In many states that have adopted the <a href="https://www.uniformlaws.org/acts/uniform-power-of-attorney-act" target="_blank" rel="noreferrer">Uniform Power of Attorney Act</a>, a power of attorney is durable by default unless the document says otherwise — but the rule varies by state, so the document itself should state clearly that it is durable.</p>
           <h3>Limited (special) power of attorney</h3>
           <p>A limited power of attorney, sometimes called a special power of attorney, authorises your agent to perform one specific task or handle a narrow category of transactions. Closing on a house sale while you are out of the country is the classic example: the document names the property, the transaction, and the powers needed to complete it, and nothing else. A limited power of attorney is useful when the job is small and the risk of a broad grant feels unnecessary. It ends when the task is complete or the period stated in the document runs out.</p>
           <h3>Springing power of attorney</h3>
@@ -122,8 +240,18 @@ export default function WhatIsAPowerOfAttorneyPage() {
           </ul>
           <p>A power of attorney is one of the simplest and most useful documents in estate planning: a few pages that decide who acts for you if you cannot act for yourself. Sign it while you are healthy, choose your agent carefully, and keep it where it can be found. If you need help choosing the right document or the right lawyer, our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> is a good place to start, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
         </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/power_of_attorney" target="_blank" rel="noreferrer">Power of Attorney — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/durable_power_of_attorney" target="_blank" rel="noreferrer">Durable Power of Attorney — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/health_care_proxy" target="_blank" rel="noreferrer">Health Care Proxy — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.uniformlaws.org/acts/uniform-power-of-attorney-act" target="_blank" rel="noreferrer">Uniform Power of Attorney Act — Uniform Law Commission</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
+          <p className="small muted"><Link href="/search?practiceArea=estate-planning">Find an estate planning attorney →</Link></p>
         </div>
       </div>
     </div>

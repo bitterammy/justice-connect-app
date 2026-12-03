@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-grand-jury-and-how-does-it-work",
   },
+  openGraph: {
+    title: "What Is a Grand Jury and How Does It Work?",
+    description: "A grand jury decides whether there is enough evidence to charge someone with a serious crime. How it works, who serves, and what an indictment means.",
+    url: "https://www.tasdi.foo/blog/what-is-a-grand-jury-and-how-does-it-work",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Grand Jury and How Does It Work?",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-grand-jury-and-how-does-it-work"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a grand jury in simple terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A grand jury is a group of citizens who review the evidence a prosecutor presents and decide whether there is enough of it — probable cause — to formally charge someone with a serious crime. If they say yes, they issue an indictment; if they say no, the charge does not go forward."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a grand jury decide if someone is guilty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A grand jury only decides whether there is probable cause to charge someone. Guilt or innocence is decided later, at a trial, by a trial jury applying the much higher standard of proof beyond a reasonable doubt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many people are on a grand jury?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A federal grand jury has between 16 and 23 members, and at least 12 must agree to indict. State grand juries vary in size, and the number of votes needed to indict varies with the size of the panel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do all states use grand juries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The Fifth Amendment requires a grand jury indictment for federal felonies, but it does not apply to the states. About half the states require a grand jury indictment for felony charges; the others allow the prosecutor to file an information, usually after a preliminary hearing before a judge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the person being investigated attend the grand jury?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no. The accused person is usually not present, has no lawyer in the room, and cannot cross-examine witnesses. In some cases a person under investigation may be invited to testify voluntarily, but there is no general right to be there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if a grand jury refuses to indict?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The grand jury returns a \"no bill\", and the charge does not go forward on that evidence. A no bill is not a finding of innocence, and in some circumstances the prosecutor may present the case again, but the refusal is a real check on the decision to charge."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Grand Jury and How Does It Work?",
+          "item": "https://www.tasdi.foo/blog/what-is-a-grand-jury-and-how-does-it-work"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsAGrandJuryPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Grand Jury and How Does It Work?</h1>
-        <p className="small muted mb-3">1 December 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-12-01">1 December 2026</time> · Last updated 1 December 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Grand jury rules vary by state and between state and federal courts. For advice about your own situation, speak to a licensed attorney.</p>
@@ -49,7 +159,7 @@ export default function WhatIsAGrandJuryPage() {
           <p>Grand jurors are ordinary citizens drawn from the community where the court sits. Names are picked at random from lists such as voter registration rolls and driver&apos;s licence records, and the people selected are summoned to court. They must generally be citizens of the United States, residents of the district, at least 18 years old, and able to understand English; the exact requirements vary by state and by court. Unlike a trial jury, there is no process in which the prosecutor and the defence lawyer question and strike individual jurors: the defence has no role at this stage, because the accused person is not a party to the proceeding yet. A person who cannot serve fairly, or for whom service would be a hardship, can ask the court to be excused.</p>
 
           <h2>How many people are on a grand jury?</h2>
-          <p>In the federal system, the answer is fixed by law. Under Federal Rule of Criminal Procedure 6, a federal grand jury has between 16 and 23 members, and at least 12 of them must agree before an indictment can be issued. The key point is the fixed minimum of 12 votes: it is not a simple majority of whoever happens to be in the room. If fewer than 12 jurors vote to indict, the indictment does not issue. In the states, the size of a grand jury varies — some use the 23-member federal model, others use smaller panels — and the number of votes needed to indict varies with the size.</p>
+          <p>In the federal system, the answer is fixed by law. Under <a href="https://www.law.cornell.edu/rules/frcrmp/rule_6" target="_blank" rel="noreferrer">Federal Rule of Criminal Procedure 6</a>, a federal grand jury has between 16 and 23 members, and at least 12 of them must agree before an indictment can be issued. The key point is the fixed minimum of 12 votes: it is not a simple majority of whoever happens to be in the room. If fewer than 12 jurors vote to indict, the indictment does not issue. In the states, the size of a grand jury varies — some use the 23-member federal model, others use smaller panels — and the number of votes needed to indict varies with the size.</p>
 
           <h2>What does the Fifth Amendment require?</h2>
           <p>The Fifth Amendment to the United States Constitution contains what is called the Grand Jury Clause: no person shall be held to answer for a capital or otherwise infamous crime unless on a presentment or indictment of a grand jury. In the federal system, then, a person accused of a felony must be indicted by a grand jury before the case can proceed to trial. That requirement does not apply to the states. The Supreme Court has held that this clause does not apply to the states, so each state decides for itself how serious charges are brought. About half the states require a grand jury indictment for felony charges; the others allow the prosecutor to file an information — a formal charging document — usually after a preliminary hearing in which a judge decides whether there is probable cause.</p>
@@ -95,9 +205,19 @@ export default function WhatIsAGrandJuryPage() {
           <p>A grand jury is one of the older institutions in American law, and its purpose has not changed: ordinary citizens, not prosecutors alone, decide whether the government has enough evidence to put a person on trial for a serious crime. An indictment, however serious it sounds in a news report, is the beginning of a case rather than its conclusion. If you are involved with a grand jury in any way — as a witness, a juror, or a person under investigation — speak to a licensed attorney before you act.</p>
 
           <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+            <h2 className="mt-0">Sources</h2>
+            <ul>
+              <li><a href="https://www.law.cornell.edu/rules/frcrmp/rule_6" target="_blank" rel="noreferrer">Rule 6. The Grand Jury — Cornell LII</a></li>
+              <li><a href="https://www.law.cornell.edu/constitution/fifth_amendment" target="_blank" rel="noreferrer">Fifth Amendment — Cornell LII</a></li>
+              <li><a href="https://www.uscourts.gov/about-federal-courts/types-cases/criminal-cases" target="_blank" rel="noreferrer">Criminal Cases — uscourts.gov</a></li>
+              <li><a href="https://www.law.cornell.edu/wex/grand_jury" target="_blank" rel="noreferrer">Grand Jury — Cornell LII (Wex)</a></li>
+            </ul>
+          </div>
+          <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
             <h2 className="mt-0">Need legal help?</h2>
             <p>If you are facing a criminal charge, have been called before a grand jury, or have been asked to serve as a grand juror, speak to a licensed attorney in your state before you take your next step. Our attorney directory can help you find a lawyer who handles criminal defence in your area.</p>
             <p><Link href="/attorneys">Browse attorneys</Link> or <Link href="/blog">read more guides</Link>.</p>
+            <p><Link href="/search?practiceArea=criminal-defense">Find a criminal defense attorney →</Link></p>
           </div>
         </div>
       </div>

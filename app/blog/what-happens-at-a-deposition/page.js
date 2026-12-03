@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "What Happens at a Deposition? What to Expect and How to Prepare",
   description:
-    "A deposition is sworn testimony given outside the courtroom, with a court reporter recording every word. Who is in the room, how questioning works, how long it takes, and how to answer well — explained in plain language.",
+    "A deposition is sworn testimony given outside the courtroom, with a court reporter recording every word. Who is in the room, how questioning works, how",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-happens-at-a-deposition",
   },
+  openGraph: {
+    title: "What Happens at a Deposition? What to Expect and How to Prepare",
+    description: "A deposition is sworn testimony given outside the courtroom, with a court reporter recording every word. Who is in the room, how questioning works, how",
+    url: "https://www.tasdi.foo/blog/what-happens-at-a-deposition",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Happens at a Deposition? What to Expect and How to Prepare",
+      "datePublished": "2026-11-09",
+      "dateModified": "2026-11-09",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-happens-at-a-deposition"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a deposition last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most depositions last two to five hours, including breaks. Under the federal rules, a deposition is limited to one day of seven hours of questioning unless the parties agree otherwise or the court orders more time. State rules vary, so confirm the limit that applies to your case with your attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an attorney for a deposition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you are a party to the case, you will usually already have one, and they should prepare you and sit beside you. If you are a witness, you are not required to have one, but you may consult an attorney beforehand, and it is sensible to do so if the questions could touch on your own interests or a confidential relationship."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I refuse to answer a question at a deposition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no — you must answer unless a privilege applies, such as attorney-client privilege, or your attorney instructs you not to answer. Most objections are simply noted on the record and you answer anyway; a judge rules on the objection later if the testimony is used at trial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I wear to a deposition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dress as you would for a business meeting or a court appearance: neat, conservative clothing. It matters more if the deposition is video-recorded, because the video may later be shown to a judge or jury."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a deposition be used against me at trial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Your sworn testimony can be used to challenge you if your trial testimony differs, and the transcript can be presented if you are unavailable to testify at trial. That is why careful, truthful answers matter: the transcript is a permanent record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I remember something differently after the deposition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you review the transcript, you can note corrections on an errata sheet — usually within 30 days under the federal rules. Corrections fix transcription mistakes; they do not erase your original answers, which stay in the transcript alongside any correction. If you remember a new fact after the deposition, tell your attorney promptly."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Happens at a Deposition? What to Expect and How to Prepare",
+          "item": "https://www.tasdi.foo/blog/what-happens-at-a-deposition"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatHappensAtADepositionPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Happens at a Deposition? What to Expect and How to Prepare</h1>
-        <p className="small muted mb-3">9 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-09">9 November 2026</time> · Last updated 9 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Deposition rules and procedures vary by state and by court, and only a licensed attorney in your state can advise you on your specific situation. If you have been told you will be deposed, speak to an attorney before the date if you can, especially if you are a party to the case.</p>
@@ -48,7 +158,7 @@ export default function WhatHappensAtADepositionPage() {
           <p><strong>Step 6: Cross-examination and closing.</strong> When the first attorney finishes, the other attorneys may ask their own questions. Your own attorney usually asks few or none, since the deposition is the other side's opportunity to gather information. When everyone is done, the court reporter will say the deposition is off the record, and you will be told how and when to review the transcript. Some depositions end with a short statement on the record confirming that nothing further is needed that day.</p>
 
           <h2>How long does a deposition take?</h2>
-          <p>Under the Federal Rules of Civil Procedure, which govern federal cases, a deposition is limited to one day of seven hours of actual questioning, unless the parties agree otherwise or the court orders more time. The seven hours count the time spent on the record, not the breaks, the lunch hour, or the time spent waiting for a document. State courts have their own limits, and they vary: some follow the federal rule, some allow more time, and some set limits case by case. Your notice or your attorney can tell you what limit applies to yours.</p>
+          <p>Under the <a href="https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure" target="_blank" rel="noreferrer">Federal Rules of Civil Procedure</a>, which govern federal cases, a deposition is limited to one day of seven hours of actual questioning, unless the parties agree otherwise or the court orders more time. The seven hours count the time spent on the record, not the breaks, the lunch hour, or the time spent waiting for a document. State courts have their own limits, and they vary: some follow the federal rule, some allow more time, and some set limits case by case. Your notice or your attorney can tell you what limit applies to yours.</p>
           <p>Federal rules also limit the number of depositions: each side is generally limited to ten depositions without the court's permission. That limit is about the number of people deposed, not the number of hours, and it is another reason attorneys choose their deposition targets carefully. State rules again vary, and in a small case the number of depositions actually taken is usually far below the limit.</p>
           <p>In practice, most depositions last between two and five hours, including breaks. A straightforward witness with a narrow role may be done in an hour or two. A key party in a complex case — a business owner, a treating doctor, an expert witness — can take the full day. The length depends on how much the witness knows, how many documents are involved, and how many attorneys want to ask questions. Plan for the whole day, even if you expect to finish sooner: it is better to have a free afternoon than to have arranged something you must rush to.</p>
 
@@ -112,6 +222,14 @@ export default function WhatHappensAtADepositionPage() {
             <li>Do you know to look to your attorney when an objection is made, and not to answer if instructed not to?</li>
             <li>Have you arranged a quiet room and a stable connection if the deposition is remote?</li>
             <li>Do you know the deadline for reviewing the transcript and returning any corrections?</li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_30" target="_blank" rel="noreferrer">Rule 30. Depositions by Oral Examination — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_26" target="_blank" rel="noreferrer">Rule 26. Duty to Disclose; General Provisions Governing Discovery — Cornell LII</a></li>
+            <li><a href="https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure" target="_blank" rel="noreferrer">Federal Rules of Civil Procedure — uscourts.gov</a></li>
           </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>

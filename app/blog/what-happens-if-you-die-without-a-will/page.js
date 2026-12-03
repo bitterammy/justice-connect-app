@@ -3,20 +3,138 @@ import Link from "next/link";
 export const metadata = {
   title: "What Happens If You Die Without a Will? Intestate Succession Explained",
   description:
-    "If you die without a will, you die intestate and your state's intestacy law decides who inherits. Who inherits first, what the surviving spouse gets, which assets pass outside probate, and what families should do. General information, not legal advice.",
+    "If you die without a will, you die intestate and your state's intestacy law decides who inherits. Who inherits first, what the surviving spouse gets,",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-happens-if-you-die-without-a-will",
   },
+  openGraph: {
+    title: "What Happens If You Die Without a Will? Intestate Succession Explained",
+    description: "If you die without a will, you die intestate and your state's intestacy law decides who inherits. Who inherits first, what the surviving spouse gets,",
+    url: "https://www.tasdi.foo/blog/what-happens-if-you-die-without-a-will",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Happens If You Die Without a Will? Intestate Succession Explained",
+      "datePublished": "2026-11-21",
+      "dateModified": "2026-11-21",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-happens-if-you-die-without-a-will"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens if you die without a will but have a spouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your spouse inherits under your state's intestacy law, but rarely everything. The spouse's share depends on whether you have surviving children and whether those children are also the spouse's children. In blended families the spouse usually shares the estate with the children, and the exact split varies by state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the government take everything if you die without a will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The property goes to your relatives in the order the statute sets — spouse and children first, then parents, siblings and more distant relatives. The state only takes the property, by escheat, if no relative can be found at all, which is rare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an unmarried partner inherit if there is no will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no. Intestacy law follows marriage and blood relationship, so an unmarried partner has no intestate share in most states, however long the couple lived together. A partner can only inherit through a will, a trust, a beneficiary designation, or jointly owned property with a right of survivorship."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do stepchildren inherit if there is no will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no, unless the stepchild was legally adopted. A will or a trust is needed to leave property to a stepchild who was never adopted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my debts if I die without a will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your debts are paid from your estate before anyone inherits. Your heirs are generally not personally liable for your debts, but debts reduce what they receive. Mortgages stay with the property, and debts you co-signed with someone remain that person's responsibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does probate take without a will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It varies by state and by the size and complexity of the estate. A small, simple intestate estate may close in a few months; a larger estate, or one where relatives disagree, can take a year or more. Intestate estates usually take longer than estates with a will, because the court must appoint an administrator and the administrator has no written instructions to follow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a handwritten will valid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the state. Some states recognise holographic — entirely handwritten — wills if they meet specific requirements; others do not recognise them at all. A will that fails your state's requirements is treated as no will, and the estate passes by intestacy. An attorney can confirm whether a will is valid in your state."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Happens If You Die Without a Will? Intestate Succession Explained",
+          "item": "https://www.tasdi.foo/blog/what-happens-if-you-die-without-a-will"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatHappensIfYouDieWithoutAWillPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Happens If You Die Without a Will? Intestate Succession Explained</h1>
-        <p className="small muted mb-3">21 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-21">21 November 2026</time> · Last updated 21 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Intestacy law varies by state, including who inherits, in what shares, and how the probate process works. Only a licensed attorney in your state can advise you on your situation.</p>
@@ -27,7 +145,7 @@ export default function WhatHappensIfYouDieWithoutAWillPage() {
 
           <h2>What does dying intestate mean?</h2>
           <p>"Intestate" is the legal term for dying without a valid will. The same rules apply if a will exists but is invalid — for example, because it was not signed or witnessed the way state law requires — or if a will covers only part of the estate: the part it does not cover passes by intestacy. A person who dies this way is said to have died intestate, and the rules that apply are called intestate succession.</p>
-          <p>Every state has its own intestacy statute, so the details differ. But the structure is similar across the country, because most states started from the same model — the Uniform Probate Code — and then changed parts of it. The court does not know your family, your relationships, or any promises you made. It applies the statute to the facts: who survived you, and how they were related to you.</p>
+          <p>Every state has its own intestacy statute, so the details differ. But the structure is similar across the country, because most states started from the same model — the <a href="https://www.law.cornell.edu/wex/uniform_probate_code" target="_blank" rel="noreferrer">Uniform Probate Code</a> — and then changed parts of it. The court does not know your family, your relationships, or any promises you made. It applies the statute to the facts: who survived you, and how they were related to you.</p>
           <p>Intestacy does not mean the government takes everything. That only happens in the rare case where no relative can be found at all, and even then the property "escheats" — passes by default — to the state only after a search. In the ordinary case, the property goes to family, in an order the statute sets. The problem is not that the property goes to strangers; it is that it goes to family in shares the person who died never chose.</p>
 
           <h2>Who inherits, and in what order?</h2>
@@ -108,8 +226,18 @@ export default function WhatHappensIfYouDieWithoutAWillPage() {
           <h3>Is a handwritten will valid?</h3>
           <p>It depends on the state. Some states recognise holographic — entirely handwritten — wills if they meet specific requirements; others do not recognise them at all. A will that fails your state's requirements is treated as no will, and the estate passes by intestacy. An attorney can confirm whether a will is valid in your state.</p>
         </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/intestate_succession" target="_blank" rel="noreferrer">Intestate Succession — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/intestacy" target="_blank" rel="noreferrer">Intestacy — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/will" target="_blank" rel="noreferrer">Will — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/uniform_probate_code" target="_blank" rel="noreferrer">Uniform Probate Code — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
+          <p className="small muted"><Link href="/search?practiceArea=estate-planning">Find an estate planning attorney →</Link></p>
           <p className="small muted mt-2">Related guides: <Link href="/blog/what-is-probate-and-how-long-does-it-take">What Is Probate and How Long Does It Take?</Link> · <Link href="/blog/what-is-a-trust-and-do-you-need-one">What Is a Trust and Do You Need One?</Link> · <Link href="/blog/living-will-vs-advance-directive">Living Will vs Advance Directive</Link> · <Link href="/blog/what-is-a-power-of-attorney-and-when-do-you-need-one">What Is a Power of Attorney?</Link></p>
         </div>
       </div>

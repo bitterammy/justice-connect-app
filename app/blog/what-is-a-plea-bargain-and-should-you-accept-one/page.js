@@ -3,20 +3,138 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is a Plea Bargain and Should You Accept One? Types, Pros and Cons Explained",
   description:
-    "What is a plea bargain? An agreement to plead guilty in exchange for a reduced charge, a lighter sentence or dropped counts — how the four types work, what rights you give up, the pros and cons, and how to decide. General information, not legal advice.",
+    "What is a plea bargain? An agreement to plead guilty in exchange for a reduced charge, a lighter sentence or dropped counts — how the four types work,",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-plea-bargain-and-should-you-accept-one",
   },
+  openGraph: {
+    title: "What Is a Plea Bargain and Should You Accept One? Types, Pros and Cons Explained",
+    description: "What is a plea bargain? An agreement to plead guilty in exchange for a reduced charge, a lighter sentence or dropped counts — how the four types work,",
+    url: "https://www.tasdi.foo/blog/what-is-a-plea-bargain-and-should-you-accept-one",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Plea Bargain and Should You Accept One? Types, Pros and Cons Explained",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-plea-bargain-and-should-you-accept-one"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does accepting a plea bargain mean you are guilty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most cases, yes — a guilty plea is a formal admission of guilt, and a plea of no contest results in a finding of guilt as well. The exception is the Alford plea, in which the defendant pleads guilty while maintaining innocence. Either way, the result is a conviction on the defendant's record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a judge reject a plea bargain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A judge can reject a plea agreement, and in federal court the judge must be satisfied that the plea is voluntary and has a factual basis. If the judge rejects the agreement, the defendant is usually allowed to withdraw the plea."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you change your mind after accepting a plea bargain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before sentencing, a defendant can usually ask to withdraw the plea for a fair and just reason. After sentencing it is much harder, and a change of heart alone is not enough. The plea hearing is the last easy chance to stop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you need a lawyer to accept a plea bargain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no legal rule that forbids a defendant from negotiating directly with a prosecutor, but it is a serious mistake to do so. The Supreme Court has recognised a right to effective counsel during plea negotiations, and a defendant without an attorney is negotiating against a professional with no way to judge whether the offer is fair. If you cannot afford an attorney, the court will appoint one — the options are explained in our guide to what to do if you cannot afford an attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a plea bargain and a plea deal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is none — the two terms mean the same thing. \"Plea bargain\" is the formal term; \"plea deal\" is the everyday one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a plea bargain take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It varies widely. A misdemeanor plea can be negotiated and entered within weeks of the charge. A felony plea can take months, while the defence reviews the evidence and negotiates the terms. Either way it is far faster than taking the case to trial, which can take a year or more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if you reject a plea bargain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The case continues towards trial. The prosecution may make a new offer later, keep the original offer open, or withdraw it — and a later offer may be worse than the one rejected. That risk is part of the decision, and it is why the likely trial outcome matters so much."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Plea Bargain and Should You Accept One? Types, Pros and Cons Explained",
+          "item": "https://www.tasdi.foo/blog/what-is-a-plea-bargain-and-should-you-accept-one"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsAPleaBargainAndShouldYouAcceptOnePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Plea Bargain and Should You Accept One? Types, Pros and Cons Explained</h1>
-        <p className="small muted mb-3">26 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-26">26 November 2026</time> · Last updated 26 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Criminal law is set state by state, and plea bargaining rules, procedures and consequences vary by jurisdiction. Whether to accept a plea offer is one of the most consequential decisions a defendant makes, and only a licensed attorney who knows the facts of the case can advise on it.</p>
@@ -31,7 +149,7 @@ export default function WhatIsAPleaBargainAndShouldYouAcceptOnePage() {
           <p>The plea itself takes one of three forms. A guilty plea is an admission that the defendant committed the offence. A plea of no contest — <em>nolo contendere</em> — means the defendant does not contest the charge and accepts the punishment, without formally admitting guilt; in many states it cannot be used as an admission of liability in a later civil case. And an Alford plea, named after the Supreme Court case <em>North Carolina v. Alford</em> (1970), lets a defendant plead guilty while maintaining innocence, where the defendant concludes that the evidence against them is so strong that a guilty plea is the wiser course. Not every state accepts Alford pleas, and not every judge accepts them even where they are allowed.</p>
 
           <h2>How common are plea bargains?</h2>
-          <p>Plea bargaining is not the exception in American criminal justice — it is the norm. The US Department of Justice&apos;s Bureau of Justice Assistance states that the overwhelming majority of criminal cases, 90 to 95 percent, are resolved through plea bargaining. The Supreme Court put it more bluntly in <em>Missouri v. Frye</em> (2012): &quot;criminal justice today is for the most part a system of pleas, not a system of trials.&quot; In that same decision, the Court noted that 97 percent of federal convictions and 94 percent of state convictions result from guilty pleas.</p>
+          <p>Plea bargaining is not the exception in American criminal justice — it is the norm. The US Department of Justice&apos;s Bureau of Justice Assistance states that the overwhelming majority of criminal cases, 90 to 95 percent, are resolved through plea bargaining. The Supreme Court put it more bluntly in <em><a href="https://www.oyez.org/cases/2011/10-444" target="_blank" rel="noreferrer">Missouri v. Frye</a></em> (2012): &quot;criminal justice today is for the most part a system of pleas, not a system of trials.&quot; In that same decision, the Court noted that 97 percent of federal convictions and 94 percent of state convictions result from guilty pleas.</p>
           <p>The reasons are practical. A full trial is slow and expensive: it can take months or years to reach, ties up a courtroom for days or weeks, and costs both sides heavily. Prosecutors carry large caseloads and cannot try every case. Defendants face uncertainty, the cost of a trial, and the risk of a much harsher sentence if convicted. A plea bargain gives both sides something they want: the prosecution gets a certain conviction, and the defendant gets a known, usually lighter, outcome.</p>
           <p>That dominance is also the main criticism of plea bargaining. Critics argue that a system in which almost nobody goes to trial is a system in which the evidence is rarely tested in public, in which innocent people may plead guilty to avoid the risk of a far worse sentence, and in which the real decisions are made in private negotiations rather than in a courtroom. Whether you see plea bargaining as a sensible settlement mechanism or as a problem depends largely on where you stand — but its scale is not in dispute.</p>
 
@@ -52,12 +170,12 @@ export default function WhatIsAPleaBargainAndShouldYouAcceptOnePage() {
           <p><strong>1. The offer.</strong> After charges are filed, the prosecutor makes an offer — sometimes at the first court appearance, sometimes after the defence has had a chance to review the evidence. In some places the first offer is the best one; in others it is a starting point for negotiation.</p>
           <p><strong>2. Investigation and negotiation.</strong> The defence attorney reviews the evidence: the police reports, witness statements, forensic results and the defendant&apos;s record. The attorney tests the strength of the prosecution&apos;s case, looks for defences and weaknesses, and negotiates — pushing for a lesser charge, a lower sentence, or fewer counts. This stage can take weeks or months, and it is where a good attorney earns their fee.</p>
           <p><strong>3. The written agreement.</strong> If the two sides reach terms, the agreement is put in writing. It states the charge the defendant will plead to, the sentence the prosecution will recommend (or the sentencing range it will accept), which charges will be dropped, and any other conditions, such as restitution or cooperation. Both sides sign it.</p>
-          <p><strong>4. The change-of-plea hearing.</strong> The defendant appears before the judge and enters the plea. In federal court, Federal Rule of Criminal Procedure 11 requires the judge to address the defendant personally and confirm that the plea is voluntary — that nobody forced or threatened the defendant into it — that the defendant understands the charge, the maximum possible sentence, and the rights being given up, and that there is a factual basis for the plea. State courts have similar requirements, though the details vary.</p>
+          <p><strong>4. The change-of-plea hearing.</strong> The defendant appears before the judge and enters the plea. In federal court, <a href="https://www.law.cornell.edu/rules/frcrmp/rule_11" target="_blank" rel="noreferrer">Federal Rule of Criminal Procedure 11</a> requires the judge to address the defendant personally and confirm that the plea is voluntary — that nobody forced or threatened the defendant into it — that the defendant understands the charge, the maximum possible sentence, and the rights being given up, and that there is a factual basis for the plea. State courts have similar requirements, though the details vary.</p>
           <p><strong>5. The judge&apos;s decision.</strong> The judge can accept the plea, reject it, or accept the plea but reject the sentencing recommendation. If the judge rejects the agreement, the defendant is usually allowed to withdraw the plea and the case goes back to where it was. A judge is not bound by the parties&apos; bargain — and a defendant should know that before entering the plea.</p>
           <p><strong>6. Sentencing.</strong> If the plea is accepted, the case moves to sentencing, usually a few weeks later. The judge sentences within the agreed terms where the agreement binds the court, or within the legal range where the agreement was only a recommendation. After sentencing, the conviction is on the defendant&apos;s record.</p>
 
           <h2>What rights do you give up by accepting a plea bargain?</h2>
-          <p>A guilty plea is not just an admission — it is a waiver of constitutional rights. The Supreme Court held in <em>Boykin v. Alabama</em> (1969) that a guilty plea must be knowing, voluntary and intelligent precisely because of what it surrenders. Before accepting a plea, a defendant gives up:</p>
+          <p>A guilty plea is not just an admission — it is a waiver of constitutional rights. The Supreme Court held in <em><a href="https://www.law.cornell.edu/supremecourt/text/395/238" target="_blank" rel="noreferrer">Boykin v. Alabama</a></em> (1969) that a guilty plea must be knowing, voluntary and intelligent precisely because of what it surrenders. Before accepting a plea, a defendant gives up:</p>
           <ul>
             <li><strong>The right to a jury trial.</strong> The Supreme Court held in <em>Baldwin v. New York</em> (1970) that a jury trial is required for offences punishable by more than six months&apos; imprisonment. A plea waives that right entirely — no jury ever hears the case.</li>
             <li><strong>The right to confront and cross-examine witnesses.</strong> The prosecution&apos;s witnesses are never tested in court, and weaknesses in their testimony are never exposed.</li>
@@ -107,7 +225,7 @@ export default function WhatIsAPleaBargainAndShouldYouAcceptOnePage() {
             <li>How strong is the prosecution&apos;s evidence, and what are its weaknesses?</li>
             <li>What is the maximum sentence if I am convicted at trial, and what sentence is the prosecution actually likely to seek?</li>
             <li>Is the charge reducible — can it become a misdemeanor instead of a felony?</li>
-            <li>What exactly does the written agreement say, and is anything being promised verbally that is not in writing? The Supreme Court held in <em>Santobello v. New York</em> (1971) that when a plea rests on a promise by the prosecution, the promise must be kept — but a promise that was never written down is hard to enforce.</li>
+            <li>What exactly does the written agreement say, and is anything being promised verbally that is not in writing? The Supreme Court held in <em><a href="https://www.law.cornell.edu/supremecourt/text/404/257" target="_blank" rel="noreferrer">Santobello v. New York</a></em> (1971) that when a plea rests on a promise by the prosecution, the promise must be kept — but a promise that was never written down is hard to enforce.</li>
             <li>Will the judge accept the sentencing recommendation, or can the judge impose a harsher sentence?</li>
             <li>What will this conviction mean for my job, my licence, my housing and my immigration status?</li>
             <li>Can the conviction be sealed or expunged later, and after how long?</li>
@@ -133,6 +251,20 @@ export default function WhatIsAPleaBargainAndShouldYouAcceptOnePage() {
           <p>The case continues towards trial. The prosecution may make a new offer later, keep the original offer open, or withdraw it — and a later offer may be worse than the one rejected. That risk is part of the decision, and it is why the likely trial outcome matters so much.</p>
 
           <p>If you are facing a criminal charge, the decision about a plea bargain is yours — but it should never be made alone. Talk to a licensed criminal defence attorney who knows your case, your jurisdiction and the consequences a conviction would carry for your life. A general guide can explain how plea bargains work; only your attorney can tell you whether this one is right for you.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcrmp/rule_11" target="_blank" rel="noreferrer">Rule 11. Pleas — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/supremecourt/text/395/238" target="_blank" rel="noreferrer">Boykin v. Alabama, 395 U.S. 238 — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/supremecourt/text/404/257" target="_blank" rel="noreferrer">Santobello v. New York, 404 U.S. 257 — Cornell LII</a></li>
+            <li><a href="https://www.oyez.org/cases/2011/10-444" target="_blank" rel="noreferrer">Missouri v. Frye — Oyez</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=criminal-defense">Find a criminal defense attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

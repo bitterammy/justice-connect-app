@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-happens-at-an-arraignment",
   },
+  openGraph: {
+    title: "What Happens at an Arraignment? Your First Court Appearance, Step by Step",
+    description: "What happens at an arraignment: the judge reads the charges, explains your rights, you enter a plea, and the court decides bail and the next date.",
+    url: "https://www.tasdi.foo/blog/what-happens-at-an-arraignment",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Happens at an Arraignment? Your First Court Appearance, Step by Step",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-happens-at-an-arraignment"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens at an arraignment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The judge reads or summarises the criminal charges, explains your constitutional rights — including the right to a lawyer and the right to remain silent — asks how you plead, and decides bail and the next court date. No evidence is presented and no verdict is reached. The hearing usually lasts only a few minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a lawyer at my arraignment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You have the right to one, and you should have one if at all possible. The Supreme Court has held that arraignment is a \"critical stage\" of a criminal case, and the plea you enter there shapes everything that follows. If you cannot afford a private attorney, tell the judge — the court must appoint a public defender."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What plea should I enter at arraignment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most defence lawyers advise pleading not guilty at arraignment. It does not mean you are claiming innocence — it simply tells the court that you want the prosecution to prove its case, while your lawyer reviews the evidence and negotiates. A plea can usually be changed later if a deal is reached. Never plead guilty at arraignment without first speaking to a lawyer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I be sent to jail at my arraignment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You will not be sentenced at an arraignment unless you plead guilty. But the judge can order you held in custody until the next hearing if bail is denied or you cannot meet its conditions. The judge's decision turns on your ties to the community, your record, and any danger the state says you pose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long after an arrest is the arraignment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the charge and the court. An initial appearance usually happens within 24 hours of arrest. The arraignment itself may be combined with it, or it may be scheduled days or weeks later for a felony. Some states set a fixed clock — in California, for example, the law generally requires arraignment within 48 hours of arrest, not counting weekends and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between an arraignment and a trial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An arraignment is a short procedural hearing: charges are read, rights are explained, a plea is entered, and bail is decided. No evidence is presented and no verdict is reached. A trial is where the prosecution presents evidence and witnesses, the defence responds, and a judge or jury decides whether the charges are proven beyond a reasonable doubt."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Happens at an Arraignment? Your First Court Appearance, Step by Step",
+          "item": "https://www.tasdi.foo/blog/what-happens-at-an-arraignment"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatHappensAtAnArraignmentPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Happens at an Arraignment? Your First Court Appearance, Step by Step</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Criminal procedure, deadlines and rights vary by state and by court, and the exact steps depend on the charge and where the case is filed. For advice about your own case, speak to a licensed criminal defence attorney.</p>
@@ -26,8 +136,8 @@ export default function WhatHappensAtAnArraignmentPage() {
           <p>For most people, the arraignment is the first time they stand in front of a judge — and it can feel overwhelming. The good news is that very little is decided there beyond three things: your plea, your lawyer, and whether you go home or stay in custody. Knowing the order of events in advance takes most of the fear out of the room.</p>
 
           <h2>What is an arraignment?</h2>
-          <p>An arraignment is the first formal court appearance in a criminal case. The judge tells you, on the record, what crime the state says you committed, makes sure you understand your rights, and asks how you plead. In federal court it is governed by Rule 10 of the Federal Rules of Criminal Procedure; state courts follow their own rules, but the shape of the hearing is similar across the country.</p>
-          <p>Two things an arraignment is not. It is not a trial: the prosecution presents no evidence, no witnesses testify, and nobody decides whether you are guilty. And it is not a negotiation: the judge does not hear arguments about the facts. It is a procedural hearing that puts the case on the rails — charges confirmed, rights explained, plea entered, release decided, next date set. That matters because the arraignment is a &quot;critical stage&quot; of a criminal case: in <em>Hamilton v. Alabama</em> (1961), the Supreme Court held that a defendant has the right to a lawyer at arraignment, because what happens there — above all, the plea — can shape the whole case.</p>
+          <p>An arraignment is the first formal court appearance in a criminal case. The judge tells you, on the record, what crime the state says you committed, makes sure you understand your rights, and asks how you plead. In federal court it is governed by <a href="https://www.law.cornell.edu/rules/frcrmp/rule_10" target="_blank" rel="noreferrer">Rule 10 of the Federal Rules of Criminal Procedure</a>; state courts follow their own rules, but the shape of the hearing is similar across the country.</p>
+          <p>Two things an arraignment is not. It is not a trial: the prosecution presents no evidence, no witnesses testify, and nobody decides whether you are guilty. And it is not a negotiation: the judge does not hear arguments about the facts. It is a procedural hearing that puts the case on the rails — charges confirmed, rights explained, plea entered, release decided, next date set. That matters because the arraignment is a &quot;critical stage&quot; of a criminal case: in <em><a href="https://www.law.cornell.edu/supremecourt/text/368/52" target="_blank" rel="noreferrer">Hamilton v. Alabama</a></em> (1961), the Supreme Court held that a defendant has the right to a lawyer at arraignment, because what happens there — above all, the plea — can shape the whole case.</p>
 
           <h2>Arraignment vs initial appearance — what is the difference?</h2>
           <p>People often confuse the arraignment with the initial appearance, because in many courts they happen at the same hearing. They are different steps, and the difference is worth knowing.</p>
@@ -64,7 +174,7 @@ export default function WhatHappensAtAnArraignmentPage() {
 
           <h2>Your rights at arraignment</h2>
           <p>Three constitutional rights sit at the centre of the hearing, and the judge must make sure you understand each one.</p>
-          <p><strong>The right to a lawyer.</strong> The Sixth Amendment guarantees the right to counsel in all criminal prosecutions, and the Supreme Court has held specifically that arraignment is a &quot;critical stage&quot; that triggers this right. If you cannot afford a private lawyer, the court must appoint one — usually a public defender — at no cost to you. If you cannot afford an attorney, see our guide to <Link href="/blog/cannot-afford-attorney-options">what to do if you cannot afford an attorney</Link>, and for what the first meeting is like, see our guide to <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link>.</p>
+          <p><strong>The right to a lawyer.</strong> The <a href="https://www.law.cornell.edu/constitution/sixth_amendment" target="_blank" rel="noreferrer">Sixth Amendment</a> guarantees the right to counsel in all criminal prosecutions, and the Supreme Court has held specifically that arraignment is a &quot;critical stage&quot; that triggers this right. If you cannot afford a private lawyer, the court must appoint one — usually a public defender — at no cost to you. If you cannot afford an attorney, see our guide to <Link href="/blog/cannot-afford-attorney-options">what to do if you cannot afford an attorney</Link>, and for what the first meeting is like, see our guide to <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link>.</p>
           <p><strong>The right to remain silent.</strong> The Fifth Amendment protects you against self-incrimination, which means you cannot be forced to testify against yourself. Anything you say during the hearing can be used against you later — so the arraignment is not the place to explain your side of the story, argue with the prosecutor, or answer questions about the facts. Say only what the judge asks, and answer through your lawyer when you have one.</p>
           <p><strong>The right to know the charges and to a trial.</strong> You have the right to be told exactly what you are accused of and which law you are said to have broken, and to receive a copy of the charging document. You also have the right to a trial — by jury for most serious charges — and to make the prosecution prove its case beyond a reasonable doubt. You are presumed innocent until proven guilty, and the burden of proof rests on the prosecution. These rights apply whether the charge is a felony or a misdemeanour — see our guide to <Link href="/blog/felony-vs-misdemeanor-whats-the-difference">felony vs misdemeanour</Link> for the difference in detail.</p>
 
@@ -101,6 +211,20 @@ export default function WhatHappensAtAnArraignmentPage() {
           <p>An arraignment is a short procedural hearing: charges are read, rights are explained, a plea is entered, and bail is decided. No evidence is presented and no verdict is reached. A trial is where the prosecution presents evidence and witnesses, the defence responds, and a judge or jury decides whether the charges are proven beyond a reasonable doubt.</p>
 
           <p>An arraignment is short and formal, but its three decisions — your plea, your lawyer and your release — follow the case to its end. Go in knowing the steps, say as little as possible about the facts, and get a lawyer involved before the hearing, not after. If you need help finding one, start with our guides to <Link href="/blog/choose-right-type-attorney">choosing the right type of attorney</Link> and <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcrmp/rule_10" target="_blank" rel="noreferrer">Rule 10. Arraignment — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/frcrmp/rule_5" target="_blank" rel="noreferrer">Rule 5. Initial Appearance — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/constitution/sixth_amendment" target="_blank" rel="noreferrer">Sixth Amendment — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/supremecourt/text/368/52" target="_blank" rel="noreferrer">Hamilton v. Alabama, 368 U.S. 52 — Cornell LII</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=criminal-defense">Find a criminal defense attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

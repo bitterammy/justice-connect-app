@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is a Demand Letter and When Should You Send One?",
   description:
-    "A demand letter is a written notice asking someone to pay what they owe or fix a problem before you file a lawsuit. What it should say, when the law requires one, how to write and send it, and what to do if it is ignored.",
+    "A demand letter is a written notice asking someone to pay what they owe or fix a problem before you file a lawsuit. What it should say, when the law",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-demand-letter",
   },
+  openGraph: {
+    title: "What Is a Demand Letter and When Should You Send One?",
+    description: "A demand letter is a written notice asking someone to pay what they owe or fix a problem before you file a lawsuit. What it should say, when the law",
+    url: "https://www.tasdi.foo/blog/what-is-a-demand-letter",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Demand Letter and When Should You Send One?",
+      "datePublished": "2026-11-10",
+      "dateModified": "2026-11-10",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-demand-letter"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a lawyer to write a demand letter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, not for a straightforward, modest dispute — you can write one yourself. But having an attorney write it, or review your draft, gives the letter more weight and catches mistakes. If the amount is large, the other side has an attorney, or a pre-suit notice is required by law, get an attorney involved before you send anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should I give the other side to respond?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most people allow 10 to 14 calendar days from the date the recipient receives the letter. Some laws require longer waiting periods — 30 days or more for certain consumer protection, insurance, and medical malpractice claims — so check whether any specific law governs your type of claim before setting the date. Always state the deadline as an exact calendar date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I send a demand letter and nothing happens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Then the next step is usually a lawsuit: small claims court for modest amounts, or a regular civil filing for larger ones, usually with an attorney. The letter still helps, because it shows the court you tried to settle first and it fixes the date from which interest or penalties may run."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a demand letter be used against me in court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in some circumstances. Anything you write can be shown to a judge, which is why the letter should stick to facts you can prove and avoid admissions, exaggerations, and threats. Settlement offers are generally protected: under Federal Rule of Evidence 408, evidence of settlement offers and statements made during negotiations generally cannot be used to prove or disprove the validity or amount of a claim. Marking a settlement offer \"Without Prejudice\" signals that it was made to negotiate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I send a demand letter by email or by post?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send it by post, using USPS Certified Mail with Return Receipt Requested, so you have proof of delivery. Email alone is usually not enough proof, because the recipient can say they never saw it. Sending a copy by email as well is a reasonable extra step, and it gives the recipient a faster way to reply."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a demand letter required before I can sue?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the type of claim and the state. Most civil disputes do not legally require one, but several categories do — including many security deposit claims, some consumer protection claims, insurance bad-faith claims, and medical malpractice cases in a number of states. Check the rules for your claim and your state before you file."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Demand Letter and When Should You Send One?",
+          "item": "https://www.tasdi.foo/blog/what-is-a-demand-letter"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsADemandLetterPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Demand Letter and When Should You Send One?</h1>
-        <p className="small muted mb-3">10 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-10">10 November 2026</time> · Last updated 10 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Demand-letter rules, deadlines, and pre-suit requirements vary by state and by the type of claim, and only a licensed attorney in your state can advise you on your specific situation. If the amount at stake is large, or the other side has an attorney, speak to an attorney before you send anything.</p>
@@ -32,7 +142,7 @@ export default function WhatIsADemandLetterPage() {
           <h2>When the law requires a demand letter</h2>
           <p>Most civil disputes do not legally require a demand letter before you file suit — but several common categories do, and missing the requirement can delay or even defeat your case. The rules come from state law, so the details vary, but the categories below are the ones that most often catch people out.</p>
           <p>Security deposits are the classic example. Many states require a tenant to send a written demand for the return of a deposit before suing a landlord, and some require the landlord to have had a set number of days to respond. Consumer protection claims are another: several state consumer protection statutes require a written demand, with a waiting period of 30 days or more, before a lawsuit can be filed. Insurance bad-faith claims often require a written demand as well, giving the insurer a chance to pay the claim before it faces a lawsuit.</p>
-          <p>Medical malpractice cases in a number of states require a pre-suit notice letter, with a waiting period before the lawsuit can proceed — and in some states the letter must include specific information, such as the opinion of a qualified medical expert. Breach-of-warranty claims can also require written notice: under the federal Magnuson-Moss Warranty Act, and under the Uniform Commercial Code, a buyer who accepts goods generally must notify the seller of a breach within a reasonable time or lose the right to a remedy. Construction disputes, homeowners association disputes, and some employment claims have their own pre-suit notice rules in particular states.</p>
+          <p>Medical malpractice cases in a number of states require a pre-suit notice letter, with a waiting period before the lawsuit can proceed — and in some states the letter must include specific information, such as the opinion of a qualified medical expert. Breach-of-warranty claims can also require written notice: under the federal <a href="https://www.law.cornell.edu/uscode/text/15/chapter-50" target="_blank" rel="noreferrer">Magnuson-Moss Warranty Act</a>, and under the <a href="https://www.law.cornell.edu/wex/uniform_commercial_code" target="_blank" rel="noreferrer">Uniform Commercial Code</a>, a buyer who accepts goods generally must notify the seller of a breach within a reasonable time or lose the right to a remedy. Construction disputes, homeowners association disputes, and some employment claims have their own pre-suit notice rules in particular states.</p>
           <p>The practical point is this: before you file any lawsuit, check whether your type of claim has a pre-suit demand requirement in your state. Your state bar association, your local court&apos;s self-help pages, or an attorney can confirm it. If a requirement exists, the demand letter is not optional, and the waiting period is not a suggestion — filing before it expires can get the case dismissed, and you may have to start again.</p>
 
           <h2>When to send one even if it is not required</h2>
@@ -109,6 +219,14 @@ export default function WhatIsADemandLetterPage() {
             <li>Is the tone calm and businesslike, with no threats of criminal action or publicity?</li>
             <li>Have you kept copies of everything, including the mailing receipt and return receipt?</li>
             <li>If the amount is large or the other side has an attorney, have you spoken to an attorney first?</li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/fre/rule_408" target="_blank" rel="noreferrer">Rule 408. Compromise Offers and Negotiations — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-50" target="_blank" rel="noreferrer">15 U.S.C. Chapter 50 — Consumer Product Warranties — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/settlement" target="_blank" rel="noreferrer">Settlement — Cornell LII (Wex)</a></li>
           </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>

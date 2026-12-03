@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "What Happens If You Lose a Lawsuit? Judgment, Costs, Appeals, and What Comes Next",
   description:
-    "Losing a lawsuit usually means a money judgment against you: damages, court costs, and sometimes the other side's attorney fees. How judgments work, what you may owe, appeals and deadlines, how collection works, and what to do if you cannot pay.",
+    "Losing a lawsuit usually means a money judgment against you: damages, court costs, and sometimes the other side's attorney fees. How judgments work, what",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-happens-if-you-lose-a-lawsuit",
   },
+  openGraph: {
+    title: "What Happens If You Lose a Lawsuit? Judgment, Costs, Appeals, and What Comes Next",
+    description: "Losing a lawsuit usually means a money judgment against you: damages, court costs, and sometimes the other side's attorney fees. How judgments work, what",
+    url: "https://www.tasdi.foo/blog/what-happens-if-you-lose-a-lawsuit",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Happens If You Lose a Lawsuit? Judgment, Costs, Appeals, and What Comes Next",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-happens-if-you-lose-a-lawsuit"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens if I lose a lawsuit and cannot pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The judgment stays in force and the winning side can enforce it — by wage garnishment, bank levy, or a lien on property, subject to your state's exemptions. Talk to the other side about a payment plan, or a lump sum for less than the full amount. If you genuinely cannot pay, check what property and income are protected in your state, and speak to an attorney about your options, which may include bankruptcy for debts that can be discharged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to pay the other side's attorney fees if I lose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not, under the American Rule: each side generally pays its own attorney fees. The exceptions are a fee-shifting statute, a fee-shifting clause in a contract, or a court sanction for misconduct. Your own attorney's fees depend on your fee agreement — hourly fees are owed whether you win or lose, while a contingency fee is generally not owed if you lose, though case costs may still be your responsibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to appeal after losing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In federal civil cases, generally 30 days from the date the judgment is entered. State deadlines vary, but many states also use 30 days, and some allow longer. The deadline is strict and rarely extended, so find out your exact deadline, in writing, on the day the judgment is entered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I appeal if I lose in small claims court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your state. In many states only the defendant can appeal a small claims judgment; in some, either side can appeal, and in others the appeal is a completely new trial in a higher court. The deadline is often short. Check your state's rule on the court's self-help pages or with an attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my wages if I lose a lawsuit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The winning side can ask the court to garnish your wages — your employer takes part of your pay and sends it to the creditor. Federal law caps garnishment for ordinary debts at 25 percent of disposable earnings, or the amount by which weekly earnings exceed 30 times the federal minimum wage, whichever is less, and many states protect more. Some income, such as Social Security benefits, is generally protected from garnishment for most private debts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a judgment be removed or cancelled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A judgment can be reversed on appeal, or set aside by the same court in limited circumstances — for example, if it was entered by default and you were never properly served, or for mistake or newly discovered evidence under rules such as Federal Rule of Civil Procedure 60. A judgment can also be discharged in bankruptcy, if the debt is one that can be discharged. In most other cases, a judgment stands until it is paid, settled, or expires under your state's rules — and in many states it can be renewed before it expires."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Happens If You Lose a Lawsuit? Judgment, Costs, Appeals, and What Comes Next",
+          "item": "https://www.tasdi.foo/blog/what-happens-if-you-lose-a-lawsuit"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatHappensIfYouLoseALawsuitPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Happens If You Lose a Lawsuit? Judgment, Costs, Appeals, and What Comes Next</h1>
-        <p className="small muted mb-3">11 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-11">11 November 2026</time> · Last updated 11 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. What happens after you lose a lawsuit depends on the type of case, the court, and the law of your state, and the deadlines are strict. Only a licensed attorney in your state can advise you on your specific situation. If you have just lost a case, or a judgment has been entered against you, speak to an attorney promptly — some of your options expire within days or weeks.</p>
@@ -31,7 +141,7 @@ export default function WhatHappensIfYouLoseALawsuitPage() {
 
           <h2>What you owe: damages and court costs</h2>
           <p>The largest part of what you owe after losing is usually the damages — the money the court found you liable for. How damages are calculated depends entirely on the type of case: in a contract case it is usually the loss caused by the breach; in a personal injury case it is medical costs, lost earnings, and compensation for pain and the effects of the injury; in a property case it may be the cost of repair or the drop in value. The judge or jury decides the amount from the evidence presented, and the judgment states the exact figure.</p>
-          <p>On top of damages, the losing side usually pays court costs. Under the federal rule, Federal Rule of Civil Procedure 54(d)(1), costs should be allowed to the prevailing party, and most states have a similar rule. "Costs" here has a specific legal meaning: it covers the taxable expenses of running the case, not the full cost of the lawyers. Under the federal statute, 28 U.S.C. section 1920, taxable costs include court filing fees, fees for transcripts, witness fees and travel expenses, the cost of making copies of documents used in the case, and interpreter fees. In a case with several depositions and extensive document production, these can add up to several thousand dollars, even though they are much smaller than the attorney fees.</p>
+          <p>On top of damages, the losing side usually pays court costs. Under the federal rule, <a href="https://www.law.cornell.edu/rules/frcp/rule_54" target="_blank" rel="noreferrer">Federal Rule of Civil Procedure 54(d)(1)</a>, costs should be allowed to the prevailing party, and most states have a similar rule. "Costs" here has a specific legal meaning: it covers the taxable expenses of running the case, not the full cost of the lawyers. Under the federal statute, <a href="https://www.law.cornell.edu/uscode/text/28/1920" target="_blank" rel="noreferrer">28 U.S.C. section 1920</a>, taxable costs include court filing fees, fees for transcripts, witness fees and travel expenses, the cost of making copies of documents used in the case, and interpreter fees. In a case with several depositions and extensive document production, these can add up to several thousand dollars, even though they are much smaller than the attorney fees.</p>
           <p>Interest can add to the amount as well. Many judgments carry post-judgment interest, which runs from the date the judgment is entered until it is paid — the rate depends on the law that applies, and in federal court it is set by 28 U.S.C. section 1961. Some cases also carry pre-judgment interest, covering the period before the judgment. Interest is easy to overlook, and it is one reason a judgment grows if it is left unpaid: the amount owed is not frozen on the day the judgment is entered.</p>
           <p>The practical point is that the number in the judgment is rarely the final number you pay. Damages, plus costs, plus interest, plus — in some cases — the other side's attorney fees, is the real total. Before you decide whether to appeal, negotiate, or make payment arrangements, get the full figure from the judgment itself, and ask your attorney to work out what it will be after interest if payment takes time.</p>
 
@@ -47,10 +157,10 @@ export default function WhatHappensIfYouLoseALawsuitPage() {
           <h2>Appeals: your options and their deadlines</h2>
           <p>Losing at trial is not always the end. In most cases you have the right to appeal to a higher court, but an appeal is not a second trial, and the deadlines are short and strict.</p>
           <p>An appeal argues that the trial court made a legal error — that the judge applied the wrong law, admitted evidence that should have been excluded, gave the jury wrong instructions, or reached a decision no reasonable view of the evidence could support. The appeals court does not hear witnesses again or decide the facts from scratch. It reviews the record of what happened at trial and decides whether a legal mistake affected the result. That is why appeals are hard to win: the appeals court gives considerable deference to the trial court's findings of fact, and it will only reverse the judgment if it finds an error that mattered.</p>
-          <p>The deadline to appeal is the most important thing to know after losing. In federal civil cases, the notice of appeal must generally be filed within 30 days after the judgment is entered, under Rule 4(a) of the Federal Rules of Appellate Procedure. State deadlines vary, but many states also use 30 days, and some allow longer. Missing the deadline usually ends the right to appeal entirely — courts enforce these deadlines strictly, and "I did not know" is not an excuse. If you are considering an appeal, the first step is to find out your deadline in writing, from the judgment or from your attorney, on the day the judgment is entered.</p>
+          <p>The deadline to appeal is the most important thing to know after losing. In federal civil cases, the notice of appeal must generally be filed within 30 days after the judgment is entered, under <a href="https://www.law.cornell.edu/rules/frap/rule_4" target="_blank" rel="noreferrer">Rule 4(a) of the Federal Rules of Appellate Procedure</a>. State deadlines vary, but many states also use 30 days, and some allow longer. Missing the deadline usually ends the right to appeal entirely — courts enforce these deadlines strictly, and "I did not know" is not an excuse. If you are considering an appeal, the first step is to find out your deadline in writing, from the judgment or from your attorney, on the day the judgment is entered.</p>
           <p>Appealing also costs money. There is a filing fee, and you will usually need the trial transcript prepared, which can be expensive in a long case. Your attorney will charge for the appeal as well, and the work is specialised — appellate practice is different from trial practice, and some people hire a different attorney for the appeal. If you cannot afford an appeal, discuss the options with your attorney: in some cases the other side will agree to a payment arrangement while the appeal is pending, and in some situations a court will allow an appeal to proceed with reduced fees for a person who qualifies.</p>
           <p>While an appeal is pending, the judgment does not automatically stop being enforceable. In many courts you must post a bond, or ask the court for a stay, to prevent the winning side from collecting while the appeal runs. If you do not get a stay, the other side can begin enforcement even though you have appealed. This is another reason to act quickly: the stay and the bond need to be arranged within days of the judgment, not weeks.</p>
-          <p>There are also options short of a full appeal. Under Federal Rule of Civil Procedure 59, a party can ask the same judge to alter or amend the judgment, or to order a new trial, generally within 28 days after the judgment is entered. Under Rule 60, a party can ask for relief from a judgment for reasons such as mistake, newly discovered evidence, or fraud — but these motions are narrow, they are not a substitute for an appeal, and filing one does not always extend the appeal deadline. The choice between a post-trial motion and an appeal, and the order in which to file them, is a decision to make with an attorney, quickly, because the clocks run at the same time.</p>
+          <p>There are also options short of a full appeal. Under <a href="https://www.law.cornell.edu/rules/frcp/rule_59" target="_blank" rel="noreferrer">Federal Rule of Civil Procedure 59</a>, a party can ask the same judge to alter or amend the judgment, or to order a new trial, generally within 28 days after the judgment is entered. Under Rule 60, a party can ask for relief from a judgment for reasons such as mistake, newly discovered evidence, or fraud — but these motions are narrow, they are not a substitute for an appeal, and filing one does not always extend the appeal deadline. The choice between a post-trial motion and an appeal, and the order in which to file them, is a decision to make with an attorney, quickly, because the clocks run at the same time.</p>
 
           <table>
             <tr><th>What you may owe after losing</th><th>When it applies</th><th>What decides the amount</th></tr>
@@ -127,6 +237,15 @@ export default function WhatHappensIfYouLoseALawsuitPage() {
             <li>Have you kept copies of the judgment, every letter, and every payment?</li>
           </ul>
           <p>Losing a lawsuit is a setback, not necessarily the end of the matter. The judgment sets out what you owe, the deadlines set out how long you have to challenge it, and the law sets out what is protected while you deal with it. What matters most is speed: read the judgment, find your deadline, and get advice while your options are still open. If you need help finding an attorney, our guide to <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link> explains how that meeting works, and our guide to <Link href="/blog/cannot-afford-attorney-options">what to do if you cannot afford an attorney</Link> covers the low-cost and free options. For the costs side of the picture, see our guides to <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> and <Link href="/blog/what-is-small-claims-court">small claims court</Link>.</p>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_59" target="_blank" rel="noreferrer">Rule 59. New Trial; Altering or Amending a Judgment — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_60" target="_blank" rel="noreferrer">Rule 60. Relief from a Judgment or Order — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/28/1920" target="_blank" rel="noreferrer">28 U.S.C. § 1920 (Taxation of Costs) — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/frap/rule_4" target="_blank" rel="noreferrer">Rule 4. Appeal as of Right — When Taken — Cornell LII</a></li>
+          </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
