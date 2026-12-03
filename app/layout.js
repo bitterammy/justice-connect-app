@@ -23,7 +23,7 @@ export const metadata = {
     title: "Justice Connect — Find a USA Attorney You Can Trust",
     description:
       "Free USA attorney directory. Search by state and practice area, read legal guides, and connect with real attorneys.",
-    url: "https://tasdi.foo",
+    url: "https://www.tasdi.foo",
     siteName: "Justice Connect",
     type: "website",
   },
