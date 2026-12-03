@@ -44,6 +44,10 @@ export default async function RootLayout({ children }) {
   try { settings = await getSettings(); } catch { /* db not configured yet */ }
   return (
     <html lang="en">
+      <head>
+        <meta name="google-adsense-account" content="ca-pub-7413350411605789" />
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7413350411605789" crossOrigin="anonymous"></script>
+      </head>
       <body className={`${playfair.variable} ${jost.variable}`}>
         <Providers>
         {settings.announcement ? (
