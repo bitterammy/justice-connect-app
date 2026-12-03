@@ -2,10 +2,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Stars from "@/components/Stars";
 import { FavoriteButton, ReviewForm, AppointmentForm } from "@/components/AttorneyActions";
-import { getAttorney, listReviews, isFavorite } from "@/lib/db";
+import { getAttorney, listAttorneys, listReviews, isFavorite } from "@/lib/db";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 import { practiceAreaBySlug, stateName } from "@/lib/content";
+import { STATIC_GUIDES } from "@/lib/static-guides";
 
 export const dynamic = "force-dynamic";
 
@@ -19,6 +20,60 @@ function trimAtWord(text, max) {
   const lastSpace = cut.lastIndexOf(" ");
   if (lastSpace > 0) return cut.slice(0, lastSpace).replace(/[,;:]+$/, "");
   return cut;
+}
+
+// Related-guide lookup: practice-area slug -> real /blog guide slugs.
+// Every slug below was verified against STATIC_GUIDES in lib/static-guides.js;
+// relatedGuidesFor() still drops any slug that does not resolve, so a
+// removed guide can never produce a dead link. Titles always come from
+// STATIC_GUIDES — never hardcoded here.
+const GUIDE_MAP = {
+  "personal-injury": ["what-to-do-after-a-car-accident", "what-is-negligence-and-how-do-you-prove-it", "slip-and-fall-claims", "dog-bite-claims", "defective-product-claims", "burn-injury-claims", "spinal-cord-injury-claims", "traumatic-brain-injury-claims", "birth-injury-claims", "construction-accident-claims", "nursing-home-abuse-claims", "wrongful-death-claims"],
+  "car-accidents": ["what-to-do-after-a-car-accident"],
+  "truck-accidents": ["truck-accident-claims"],
+  "motorcycle-accidents": ["motorcycle-accident-claims"],
+  "pedestrian-accidents": ["pedestrian-accident-claims"],
+  "bicycle-accidents": ["bicycle-accident-claims"],
+  "slip-and-fall": ["slip-and-fall-claims"],
+  "dog-bites": ["dog-bite-claims"],
+  "wrongful-death": ["wrongful-death-claims"],
+  "defective-products": ["defective-product-claims"],
+  "birth-injury": ["birth-injury-claims"],
+  "traumatic-brain-injury": ["traumatic-brain-injury-claims"],
+  "spinal-cord-injury": ["spinal-cord-injury-claims"],
+  "burn-injuries": ["burn-injury-claims"],
+  "construction-accidents": ["construction-accident-claims"],
+  "nursing-home-abuse": ["nursing-home-abuse-claims"],
+  "criminal-defense": ["what-happens-at-an-arraignment", "what-is-a-grand-jury-and-how-does-it-work", "what-happens-at-a-preliminary-hearing", "what-is-bail-and-how-does-it-work", "felony-vs-misdemeanor-whats-the-difference", "what-is-a-plea-bargain-and-should-you-accept-one"],
+  "dui-defense": ["what-is-bail-and-how-does-it-work", "felony-vs-misdemeanor-whats-the-difference"],
+  "family-law": ["what-is-a-restraining-order-and-how-to-get-one"],
+  "estate-planning": ["what-is-probate-and-how-long-does-it-take", "what-is-a-trust-and-do-you-need-one", "what-happens-if-you-die-without-a-will", "living-will-vs-advance-directive", "what-is-a-power-of-attorney-and-when-do-you-need-one"],
+  "medical-malpractice": ["birth-injury-claims", "what-is-negligence-and-how-do-you-prove-it"],
+  "workers-compensation": ["construction-accident-claims"],
+  "civil-rights": ["what-is-a-class-action-lawsuit"],
+  "business-law": ["what-is-a-demand-letter", "how-to-respond-to-a-cease-and-desist-letter", "mediation-vs-arbitration"],
+};
+
+// General hiring guides, used only to fill up to 4 related guides when
+// the attorney's practice areas yield fewer area-specific ones.
+const GENERAL_GUIDES = ["verify-attorney-license-disciplinary-history", "what-to-expect-first-consultation", "choose-right-type-attorney", "how-attorney-fees-work", "cannot-afford-attorney-options", "attorney-client-privilege-explained", "red-flags-choosing-attorney", "organise-documents-before-meeting-attorney", "what-is-a-retainer-agreement", "how-to-file-a-complaint-against-an-attorney", "lawyer-vs-attorney-whats-the-difference"];
+
+// At most 4 guides: area-specific first (practice areas in order,
+// deduped), then general hiring guides to fill. Slugs that do not resolve
+// in STATIC_GUIDES are skipped.
+function relatedGuidesFor(practiceAreaSlugs) {
+  const seen = new Set();
+  const out = [];
+  const add = (slug) => {
+    if (out.length >= 4 || seen.has(slug)) return;
+    const guide = STATIC_GUIDES.find((g) => g.slug === slug);
+    if (!guide) return;
+    seen.add(slug);
+    out.push(guide);
+  };
+  (practiceAreaSlugs || []).forEach((area) => (GUIDE_MAP[area] || []).forEach(add));
+  GENERAL_GUIDES.forEach(add);
+  return out;
 }
 
 // Honest profile description built only from what the profile actually
@@ -88,6 +143,25 @@ export default async function AttorneyPage({ params }) {
     }
   } catch { /* db not configured */ }
   if (!attorney) notFound();
+
+  // Other real attorneys in the same state, same city first. Fetched in
+  // its own try/catch so a failure just omits the section and never
+  // breaks the page.
+  let otherAttorneys = [];
+  try {
+    if (attorney.state) {
+      const rows = await listAttorneys({ state: attorney.state, limit: 12 });
+      const sameCity = (rows || []).filter((o) => o.id !== attorney.id && o.city && attorney.city && String(o.city).toLowerCase() === String(attorney.city).toLowerCase());
+      const rest = (rows || []).filter((o) => o.id !== attorney.id && !sameCity.some((s) => s.id === o.id));
+      otherAttorneys = [...sameCity, ...rest].slice(0, 4);
+    }
+  } catch { /* omit the section */ }
+
+  const relatedGuides = relatedGuidesFor(attorney.practiceAreas || []);
+  const firstArea = (attorney.practiceAreas || []).length > 0 ? practiceAreaBySlug(attorney.practiceAreas[0]) : null;
+  const otherHeadingLoc = otherAttorneys.some((o) => o.city && attorney.city && String(o.city).toLowerCase() === String(attorney.city).toLowerCase())
+    ? [attorney.city, stateName(attorney.state)].filter(Boolean).join(", ")
+    : stateName(attorney.state);
 
   const areas = (attorney.practiceAreas || []).map((s) => practiceAreaBySlug(s)?.name || s);
   const loc = [attorney.city, stateName(attorney.state)].filter(Boolean).join(", ");
@@ -191,6 +265,26 @@ export default async function AttorneyPage({ params }) {
             ))}
 
             <div className="mt-3"><ReviewForm attorneyId={attorney.id} /></div>
+
+            {relatedGuides.length > 0 && (
+              <><h2 className="mt-3">Related legal guides</h2>
+              <div className="prose mt-1"><ul>{relatedGuides.map((g) => <li key={g.slug}><Link href={`/blog/${g.slug}`}>{g.title}</Link></li>)}</ul></div></>
+            )}
+
+            {otherAttorneys.length > 0 && (
+              <><h2 className="mt-3">Other attorneys in {otherHeadingLoc || "this state"}</h2>
+              <div className="prose mt-1"><ul>{otherAttorneys.map((o) => {
+                const oAreas = (o.practiceAreas || []).map((s) => practiceAreaBySlug(s)?.name || s).slice(0, 3);
+                const oLoc = [o.city, stateName(o.state)].filter(Boolean).join(", ");
+                const oDetail = [o.firm, oLoc, oAreas.join(", ")].filter(Boolean).join(" \u00b7 ");
+                return (<li key={o.id}><Link href={`/attorneys/${o.id}`}>{o.name}</Link>{oDetail ? <span className="small muted"> \u2014 {oDetail}</span> : null}</li>);
+              })}</ul></div></>
+            )}
+
+            {firstArea?.description && (
+              <><h2 className="mt-3">About {firstArea.name}</h2>
+              <div className="prose mt-1"><p>{firstArea.description}</p><p><Link href={`/practice-areas/${firstArea.slug}`}>Learn more about {firstArea.name}</Link></p></div></>
+            )}
           </div>
 
           <div>
