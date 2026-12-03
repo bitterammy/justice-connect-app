@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Stars from "./Stars";
+import { apiUrl } from "@/lib/api-url";
 
 export default function ReviewModTable({ reviews }) {
   const router = useRouter();
@@ -10,7 +11,7 @@ export default function ReviewModTable({ reviews }) {
 
   async function act(id, status) {
     setBusy(id);
-    await fetch(`/api/reviews/${id}`, {
+    await fetch(apiUrl(["reviews", id]), {
       method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ status }),
     });
     setBusy(null); router.refresh();
@@ -18,7 +19,7 @@ export default function ReviewModTable({ reviews }) {
   async function remove(id) {
     if (!confirm("Delete this review permanently?")) return;
     setBusy(id);
-    await fetch(`/api/reviews/${id}`, { method: "DELETE" });
+    await fetch(apiUrl(["reviews", id]), { method: "DELETE" });
     setBusy(null); router.refresh();
   }
 
@@ -50,3 +51,4 @@ export default function ReviewModTable({ reviews }) {
     </div>
   );
 }
+
