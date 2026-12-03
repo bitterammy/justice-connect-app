@@ -40,6 +40,67 @@ const guideJsonLd = {
       }
     },
     {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What if I do not have all the documents yet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Go to the meeting anyway, with what you have and a list of what is missing. The attorney can tell you which documents matter most. Do not delay the consultation while you chase paperwork — a deadline may be running."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I bring originals or copies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Copies. Bring copies for the attorney to keep and keep the originals safe at home, unless the attorney specifically asks for originals. Never write on originals or remove pages from them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I bring someone with me to the meeting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often yes, but call the office ahead and ask. A spouse, interpreter, or support person can help, but a third party in the room can affect attorney-client privilege."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I organise digital evidence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export full message threads rather than cropped screenshots, keep the original files, and name files descriptively — Lease_Agreement_March_2026.pdf rather than IMG_4387.pdf. Ask the lawyer how to preserve electronic evidence before you delete or edit anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do with documents I am not sure are relevant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put them in a separate \"possibly relevant\" pile and mention it. The attorney can decide in seconds whether something matters. Do not throw anything away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I not bring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unrelated paperwork, endless duplicate copies, and long written arguments about why you are right. The attorney needs facts and evidence, not a 50-page case for your side."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a deadline is about to expire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tell the office when you schedule the appointment, and put the deadline paper on top of the stack. Personal injury deadlines range from one to six years depending on the state."
+          }
+        }
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {

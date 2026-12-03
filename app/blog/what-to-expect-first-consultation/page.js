@@ -40,6 +40,83 @@ const guideJsonLd = {
       }
     },
     {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a first consultation usually last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most initial meetings last between 30 minutes and one hour, although complex matters may require additional time depending on the amount of documentation and detail involved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I bring someone with me to the consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, many attorneys allow you to bring a trusted friend, family member, or business partner — but confirm in advance, because a third party in the room can affect confidentiality protections."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the first consultation always free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Many personal injury and criminal defence attorneys offer free consultations, but family, estate and corporate lawyers often charge. Confirm the cost when you schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the attorney tell me immediately if I have a strong case?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often they will give a preliminary opinion during the consultation, but a full evaluation may require additional document review or investigation before a reliable assessment is possible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the attorney says I have no case?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask them to explain why. Attorneys sometimes decline because another lawyer is better suited, or because the evidence or a deadline makes the matter unviable. A second opinion is reasonable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I take notes during the consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Notes help you remember key advice, timelines, and next steps, and make it easier to compare attorneys if you meet more than one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my issue be resolved in the first meeting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While some straightforward matters may be addressed quickly, most legal issues require additional steps beyond the initial consultation. The first meeting typically focuses on evaluation, strategy discussion, and planning next actions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I wear to a consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no dress code. Wear whatever you are comfortable in — the attorney is evaluating your matter, not your appearance. Neat, ordinary clothes are more than enough."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I fire my attorney later if the relationship does not work out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can discharge your attorney at any time, with or without cause, although you should confirm what you owe for work already done and make sure your file and deadlines are handed over safely."
+          }
+        }
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {

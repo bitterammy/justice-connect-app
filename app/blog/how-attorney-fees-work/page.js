@@ -40,6 +40,75 @@ const guideJsonLd = {
       }
     },
     {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much do lawyers usually charge per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Roughly $150 to $250 per hour for a junior associate in a small market, and $500 to $1,000 or more for a senior partner in a major city."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a typical contingency fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About one-third (33%) for cases settling before a lawsuit is filed, rising to about 40% in active litigation, on a sliding scale in the written agreement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the $100,000 settlement example work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With a $100,000 settlement, $10,000 in expenses, and a one-third fee: if the fee is calculated first, you receive about $56,667; if expenses are deducted first, you receive $60,000."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a lawyer charge a contingency fee for a criminal case or a divorce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Contingency fees are prohibited in criminal defence and in divorce or custody matters where the fee depends on the outcome. An offer of contingency there is an ethics red flag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an evergreen retainer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An agreement requiring you to maintain a minimum balance in the trust account at all times — for example, $2,000 — topping it up whenever it drops below that threshold."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are personal injury settlements taxable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compensatory damages for personal physical injury are excluded from income, but punitive damages are always taxable, and emotional-distress-only settlements are taxable. Under Commissioner v. Banks, you report the full settlement including your lawyer's share."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change lawyers in the middle of a case?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — you can discharge counsel at any time. A fired contingency lawyer is typically entitled to quantum meruit, with the original percentage as a ceiling, and the fee is usually split between the old and new lawyer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I think my lawyer overcharged me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most state bars offer fee arbitration: voluntary for clients, mandatory for lawyers once a client files. The ABA model limit is generally four years after the relationship ends or the final bill."
+          }
+        }
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {

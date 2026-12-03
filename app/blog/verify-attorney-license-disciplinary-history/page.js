@@ -40,6 +40,75 @@ const guideJsonLd = {
       }
     },
     {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I verify an attorney's licence for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use your state bar association's free online lawyer directory — usually labelled \"Attorney Search\" or \"Lawyer Lookup\" on the bar's homepage. Search by name or bar number and confirm the status shows active and in good standing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it mean if an attorney is suspended?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the type. An administrative suspension usually means unpaid bar dues or missed continuing education — a paperwork problem, not misconduct. A disciplinary suspension means a tribunal found the lawyer violated conduct rules and pulled their licence as punishment. Check the disciplinary history section to tell them apart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a disbarred lawyer practise law again?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Possibly, but only after petitioning a court for reinstatement. Most states require at least five years before a disbarred attorney can even apply, and reinstatement is far from guaranteed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a clean disciplinary record mean the attorney has never had a complaint?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Investigations are confidential until formal proceedings begin, private reprimands stay hidden, and malpractice lawsuits live in civil court records rather than bar records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check an attorney licensed in more than one state?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run the state bar search in every state where they are licensed, because reciprocal discipline can lag. You can also submit a written request to the ABA's National Lawyer Regulatory Data Bank, the only national repository of public disciplinary actions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is PACER, and what does it cost to search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PACER is the electronic records system for all federal courts. It charges $0.10 per page, capped at 30 pages per document, and you owe nothing until your account accumulates more than $30 in a quarterly billing cycle. Judicial opinions are free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if my attorney steals my money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Report it to your state bar promptly. Every state has a client protection fund reimbursing clients whose attorney stole money or property, with maximum payouts of around $40,000 to $400,000 per claimant depending on the state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know an attorney is who they claim to be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Confirm their bar number through the state bar's own search tool, verify the office address and phone number independently, and call the firm's main number from its own website to confirm the attorney works there."
+          }
+        }
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
