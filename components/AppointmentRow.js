@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { apiUrl } from "@/lib/api-url";
 
 export default function AppointmentRow({ ap, mine }) {
   const [status, setStatus] = useState(ap.status);
@@ -10,7 +11,7 @@ export default function AppointmentRow({ ap, mine }) {
     if (!confirm("Cancel this appointment?")) return;
     setBusy(true);
     try {
-      const res = await fetch(`/api/appointments/${ap.id}`, {
+      const res = await fetch(apiUrl(["appointments", ap.id]), {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ status: "cancelled" }),
@@ -32,3 +33,4 @@ export default function AppointmentRow({ ap, mine }) {
     </tr>
   );
 }
+
