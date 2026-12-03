@@ -129,7 +129,7 @@ export default async function Home() {
       getSettings(),
       countAttorneys(),
     ]);
-  } catch { /* db not configured yet */ }
+  } catch (e) { console.error("Homepage data load failed (db may not be configured yet):", e); }
   // Feature attorneys who show a phone number up front, so visitors can
   // call straight from the homepage.
   const withPhone = attorneys.filter((a) => a.phone);
@@ -142,7 +142,7 @@ export default async function Home() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") /* loophalt: skip=XSS003 loophole: skip=XSS003 — JSON-LD is a static literal defined in this file (no user input); "<" is escaped so the string can never break out of the script tag */ }}
       />
       <section className="hero">
         <div className="hero-inner">
@@ -292,3 +292,4 @@ export default async function Home() {
     </>
   );
 }
+
