@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/dog-bite-claims",
   },
+  openGraph: {
+    title: "Dog Bite Claims: Liability, Compensation and What to Do After an Attack",
+    description: "A guide to dog bite claims: who is liable, what compensation can cover, what to do after a dog attack, and how a claim usually proceeds.",
+    url: "https://www.tasdi.foo/blog/dog-bite-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Dog Bite Claims: Liability, Compensation and What to Do After an Attack",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/dog-bite-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I claim if the dog had never bitten anyone before?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in many states you can. In strict liability states, the owner is liable even if the dog had never bitten before and the owner took care. In other states, you may need to show that the owner knew the dog was dangerous or acted carelessly. The rule that applies depends on your state, so check it early."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the dog owner is a friend or family member?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can still make a claim, and it is usually dealt with through the owner insurance rather than paid by the owner personally. Many people worry about harming a relationship, but a claim is a way of dealing with medical costs and other losses, and the insurer, not the friend or family member, usually pays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a dog bite claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every state sets its own time limit for filing a personal injury lawsuit. The limit usually runs from the date of the attack, although there are exceptions, especially for children. Because missing the deadline can end the claim, check the limit that applies in your state early."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my dog bite claim go to court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most dog bite claims settle through negotiation with the insurer and never reach a trial. A lawsuit may be filed if the insurer denies the claim, disputes liability or makes an offer that does not reflect the losses. Even after a lawsuit is filed, many cases settle before trial, during discovery or mediation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if my child was bitten by a dog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A claim can be brought on behalf of a child, usually by a parent or guardian. Children are treated differently from adults, because they may not understand the risk of approaching a dog. Scarring and emotional effects can be significant for a child, and future treatment may be part of the claim. Special rules may apply to settlements for children."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the owner says I provoked the dog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You may still be able to recover compensation, reduced to reflect your share of fault, depending on the rules in your state. Provocation is a defence in some states and only a reduction in others, and children are treated differently. Evidence about what happened, including witness accounts, is central to this question."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dog Bite Claims: Liability, Compensation and What to Do After an Attack",
+          "item": "https://www.tasdi.foo/blog/dog-bite-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function DogBiteClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Dog Bite Claims: Liability, Compensation and What to Do After an Attack</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -96,6 +206,19 @@ export default function DogBiteClaimsPage() {
           <p>You may still be able to recover compensation, reduced to reflect your share of fault, depending on the rules in your state. Provocation is a defence in some states and only a reduction in others, and children are treated differently. Evidence about what happened, including witness accounts, is central to this question.</p>
 
           <p>A dog bite can leave physical and emotional scars, but a claim does not have to be a mystery. Get medical care promptly, identify the dog and its owner, report the attack, and keep careful records. If the injuries are serious or liability is disputed, speak to a licensed personal injury attorney about your options. To learn more, visit our <Link href="/practice-areas/dog-bites">dog bites practice area</Link> and our <Link href="/practice-areas/personal-injury">personal injury practice area</Link>, or read our guides to <Link href="/blog/what-is-negligence-and-how-do-you-prove-it">proving negligence</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/strict_liability" target="_blank" rel="noreferrer">Strict Liability — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=dog-bites">Find a dog bites attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

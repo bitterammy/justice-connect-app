@@ -3,20 +3,77 @@ import Link from "next/link";
 export const metadata = {
   title: "What to Do If You Cannot Afford an Attorney",
   description:
-    "General information on options when hiring an attorney feels out of reach: legal aid, pro bono help, law school clinics, limited-scope services, payment plans, and contingency fees — and how to find them.",
+    "General information on options when hiring an attorney feels out of reach: legal aid, pro bono help, law school clinics, limited-scope services, payment",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/cannot-afford-attorney-options",
   },
+  openGraph: {
+    title: "What to Do If You Cannot Afford an Attorney",
+    description: "General information on options when hiring an attorney feels out of reach: legal aid, pro bono help, law school clinics, limited-scope services, payment",
+    url: "https://www.tasdi.foo/blog/cannot-afford-attorney-options",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What to Do If You Cannot Afford an Attorney",
+      "datePublished": "2026-11-01",
+      "dateModified": "2026-11-01",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/cannot-afford-attorney-options"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What to Do If You Cannot Afford an Attorney",
+          "item": "https://www.tasdi.foo/blog/cannot-afford-attorney-options"
+        }
+      ]
+    }
+  ]
 };
 
 export default function CannotAffordAttorneyGuidePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What to Do If You Cannot Afford an Attorney</h1>
-        <p className="small muted mb-3">1 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-01">1 November 2026</time> · Last updated 1 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Costs, eligibility rules, and available services vary by state and by the kind of legal problem, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -62,6 +119,15 @@ export default function CannotAffordAttorneyGuidePage() {
           <p>— For money claims, contingency fees asked about; for criminal charges, appointed counsel requested at the first appearance</p>
         </div>
 
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" target="_blank" rel="noreferrer">I Need Legal Help — Legal Services Corporation</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/legal_aid" target="_blank" rel="noreferrer">Legal Aid — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/pro_bono" target="_blank" rel="noreferrer">Pro Bono — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.usa.gov/legal-aid" target="_blank" rel="noreferrer">Find a Lawyer for Affordable Legal Aid — USAGov</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
         </div>

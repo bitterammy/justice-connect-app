@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/how-to-appeal-a-court-decision",
   },
+  openGraph: {
+    title: "How to Appeal a Court Decision — Steps, Deadlines and What Happens Next",
+    description: "How to appeal a court decision: steps, deadlines, the record on appeal, briefs, and the possible outcomes. General information, not legal advice.",
+    url: "https://www.tasdi.foo/blog/how-to-appeal-a-court-decision",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Appeal a Court Decision — Steps, Deadlines and What Happens Next",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/how-to-appeal-a-court-decision"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does an appeal take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no fixed timetable. Assembling the record, writing the briefs and waiting for a decision can take many months, sometimes more than a year. The length depends on the court, the complexity of the case, and how busy the court is. Plan on the basis that the judgment remains in force in the meantime unless a stay has been granted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I present new evidence on appeal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the usual case, no. An appeal reviews the record that was made in the trial court — the evidence, the testimony and the rulings that already exist. New evidence, new witnesses and new arguments that were not raised at trial are generally not considered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I miss the appeal deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Missing the deadline almost always ends the appeal. Courts rarely accept late notices of appeal, however good the reason. If you think the deadline may have passed, speak to an attorney immediately — in a very small number of situations a court may allow a late filing, but those are exceptions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does an appeal cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The costs vary widely. In federal court the filing fee is $605 ($600 docketing fee plus a $5 statutory fee); state court fees differ. On top of the fee, there is the cost of the trial transcript, and the attorney's fees for researching and writing the brief — which can be substantial. Fee waivers exist for people who cannot afford the filing fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the other side appeal too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — either side can appeal a decision that goes against it, as long as the decision is one that can be appealed and the deadline is met. If both sides appeal, the case is sometimes called a cross-appeal. In a criminal case, the prosecution's ability to appeal is much more limited than the defendant's."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I win the appeal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Winning does not always mean the case is over. If the court reverses the judgment, the case may be remanded to the trial court — sometimes for a new trial, sometimes for reconsideration under the correct legal rules. The other side may also ask a higher court to review the appellate court's decision."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Appeal a Court Decision — Steps, Deadlines and What Happens Next",
+          "item": "https://www.tasdi.foo/blog/how-to-appeal-a-court-decision"
+        }
+      ]
+    }
+  ]
 };
 
 export default function HowToAppealACourtDecisionPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">How to Appeal a Court Decision — Steps, Deadlines and What Happens Next</h1>
-        <p className="small muted mb-3">28 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-28">28 November 2026</time> · Last updated 28 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Appeal law, deadlines and procedures vary by state and by court. For advice about your own case, speak to a licensed appellate attorney.</p>
@@ -88,6 +198,15 @@ export default function HowToAppealACourtDecisionPage() {
           <p>Winning does not always mean the case is over. If the court reverses the judgment, the case may be remanded to the trial court — sometimes for a new trial, sometimes for reconsideration under the correct legal rules. The other side may also ask a higher court to review the appellate court&apos;s decision.</p>
 
           <p>An appeal is a focused, technical process — not a second trial, and not a fresh chance to argue the facts. It asks a higher court to look at the record and decide whether the law was applied correctly. The deadlines are short, and the record made at trial decides what can be argued. If you are considering an appeal, pin down the deadline first, get the record assessed honestly, and speak to an appellate attorney before the time runs out. For help finding the right lawyer, see our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link>, and if cost is a concern, see our guide to <Link href="/blog/cannot-afford-attorney-options">what to do if you cannot afford an attorney</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frap/rule_4" target="_blank" rel="noreferrer">Rule 4. Appeal as of Right — When Taken — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/28/1291" target="_blank" rel="noreferrer">28 U.S.C. § 1291 (Final Decisions of District Courts) — Cornell LII</a></li>
+            <li><a href="https://www.uscourts.gov/about-federal-courts/court-role-and-structure" target="_blank" rel="noreferrer">Court Role and Structure — uscourts.gov</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/appeal" target="_blank" rel="noreferrer">Appeal — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         </div>
       </div>
     </div>

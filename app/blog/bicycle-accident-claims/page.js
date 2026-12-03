@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/bicycle-accident-claims",
   },
+  openGraph: {
+    title: "Bicycle Accident Claims: Fault, Compensation and What Cyclists Should Do",
+    description: "A guide to bicycle accident claims: how fault is decided, what compensation can cover, what to do after a crash, and how a claim usually proceeds.",
+    url: "https://www.tasdi.foo/blog/bicycle-accident-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Bicycle Accident Claims: Fault, Compensation and What Cyclists Should Do",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/bicycle-accident-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I make a bicycle accident claim if I was not wearing a helmet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in most cases you can. Not wearing a helmet does not cause a crash, and it does not automatically mean you were at fault. An insurer may argue that a head injury was made worse by the absence of a helmet, and whether that argument affects the claim depends on the law of your state and the facts of the case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the driver left the scene after hitting me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Report the crash to the police as soon as possible, give them any details you remember about the vehicle, and seek medical attention. Keep your own evidence, including photographs and witness details, and ask nearby shops whether they have camera footage. A claim may still be possible through your own insurance or a scheme for victims of uninsured or untraced drivers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a bicycle accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every state sets its own time limit for filing a personal injury lawsuit, and the limit can be shorter for claims against a public body. The limit usually runs from the date of the crash, although there are exceptions. Because missing the deadline can end the claim, check the limit that applies in your state early."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my bicycle accident claim go to court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most bicycle accident claims settle through negotiation with the insurer and never reach a trial. A lawsuit may be filed if the insurer denies the claim, disputes fault or makes an offer that does not reflect the losses. Even after a lawsuit is filed, many cases settle before trial, during discovery or mediation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if the crash was caused by a pothole or a bad road surface?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a claim may be possible against the body responsible for maintaining the road or cycle path, if the defect was dangerous and the body knew about it, or should have known about it, and failed to repair it within a reasonable time. Photographs taken before the defect is repaired are important, and these claims often have short notice deadlines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I was partly at fault for the crash?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You may still be able to recover compensation, reduced to reflect your share of fault, depending on the rules in your state. Some states allow recovery even when the injured person was mostly at fault, while others bar recovery when the injured person was more at fault than the other party. Evidence about how the crash happened is central to this question."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bicycle Accident Claims: Fault, Compensation and What Cyclists Should Do",
+          "item": "https://www.tasdi.foo/blog/bicycle-accident-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function BicycleAccidentClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Bicycle Accident Claims: Fault, Compensation and What Cyclists Should Do</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -103,6 +213,19 @@ export default function BicycleAccidentClaimsPage() {
           <p>You may still be able to recover compensation, reduced to reflect your share of fault, depending on the rules in your state. Some states allow recovery even when the injured person was mostly at fault, while others bar recovery when the injured person was more at fault than the other party. Evidence about how the crash happened is central to this question.</p>
 
           <p>A bicycle accident can change daily life in a moment, but a claim does not have to be a mystery. Gather evidence early, get medical care, keep careful records, and do not accept a quick settlement before the injury has settled. If the injuries are serious or fault is disputed, speak to a licensed personal injury attorney about your options. To learn more, visit our <Link href="/practice-areas/bicycle-accidents">bicycle accidents practice area</Link> and our <Link href="/practice-areas/personal-injury">personal injury practice area</Link>, or read our guides to <Link href="/blog/what-is-negligence-and-how-do-you-prove-it">proving negligence</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.nhtsa.gov/road-safety" target="_blank" rel="noreferrer">Road Safety — NHTSA</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=bicycle-accidents">Find a bicycle accidents attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/construction-accident-claims",
   },
+  openGraph: {
+    title: "Construction Accident Claims: Workers' Comp, Third Parties and Your Rights",
+    description: "Construction accident claims explained: workers' compensation, third-party claims, who can be held responsible, and what compensation is available.",
+    url: "https://www.tasdi.foo/blog/construction-accident-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Construction Accident Claims: Workers' Comp, Third Parties and Your Rights",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/construction-accident-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I sue my employer after a construction accident?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually no. Workers' compensation is normally the exclusive remedy against your employer. You can usually still claim against a third party, such as a subcontractor, the property owner, or an equipment manufacturer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a lawyer for a construction accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a minor injury with a quick recovery, you may manage a workers' compensation claim alone. Where a third-party claim is possible, or the injury is serious, an attorney is strongly advisable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I am an independent contractor, not an employee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You may not be covered by workers' compensation, but you may have a stronger third-party claim, because the exclusive-remedy rule that protects employers usually does not apply to you. Your contract status needs careful checking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if I was working without proper safety equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in many cases. If your employer or the site operator failed to provide the equipment or training, that failure may itself be the fault that supports the claim, even if you were also careless."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the accident was caused by a defective tool or machine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You may have a product liability claim against the manufacturer or supplier, alongside any workers' compensation claim. Keep the tool or machine if you can, and do not repair or dispose of it before it has been examined."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a construction accident claim take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A straightforward workers' compensation claim may be resolved in months. A third-party claim involving serious injuries often takes a year or more, because the full extent of the injury and future costs must be assessed first."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Construction Accident Claims: Workers' Comp, Third Parties and Your Rights",
+          "item": "https://www.tasdi.foo/blog/construction-accident-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function ConstructionAccidentClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Construction Accident Claims: Workers&apos; Comp, Third Parties and Your Rights</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -84,6 +194,19 @@ export default function ConstructionAccidentClaimsPage() {
           <p>A straightforward workers&apos; compensation claim may be resolved in months. A third-party claim involving serious injuries often takes a year or more, because the full extent of the injury and future costs must be assessed first.</p>
 
           <p>Construction accidents are rarely simple: two legal systems, several companies, and a site that changes every day. The steps that matter most are the early ones — get medical care, report the accident in writing, preserve the evidence, and get advice before you sign anything. To understand the wider picture, start with our <Link href="/practice-areas/construction-accidents">construction accidents</Link> and <Link href="/practice-areas/workers-compensation">workers&apos; compensation</Link> practice areas, and our guide to <Link href="/blog/choose-right-type-attorney">choosing the right type of attorney</Link> — or browse all of our <Link href="/practice-areas">practice areas</Link> and find an attorney through our <Link href="/attorneys">attorney directory</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.osha.gov/construction" target="_blank" rel="noreferrer">Construction Industry — Occupational Safety and Health Administration</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/workers_compensation" target="_blank" rel="noreferrer">Workers' Compensation — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/29/651" target="_blank" rel="noreferrer">29 U.S.C. § 651 (Congressional Findings and Purpose, OSH Act) — Cornell LII</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=construction-accidents">Find a construction accidents attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

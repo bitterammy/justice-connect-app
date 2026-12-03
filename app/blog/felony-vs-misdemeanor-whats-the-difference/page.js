@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "Felony vs Misdemeanor: What's the Difference? Charges, Penalties and Consequences Explained",
   description:
-    "Felony vs misdemeanor: a felony is a crime punishable by more than one year in prison, a misdemeanor by up to one year, usually in a county jail. How the charge is decided, the court process, and the long-term consequences. General information, not legal advice.",
+    "Felony vs misdemeanor: a felony is a crime punishable by more than one year in prison, a misdemeanor by up to one year, usually in a county jail. How the",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/felony-vs-misdemeanor-whats-the-difference",
   },
+  openGraph: {
+    title: "Felony vs Misdemeanor: What's the Difference? Charges, Penalties and Consequences Explained",
+    description: "Felony vs misdemeanor: a felony is a crime punishable by more than one year in prison, a misdemeanor by up to one year, usually in a county jail. How the",
+    url: "https://www.tasdi.foo/blog/felony-vs-misdemeanor-whats-the-difference",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Felony vs Misdemeanor: What's the Difference? Charges, Penalties and Consequences Explained",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/felony-vs-misdemeanor-whats-the-difference"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a DUI a felony or a misdemeanor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most states, a first-offence drink-driving charge is a misdemeanor. It can become a felony when there are aggravating factors — for example, a very high blood alcohol level, a child in the car, an accident causing injury, or repeat offences within a set number of years. The exact line is drawn by state law."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a misdemeanor turn into a felony?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in two ways. First, if the offence is a wobbler, the prosecutor or the judge can treat it as a felony. Second, repeat offending can raise the category: in many states, a second or third conviction for the same offence — such as petty theft or drink-driving — can be charged as a felony even though the first offence was a misdemeanor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do misdemeanors show up on background checks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A misdemeanor conviction creates a criminal record, and it usually appears on the same background checks that show felonies. It is less damaging than a felony, and in many states it is easier to have sealed or expunged, but it is not invisible — applications that ask about criminal history should be answered honestly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a felony stay on your record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most states, a felony conviction stays on your record permanently unless it is sealed, expunged or pardoned — and many states do not allow felonies to be expunged at all. A few states allow some lower-level felonies to be cleared after a waiting period. The rules are set state by state, so an attorney in your state can tell you what is possible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a felony and an infraction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An infraction is the lightest category: a breach of a rule or ordinance, such as a traffic offence, punished only by a fine, with no jail time and usually no jury trial. A felony is the heaviest: a crime punishable by more than one year in prison. A misdemeanor sits between the two, punishable by up to one year in a county jail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a felony always mean prison time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The category is decided by the maximum punishment the law allows, not by the sentence actually imposed. A person convicted of a felony may receive probation, a suspended sentence, or a shorter jail term instead of prison — but the conviction on their record is still a felony, with the consequences that follow from that label."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Felony vs Misdemeanor: What's the Difference? Charges, Penalties and Consequences Explained",
+          "item": "https://www.tasdi.foo/blog/felony-vs-misdemeanor-whats-the-difference"
+        }
+      ]
+    }
+  ]
 };
 
 export default function FelonyVsMisdemeanorWhatsTheDifferencePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Felony vs Misdemeanor: What&apos;s the Difference? Charges, Penalties and Consequences Explained</h1>
-        <p className="small muted mb-3">25 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-25">25 November 2026</time> · Last updated 25 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Criminal law is set state by state, so the definitions, classes and consequences where you live may differ from what is described here. Only a licensed attorney can advise you about your own situation.</p>
@@ -71,8 +181,8 @@ export default function FelonyVsMisdemeanorWhatsTheDifferencePage() {
           <p>One point that surprises people: the category is decided by the maximum punishment the law allows, not by the sentence actually imposed. A person convicted of a felony who receives probation and no prison time still has a felony conviction on their record. The label comes from what the law could have imposed, not from what the judge did impose.</p>
 
           <h2>How does the court process differ?</h2>
-          <p>Felony cases have more steps, and they take longer. Before a felony goes to trial, the prosecution usually has to show a judge at a preliminary hearing that there is probable cause to believe the defendant committed the crime. Federal felonies also require a grand jury indictment under the Fifth Amendment, and many states use grand juries too, while others rely on the preliminary hearing instead. Misdemeanor cases usually skip both steps and move straight from the first appearance to pretrial conferences and resolution.</p>
-          <p>Both categories carry the right to a jury trial, but the line is drawn by the possible sentence. The Supreme Court held in Baldwin v. New York in 1970 that a jury trial is required for offences punishable by more than six months&apos; imprisonment, which covers all felonies and the more serious misdemeanors. For the least serious misdemeanors and infractions, a judge alone may decide the case.</p>
+          <p>Felony cases have more steps, and they take longer. Before a felony goes to trial, the prosecution usually has to show a judge at a preliminary hearing that there is probable cause to believe the defendant committed the crime. Federal felonies also require a grand jury indictment under the <a href="https://www.law.cornell.edu/constitution/fifth_amendment" target="_blank" rel="noreferrer">Fifth Amendment</a>, and many states use grand juries too, while others rely on the preliminary hearing instead. Misdemeanor cases usually skip both steps and move straight from the first appearance to pretrial conferences and resolution.</p>
+          <p>Both categories carry the right to a jury trial, but the line is drawn by the possible sentence. The Supreme Court held in <a href="https://www.law.cornell.edu/supremecourt/text/399/66" target="_blank" rel="noreferrer">Baldwin v. New York</a> in 1970 that a jury trial is required for offences punishable by more than six months&apos; imprisonment, which covers all felonies and the more serious misdemeanors. For the least serious misdemeanors and infractions, a judge alone may decide the case.</p>
           <p>Bail also works differently in practice. A person charged with a misdemeanor is often released on a citation or on their own recognizance — a written promise to appear — while a felony charge usually means a bail amount set by a schedule or by a judge, and a higher one. How bail is set, what it costs, and what happens if a court date is missed are explained in our guide to <Link href="/blog/what-is-bail-and-how-does-it-work">what bail is and how it works</Link>.</p>
 
           <h2>What happens after a conviction?</h2>
@@ -106,6 +216,20 @@ export default function FelonyVsMisdemeanorWhatsTheDifferencePage() {
           <p>An infraction is the lightest category: a breach of a rule or ordinance, such as a traffic offence, punished only by a fine, with no jail time and usually no jury trial. A felony is the heaviest: a crime punishable by more than one year in prison. A misdemeanor sits between the two, punishable by up to one year in a county jail.</p>
           <h3>Does a felony always mean prison time?</h3>
           <p>No. The category is decided by the maximum punishment the law allows, not by the sentence actually imposed. A person convicted of a felony may receive probation, a suspended sentence, or a shorter jail term instead of prison — but the conviction on their record is still a felony, with the consequences that follow from that label.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/felony" target="_blank" rel="noreferrer">Felony — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/misdemeanor" target="_blank" rel="noreferrer">Misdemeanor — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/constitution/fifth_amendment" target="_blank" rel="noreferrer">Fifth Amendment — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/supremecourt/text/399/66" target="_blank" rel="noreferrer">Baldwin v. New York, 399 U.S. 66 — Cornell LII</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=criminal-defense">Find a criminal defense attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

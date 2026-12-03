@@ -3,20 +3,77 @@ import Link from "next/link";
 export const metadata = {
   title: "How to Choose the Right Type of Attorney for Your Legal Problem",
   description:
-    "General guidance on matching your legal problem to the right kind of attorney: the main practice areas explained in plain language, when a specialist matters, and how to narrow your search.",
+    "General guidance on matching your legal problem to the right kind of attorney: the main practice areas explained in plain language, when a specialist",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/choose-right-type-attorney",
   },
+  openGraph: {
+    title: "How to Choose the Right Type of Attorney for Your Legal Problem",
+    description: "General guidance on matching your legal problem to the right kind of attorney: the main practice areas explained in plain language, when a specialist",
+    url: "https://www.tasdi.foo/blog/choose-right-type-attorney",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Choose the Right Type of Attorney for Your Legal Problem",
+      "datePublished": "2026-10-29",
+      "dateModified": "2026-10-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/choose-right-type-attorney"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Choose the Right Type of Attorney for Your Legal Problem",
+          "item": "https://www.tasdi.foo/blog/choose-right-type-attorney"
+        }
+      ]
+    }
+  ]
 };
 
 export default function ChooseRightTypeAttorneyGuidePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">How to Choose the Right Type of Attorney for Your Legal Problem</h1>
-        <p className="small muted mb-3">29 October 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-10-29">29 October 2026</time> · Last updated 29 October 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Practice-area labels and rules vary by state, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -60,6 +117,14 @@ export default function ChooseRightTypeAttorneyGuidePage() {
           <p>— Consultation used to judge experience, communication, and fees</p>
         </div>
 
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/attorney" target="_blank" rel="noreferrer">Attorney — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/lawyer" target="_blank" rel="noreferrer">Lawyer — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.usa.gov/legal-aid" target="_blank" rel="noreferrer">Find a Lawyer for Affordable Legal Aid — USAGov</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
         </div>

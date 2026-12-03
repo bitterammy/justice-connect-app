@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/burn-injury-claims",
   },
+  openGraph: {
+    title: "Burn Injury Claims: Treatment, Scarring and Compensation",
+    description: "Burn injury claims explained: types of burns, who can be held responsible, treatment and scarring, and how compensation is worked out.",
+    url: "https://www.tasdi.foo/blog/burn-injury-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Burn Injury Claims: Treatment, Scarring and Compensation",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/burn-injury-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I claim for a burn caused by a faulty product?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in many cases. If a heater, kettle, battery or other product was defective and the defect caused the burn, the manufacturer or seller may be responsible. Keep the product and do not repair it before it has been examined."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a burn injury claim take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A straightforward claim for a minor burn may settle in months. A serious burn claim often takes a year or more, because the injury needs time to stabilise and future treatment needs must be assessed first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a lawyer for a burn injury claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a minor burn with a quick recovery, you may manage alone. For a burn needing a graft, a hospital stay, or leaving a scar, an attorney is strongly advisable — and most personal injury attorneys work on a contingency basis, so there is no upfront fee. See our guide to what to expect at your first consultation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the burn happened at work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Workers' compensation may cover medical treatment and part of lost wages, but it usually prevents you from suing your employer. You may still have a claim against a third party, such as a subcontractor or an equipment manufacturer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim for scarring if the burn has healed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Scarring is a recognised head of loss even after the burn itself has healed, and it is often the most important part of the claim. Photographs taken over time and a medical assessment of the scar are the key evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I was partly at fault for the burn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In many states you can still claim, though compensation may be reduced to reflect your share of fault. In some states, if your share passes a certain threshold, you may recover nothing — the rules differ by state."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Burn Injury Claims: Treatment, Scarring and Compensation",
+          "item": "https://www.tasdi.foo/blog/burn-injury-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function BurnInjuryClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Burn Injury Claims: Treatment, Scarring and Compensation</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -84,6 +194,19 @@ export default function BurnInjuryClaimsPage() {
           <p>In many states you can still claim, though compensation may be reduced to reflect your share of fault. In some states, if your share passes a certain threshold, you may recover nothing — the rules differ by state.</p>
 
           <p>A burn injury claim is a long game: the injury takes time to settle, the treatment takes time to complete, and the true cost only becomes clear over months or years. That is why the most important steps are the early ones — get proper medical care, keep careful records, preserve the evidence, and get advice before accepting any settlement. To understand the wider picture, start with our <Link href="/practice-areas/burn-injuries">burn injuries</Link> practice area and our overview of <Link href="/practice-areas/personal-injury">personal injury</Link> — or browse all of our <Link href="/practice-areas">practice areas</Link> and find an attorney through our <Link href="/attorneys">attorney directory</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.ameriburn.org/" target="_blank" rel="noreferrer">American Burn Association</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=burn-injuries">Find a burn injuries attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

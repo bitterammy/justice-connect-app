@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "How to File a Complaint Against an Attorney",
   description:
-    "If your attorney missed deadlines, stopped communicating, or mishandled your money, you can file a complaint with your state's disciplinary office for free. What counts as misconduct, what to include, and what happens after you file.",
+    "If your attorney missed deadlines, stopped communicating, or mishandled your money, you can file a complaint with your state's disciplinary office for",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/how-to-file-a-complaint-against-an-attorney",
   },
+  openGraph: {
+    title: "How to File a Complaint Against an Attorney",
+    description: "If your attorney missed deadlines, stopped communicating, or mishandled your money, you can file a complaint with your state's disciplinary office for",
+    url: "https://www.tasdi.foo/blog/how-to-file-a-complaint-against-an-attorney",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to File a Complaint Against an Attorney",
+      "datePublished": "2026-11-08",
+      "dateModified": "2026-11-08",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/how-to-file-a-complaint-against-an-attorney"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I file a complaint against an attorney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "File a written complaint with your state's disciplinary office — usually the state bar's Office of Bar Counsel or Office of Disciplinary Counsel — using its form if one is provided, or a letter if not. Identify the attorney, describe what happened in chronological order with dates, attach copies of your documents, and submit it online or by certified mail. Filing is free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does filing a complaint cost anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Filing a disciplinary complaint with the state bar or disciplinary counsel is free in every state. You do not need an attorney to file one, although getting advice before you file can help you present the complaint clearly and protect any separate malpractice claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the attorney know I complained?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in almost every case. The attorney is notified and given a chance to respond once the complaint passes screening. Complaints are generally not anonymous, because the investigator may need you to provide documents or testimony. If you are worried about retaliation, say so in the complaint, and make sure your own case is being handled by a different attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a complaint take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Expect several months. The office first screens the complaint, which some states do within days or weeks, and then investigates, which commonly takes several months depending on complexity and caseload. Complex cases take longer. You will usually receive an acknowledgement, and you will be notified of the outcome, but the investigation itself is not quick."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a complaint get my money back?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The disciplinary office cannot award damages, order a refund, or reverse a court decision. Its power is over the attorney's licence — warning, reprimand, suspension, or disbarment. If you lost money because of the attorney's error, the remedy is a separate malpractice lawsuit, and a fee dispute goes to the bar's fee arbitration programme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the person is not a licensed attorney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Say so in the complaint and contact your state bar. Practising law without a licence is handled as unauthorised practice, usually by the bar's unauthorised practice office or the attorney general's office, rather than through the ordinary disciplinary process. The bar's attorney directory will confirm whether the person holds a licence in your state."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to File a Complaint Against an Attorney",
+          "item": "https://www.tasdi.foo/blog/how-to-file-a-complaint-against-an-attorney"
+        }
+      ]
+    }
+  ]
 };
 
 export default function HowToFileAComplaintAgainstAnAttorneyPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">How to File a Complaint Against an Attorney</h1>
-        <p className="small muted mb-3">8 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-08">8 November 2026</time> · Last updated 8 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Attorney discipline rules and procedures vary by state, and only a licensed attorney in your state can advise you on your specific situation. If you are facing an urgent deadline in your own case, speak to an attorney promptly rather than waiting for a complaint to be resolved.</p>
@@ -100,6 +210,14 @@ export default function HowToFileAComplaintAgainstAnAttorneyPage() {
             <li>Have you attached copies of the retainer agreement, correspondence, and billing records — never originals?</li>
             <li>Have you protected your own case — a replacement attorney, and its deadlines covered?</li>
             <li>Have you kept a copy of the complaint and proof that it was received?</li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.calbar.ca.gov/public/file-complaints-claims" target="_blank" rel="noreferrer">File Complaints &amp; Claims — The State Bar of California</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/legal_ethics" target="_blank" rel="noreferrer">Legal Ethics — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/attorney" target="_blank" rel="noreferrer">Attorney — Cornell LII (Wex)</a></li>
           </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>

@@ -3,20 +3,77 @@ import Link from "next/link";
 export const metadata = {
   title: "What Attorney-Client Privilege Protects — and What It Does Not",
   description:
-    "General information on attorney-client privilege: which communications it covers, how it can be lost, and its limits — including communications shared with others and the crime-fraud exception.",
+    "General information on attorney-client privilege: which communications it covers, how it can be lost, and its limits — including communications shared",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/attorney-client-privilege-explained",
   },
+  openGraph: {
+    title: "What Attorney-Client Privilege Protects — and What It Does Not",
+    description: "General information on attorney-client privilege: which communications it covers, how it can be lost, and its limits — including communications shared",
+    url: "https://www.tasdi.foo/blog/attorney-client-privilege-explained",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Attorney-Client Privilege Protects — and What It Does Not",
+      "datePublished": "2026-11-02",
+      "dateModified": "2026-11-02",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/attorney-client-privilege-explained"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Attorney-Client Privilege Protects — and What It Does Not",
+          "item": "https://www.tasdi.foo/blog/attorney-client-privilege-explained"
+        }
+      ]
+    }
+  ]
 };
 
 export default function AttorneyClientPrivilegeGuidePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Attorney-Client Privilege Protects — and What It Does Not</h1>
-        <p className="small muted mb-3">2 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-02">2 November 2026</time> · Last updated 2 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Privilege rules vary by state and by the kind of matter, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -56,6 +113,14 @@ export default function AttorneyClientPrivilegeGuidePage() {
           <p>— If you are unsure whether something is protected, ask your attorney before you share it</p>
         </div>
 
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/attorney-client_privilege" target="_blank" rel="noreferrer">Attorney-Client Privilege — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/fre/rule_502" target="_blank" rel="noreferrer">Rule 502. Attorney-Client Privilege and Work Product — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/fre/rule_501" target="_blank" rel="noreferrer">Rule 501. Privilege in General — Cornell LII</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
         </div>

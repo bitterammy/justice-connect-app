@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/defective-product-claims",
   },
+  openGraph: {
+    title: "Defective Product Claims: Liability, Recalls and Your Right to Compensation",
+    description: "A defective product claim explained: the three types of defect, who can be held liable, how recalls affect your case, and what compensation can cover.",
+    url: "https://www.tasdi.foo/blog/defective-product-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Defective Product Claims: Liability, Recalls and Your Right to Compensation",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/defective-product-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to prove the manufacturer was negligent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most states, no. Strict liability means you need to prove that the product was defective and unreasonably dangerous, that the defect caused your injury, and that you were using the product in a foreseeable way. You do not have to prove that anyone at the company was careless. Some states apply different rules, and negligence and warranty theories are often pleaded alongside strict liability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if I no longer have the receipt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Possibly, yes. A receipt is helpful, but it is not the only proof of purchase. Bank or card statements, order confirmation emails, loyalty programme records, warranty registrations and photographs of the product can all help show where and when you bought it. The product itself, with its serial or batch number, is often the most important evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the product was recalled after my injury?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A later recall can support your claim, because it suggests the manufacturer itself recognised the product was unsafe. It does not automatically guarantee compensation, and you still need to prove the defect caused your injury. Keep a copy of the recall notice and note when you first learned about it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim against the shop that sold me the product?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In many states, yes. Retailers can be held strictly liable for selling a defective product, even if they did not make it and had no way of knowing about the defect. In practice, the retailer's insurer usually looks to the manufacturer, but naming the retailer can matter if the manufacturer is overseas, out of business or uninsured."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a defective product claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your state. Every state sets a filing deadline through its statute of limitations, and many also have a statute of repose that sets an outer limit from the date the product was first sold. Deadlines can be as short as one year in some states. Because the clock may start running from the date of injury — or, in some cases, from when you discovered the injury — get advice promptly. See our guide to what a statute of limitations is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I was partly at fault?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most states, being partly at fault does not automatically end your claim. Many states apply comparative fault, which reduces your compensation in proportion to your share of responsibility. A few states apply stricter rules that can bar recovery. The details depend on your state."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Defective Product Claims: Liability, Recalls and Your Right to Compensation",
+          "item": "https://www.tasdi.foo/blog/defective-product-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function DefectiveProductClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Defective Product Claims: Liability, Recalls and Your Right to Compensation</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -81,6 +191,19 @@ export default function DefectiveProductClaimsPage() {
           <p>In most states, being partly at fault does not automatically end your claim. Many states apply comparative fault, which reduces your compensation in proportion to your share of responsibility. A few states apply stricter rules that can bar recovery. The details depend on your state.</p>
 
           <p>A defective product claim is about accountability: a company that profits from selling a product should bear the cost when that product is unsafe. Keep the product, keep your records, report the incident, and get advice early. To learn more, see our <Link href="/practice-areas/personal-injury">personal injury</Link> overview, our <Link href="/practice-areas/defective-products">defective products</Link> practice area, and our guides to <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> and <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.cpsc.gov/" target="_blank" rel="noreferrer">U.S. Consumer Product Safety Commission</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/products_liability" target="_blank" rel="noreferrer">Products Liability — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/product_liability" target="_blank" rel="noreferrer">Product Liability — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=defective-products">Find a defective products attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

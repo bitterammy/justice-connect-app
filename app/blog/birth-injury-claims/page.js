@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/birth-injury-claims",
   },
+  openGraph: {
+    title: "Birth Injury Claims: Causes, Liability and What Families Can Do",
+    description: "Birth injury claims explained: common causes, how they differ from medical malpractice, who can be liable, and what families can do after a birth injury.",
+    url: "https://www.tasdi.foo/blog/birth-injury-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Birth Injury Claims: Causes, Liability and What Families Can Do",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/birth-injury-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is every birth injury caused by negligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Labour and delivery carry real risks, and some injuries happen even when the care is excellent. A claim succeeds only if the injury was caused by care that fell below the accepted standard, or by another preventable cause. An independent medical expert reviews the records to make that judgement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long after the birth can we bring a claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your state. Many states give children extra time, but the parents' own claims usually have much shorter deadlines, and claims against public hospitals may require notice within months. Get advice promptly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the mother claim as well as the baby?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. If the mother was injured during labour or delivery — for example, through a surgical error, a delayed response to haemorrhage, or a tear that was not properly treated — she may have her own claim. Parents may also be able to claim for medical expenses they have paid and, in some states, for emotional distress."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if we do not know yet how serious the injury is?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This is common. Some effects of a birth injury only become clear as the child grows — developmental delays, learning difficulties or movement problems may not be obvious in the first year. A claim can be started while the picture is still developing. Do not wait until the full extent is known before getting advice, because the filing deadlines may run out first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will bringing a claim affect our child's medical care?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It should not. A claim is a legal process, separate from medical treatment, and hospitals are not permitted to withhold or reduce care because a family has sought legal advice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do birth injury claims usually go to trial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most personal injury claims, including birth injury claims, are settled before trial — often after the medical records have been reviewed and the expert evidence is clear. Settlement can take time, because the child's long-term needs must be properly assessed first. If a settlement cannot be agreed, the case goes to trial, where a judge or jury decides."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Birth Injury Claims: Causes, Liability and What Families Can Do",
+          "item": "https://www.tasdi.foo/blog/birth-injury-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function BirthInjuryClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Birth Injury Claims: Causes, Liability and What Families Can Do</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -89,6 +199,19 @@ export default function BirthInjuryClaimsPage() {
           <p>Most personal injury claims, including birth injury claims, are settled before trial — often after the medical records have been reviewed and the expert evidence is clear. Settlement can take time, because the child&apos;s long-term needs must be properly assessed first. If a settlement cannot be agreed, the case goes to trial, where a judge or jury decides.</p>
 
           <p>A birth injury changes a family&apos;s life, and no legal process can undo what happened. What a claim can do is pay for the care, therapy, equipment and support a child needs over a lifetime, and give parents the security of knowing those costs are covered. If you believe something went wrong during your child&apos;s birth, request the medical records, write down what you remember, and speak to a personal injury attorney. To learn more, see our <Link href="/practice-areas/birth-injury">birth injury</Link> and <Link href="/practice-areas/medical-malpractice">medical malpractice</Link> practice areas, our <Link href="/practice-areas/personal-injury">personal injury</Link> overview, and our guides to <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/malpractice" target="_blank" rel="noreferrer">Malpractice — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=birth-injury">Find a birth injury attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

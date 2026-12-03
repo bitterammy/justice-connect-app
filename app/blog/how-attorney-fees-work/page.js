@@ -3,20 +3,77 @@ import Link from "next/link";
 export const metadata = {
   title: "How Attorney Fees Work: Hourly, Flat, and Contingency Explained",
   description:
-    "General information on how attorneys charge: hourly rates, flat fees, contingency fees, retainers, and case costs — and the questions to ask before you agree to anything.",
+    "General information on how attorneys charge: hourly rates, flat fees, contingency fees, retainers, and case costs — and the questions to ask before you",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/how-attorney-fees-work",
   },
+  openGraph: {
+    title: "How Attorney Fees Work: Hourly, Flat, and Contingency Explained",
+    description: "General information on how attorneys charge: hourly rates, flat fees, contingency fees, retainers, and case costs — and the questions to ask before you",
+    url: "https://www.tasdi.foo/blog/how-attorney-fees-work",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How Attorney Fees Work: Hourly, Flat, and Contingency Explained",
+      "datePublished": "2026-10-31",
+      "dateModified": "2026-10-31",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/how-attorney-fees-work"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How Attorney Fees Work: Hourly, Flat, and Contingency Explained",
+          "item": "https://www.tasdi.foo/blog/how-attorney-fees-work"
+        }
+      ]
+    }
+  ]
 };
 
 export default function HowAttorneyFeesWorkGuidePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">How Attorney Fees Work: Hourly, Flat, and Contingency Explained</h1>
-        <p className="small muted mb-3">31 October 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-10-31">31 October 2026</time> · Last updated 31 October 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Fees, billing practices, and the rules governing them vary by state and by the kind of legal matter, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -56,6 +113,14 @@ export default function HowAttorneyFeesWorkGuidePage() {
           <p>Be cautious of anyone who will not put the fee arrangement in writing, demands a large payment up front with no explanation of what it covers, or promises a specific outcome. Those are warning signs whatever the price being quoted.</p>
         </div>
 
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/contingency_fee" target="_blank" rel="noreferrer">Contingency Fee — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/retainer" target="_blank" rel="noreferrer">Retainer — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/attorney" target="_blank" rel="noreferrer">Attorney — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
         </div>
