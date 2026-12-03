@@ -7,16 +7,73 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-retainer-agreement",
   },
+  openGraph: {
+    title: "What Is a Retainer Agreement and What Should It Include?",
+    description: "General information on retainer agreements: what they are, the fee and scope terms they usually cover, and what to read carefully before you sign one.",
+    url: "https://www.tasdi.foo/blog/what-is-a-retainer-agreement",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Retainer Agreement and What Should It Include?",
+      "datePublished": "2026-11-05",
+      "dateModified": "2026-11-05",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-retainer-agreement"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Retainer Agreement and What Should It Include?",
+          "item": "https://www.tasdi.foo/blog/what-is-a-retainer-agreement"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsARetainerAgreementPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Retainer Agreement and What Should It Include?</h1>
-        <p className="small muted mb-3">5 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-05">5 November 2026</time> · Last updated 5 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Fee arrangements and the rules governing them vary by state, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -44,6 +101,14 @@ export default function WhatIsARetainerAgreementPage() {
           <p>— Does it set out how decisions are made — which are yours, and which the attorney handles?</p>
           <p>— Does it cover communication, conflicts of interest, confidentiality, and how either side can end the relationship?</p>
           <p>— Have you asked the attorney to explain, in plain language, every clause you do not understand?</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/retainer" target="_blank" rel="noreferrer">Retainer — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/contingency_fee" target="_blank" rel="noreferrer">Contingency Fee — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/contract" target="_blank" rel="noreferrer">Contract — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         </div>
       </div>
     </div>

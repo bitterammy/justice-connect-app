@@ -3,20 +3,106 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is a Trust and Do You Need One? Will vs Revocable Living Trust Explained",
   description:
-    "A trust is a legal arrangement in which a trustee holds assets for beneficiaries. How a revocable living trust differs from a will, what it does and does not do, how funding works, what it costs, and who actually needs one. General information, not legal advice.",
+    "A trust is a legal arrangement in which a trustee holds assets for beneficiaries. How a revocable living trust differs from a will, what it does and does",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-trust-and-do-you-need-one",
   },
+  openGraph: {
+    title: "What Is a Trust and Do You Need One? Will vs Revocable Living Trust Explained",
+    description: "A trust is a legal arrangement in which a trustee holds assets for beneficiaries. How a revocable living trust differs from a will, what it does and does",
+    url: "https://www.tasdi.foo/blog/what-is-a-trust-and-do-you-need-one",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Trust and Do You Need One? Will vs Revocable Living Trust Explained",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-trust-and-do-you-need-one"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a trust if I already have a will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. A will covers the basics for a simple estate. A trust earns its extra cost when your situation is more complex: a blended family, property in more than one state, young beneficiaries, a beneficiary with special needs, a need for privacy, or a plan for incapacity. Many families have both, and the will names guardians while the trust handles the assets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a trust avoid estate tax?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A revocable living trust does not by itself reduce federal estate tax, because the assets are still counted as yours while you can change the trust. For most families the federal estate tax is not an issue, because the exemption is set high. Where tax planning is needed, it uses different tools — usually irrevocable trusts — and needs an attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a trust own my house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and for most families the house is the main reason to fund a trust: a new deed transfers the house into the trust's name, and you keep living in it as before. The trust's ownership is what keeps the house out of probate. Check with your lender and insurer first if there is a mortgage on the house, and record the deed properly."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Trust and Do You Need One? Will vs Revocable Living Trust Explained",
+          "item": "https://www.tasdi.foo/blog/what-is-a-trust-and-do-you-need-one"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsATrustPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Trust and Do You Need One? Will vs Revocable Living Trust Explained</h1>
-        <p className="small muted mb-3">20 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-20">20 November 2026</time> · Last updated 20 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Trust law varies by state, including how a trust must be signed and witnessed, which assets can be transferred into one, and how probate works. Only a licensed attorney in your state can advise you on your situation.</p>
@@ -127,6 +213,19 @@ export default function WhatIsATrustPage() {
             <li>Have you set a reminder to review the trust after any major life change?</li>
           </ul>
           <p>So, what is a trust and do you need one? A trust is an arrangement in which a trustee holds assets for beneficiaries under rules you wrote. A revocable living trust keeps you in control while you are alive, avoids probate, keeps your affairs private and plans for incapacity — but it costs more than a will, it cannot name guardians, and it only works if you fund it. If your estate is simple, a will plus up-to-date beneficiary designations is usually enough. If your family or your assets are more complex, a trust is worth discussing with an estate planning attorney in your state. For the rest of the picture, see our guides to <Link href="/blog/what-is-probate-and-how-long-does-it-take">what probate is and how long it takes</Link>, <Link href="/blog/what-is-a-power-of-attorney-and-when-do-you-need-one">powers of attorney</Link>, and <Link href="/blog/living-will-vs-advance-directive">living wills and advance directives</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/trust" target="_blank" rel="noreferrer">Trust — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/estate_planning" target="_blank" rel="noreferrer">Estate Planning — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/will" target="_blank" rel="noreferrer">Will — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=estate-planning">Find an estate planning attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

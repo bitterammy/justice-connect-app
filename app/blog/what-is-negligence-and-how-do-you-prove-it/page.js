@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is Negligence and How Do You Prove It in a Personal Injury Case?",
   description:
-    "Negligence is the failure to use reasonable care, and it is the foundation of most personal injury claims. The four elements — duty, breach, causation and damages — how each one is proved, the evidence that matters, negligence per se, and comparative fault.",
+    "Negligence is the failure to use reasonable care, and it is the foundation of most personal injury claims. The four elements — duty, breach, causation and",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-negligence-and-how-do-you-prove-it",
   },
+  openGraph: {
+    title: "What Is Negligence and How Do You Prove It in a Personal Injury Case?",
+    description: "Negligence is the failure to use reasonable care, and it is the foundation of most personal injury claims. The four elements — duty, breach, causation and",
+    url: "https://www.tasdi.foo/blog/what-is-negligence-and-how-do-you-prove-it",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is Negligence and How Do You Prove It in a Personal Injury Case?",
+      "datePublished": "2026-11-16",
+      "dateModified": "2026-11-16",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-negligence-and-how-do-you-prove-it"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is negligence in simple terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Negligence is the failure to use the care that a reasonably careful person would use in the same situation, where that failure causes someone else harm. It is carelessness, not intentional harm — doing something a careful person would not do, or failing to do something a careful person would do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the four elements of negligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Duty of care, breach of that duty, causation, and damages. The injured person must prove all four: that the defendant owed them a duty, that the defendant breached it, that the breach caused the injury, and that the injury caused real losses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you prove negligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With evidence for each element: photographs and video of the scene, police or incident reports, witness statements, medical records linking the injury to the event, expert testimony where professional standards apply, and records showing what the defendant knew or failed to do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between negligence and gross negligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ordinary negligence is a failure to use reasonable care. Gross negligence is a much more serious failure — conduct showing a conscious disregard for safety, or an extreme departure from what any reasonable person would do. Gross negligence can open the door to punitive damages, which ordinary negligence cannot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still recover if I was partly at fault?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes — but it depends on the state. In pure comparative fault states, your compensation is reduced by your share of the fault. In modified comparative fault states, you recover a reduced amount only if your share stays below a threshold, usually 50 or 51 percent. In the few states that still use contributory negligence, any fault can bar recovery entirely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a negligence claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the state and the type of claim, and the deadline is usually between one and six years for personal injury claims — but claims against a government body can require a formal notice within just a few months. Our guide to the statute of limitations explains the deadlines and the rules that can pause them."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is Negligence and How Do You Prove It in a Personal Injury Case?",
+          "item": "https://www.tasdi.foo/blog/what-is-negligence-and-how-do-you-prove-it"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsNegligencePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is Negligence and How Do You Prove It in a Personal Injury Case?</h1>
-        <p className="small muted mb-3">16 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-16">16 November 2026</time> · Last updated 16 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Negligence law varies by state, and whether a particular person was negligent depends on the specific facts and the law of the state where the claim would be filed. Only a licensed attorney in your state who has reviewed your situation can tell you whether you have a claim. If you believe you were injured by someone else&#39;s carelessness, speak to an attorney promptly — deadlines apply, and evidence disappears quickly.</p>
@@ -47,7 +157,7 @@ export default function WhatIsNegligencePage() {
 
           <h2>Breach: falling below the standard</h2>
           <p>Breach is the heart of most negligence disputes. It asks a practical question: did this person act the way a reasonably careful person would have acted? Juries and judges answer it by looking at what the defendant knew, what they could have foreseen, and what it would have cost them to take care. A driver who speeds through a school zone at the time children are leaving school is an easy breach. A shop that mops a floor and leaves it wet without a sign is a breach. A hospital that skips a standard safety check is a breach.</p>
-          <p>One well-known way of thinking about breach comes from a 1947 decision, United States v. Carroll Towing Co., in which Judge Learned Hand described the balance as a comparison of three things: the burden of taking precautions, the probability of harm, and the gravity of the harm if it happened. If the precaution is cheap and the harm is serious — putting a sign by a wet floor, for example — then failing to take it is a breach. If the precaution is enormously expensive and the harm is remote, a reasonable person might not take it. Courts do not apply this as a mathematical formula, but it captures how the question is actually judged: care is a balance of cost, risk and harm.</p>
+          <p>One well-known way of thinking about breach comes from a 1947 decision, <a href="https://en.wikipedia.org/wiki/United_States_v._Carroll_Towing_Co." target="_blank" rel="noreferrer">United States v. Carroll Towing Co.</a>, in which Judge Learned Hand described the balance as a comparison of three things: the burden of taking precautions, the probability of harm, and the gravity of the harm if it happened. If the precaution is cheap and the harm is serious — putting a sign by a wet floor, for example — then failing to take it is a breach. If the precaution is enormously expensive and the harm is remote, a reasonable person might not take it. Courts do not apply this as a mathematical formula, but it captures how the question is actually judged: care is a balance of cost, risk and harm.</p>
           <p>Breaking a safety law can also establish a breach, under a doctrine called negligence per se, which is covered in its own section below. And custom matters: what others in the same trade or profession normally do is evidence of what a reasonable person would do, though it is not decisive — an entire industry can be careless, and a practice that everyone follows can still be negligent if it is plainly unsafe.</p>
           <p>It is worth noting that breach is judged on the facts at the time, not with hindsight. A decision that looks careless after an accident may have been reasonable when it was made, with the information available then. The question is always what a careful person would have done in that moment, knowing what the defendant knew — not what anyone knows now that the harm has happened.</p>
 
@@ -135,8 +245,17 @@ export default function WhatIsNegligencePage() {
           </ul>
           <p>Negligence is a simple idea with a demanding test: four elements, each of which must be proved with evidence, judged against what a reasonably careful person would have done. Most personal injury cases turn on it, and the claims that succeed are the ones where each element is documented — the duty, the breach, the causation and the damages — from the first days after the injury. If you think someone else&#39;s carelessness caused your injury, gather the evidence now, watch the deadline, and get advice from a licensed attorney in your state. If you need help finding one, our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right lawyer, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
         </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/comparative_negligence" target="_blank" rel="noreferrer">Comparative Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/duty_of_care" target="_blank" rel="noreferrer">Duty of Care — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
+          <p className="small muted"><Link href="/search?practiceArea=personal-injury">Find a personal injury attorney →</Link></p>
         </div>
       </div>
     </div>

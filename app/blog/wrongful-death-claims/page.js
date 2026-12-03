@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/wrongful-death-claims",
   },
+  openGraph: {
+    title: "Wrongful Death Claims: Who Can File, What Compensation Covers and How They Work",
+    description: "A guide to wrongful death claims: who can file, what compensation can cover, how fault is proved, and how a claim usually proceeds.",
+    url: "https://www.tasdi.foo/blog/wrongful-death-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Wrongful Death Claims: Who Can File, What Compensation Covers and How They Work",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/wrongful-death-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who can file a wrongful death claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your state. In many states the claim is filed by the personal representative of the estate, such as an executor or administrator, on behalf of the family. In other states a spouse, child or parent can file directly. A person who was not a close family member will usually not be entitled to file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a wrongful death claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every state sets its own time limit for filing a wrongful death lawsuit. The limit usually runs from the date of death, although there are exceptions. Because missing the deadline can end the claim, check the limit that applies in your state early, even if the family is not yet sure whether to bring a claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a wrongful death claim and a survival claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A wrongful death claim deals with the losses suffered by the family after the death, such as lost income, funeral costs and loss of companionship. A survival claim deals with the losses suffered by the person who died before their death, such as pain, suffering and medical costs between the injury and the death."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a wrongful death claim go to court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most wrongful death claims settle through negotiation with the insurer and never reach a trial. A lawsuit may be filed if the insurer denies the claim, disputes fault or makes an offer that does not reflect the losses. Even after a lawsuit is filed, many cases settle before trial, during discovery or mediation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if the person who died was partly at fault?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It may still be possible to recover compensation, reduced to reflect the share of fault, depending on the rules in your state. Some states allow recovery even when the person who died was mostly at fault, while others bar recovery when that person was more at fault than the other party. Evidence about how the death happened is central."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if there is also a criminal case about the death?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A wrongful death claim is a civil claim for compensation, and it is separate from any criminal case. A criminal case is brought by the state and can lead to a fine or imprisonment. A civil claim can proceed even if no criminal charges are brought, and the standard of proof in a civil claim is lower than in a criminal case."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Wrongful Death Claims: Who Can File, What Compensation Covers and How They Work",
+          "item": "https://www.tasdi.foo/blog/wrongful-death-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WrongfulDeathClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Wrongful Death Claims: Who Can File, What Compensation Covers and How They Work</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -91,6 +201,19 @@ export default function WrongfulDeathClaimsPage() {
           <p>A wrongful death claim is a civil claim for compensation, and it is separate from any criminal case. A criminal case is brought by the state and can lead to a fine or imprisonment. A civil claim can proceed even if no criminal charges are brought, and the standard of proof in a civil claim is lower than in a criminal case.</p>
 
           <p>A wrongful death claim cannot undo the loss, but it can deal with the practical consequences and hold the responsible party to account. Keep records, do not sign a settlement without advice, and speak to a licensed personal injury attorney early about who can file and what can be claimed. To learn more, visit our <Link href="/practice-areas/wrongful-death">wrongful death practice area</Link> and our <Link href="/practice-areas/personal-injury">personal injury practice area</Link>, or read our guides to <Link href="/blog/what-is-negligence-and-how-do-you-prove-it">proving negligence</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/wrongful_death" target="_blank" rel="noreferrer">Wrongful Death — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/damages" target="_blank" rel="noreferrer">Damages — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=wrongful-death">Find a wrongful death attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

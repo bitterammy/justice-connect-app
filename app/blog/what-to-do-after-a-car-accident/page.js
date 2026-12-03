@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-to-do-after-a-car-accident",
   },
+  openGraph: {
+    title: "What to Do After a Car Accident: Claims, Compensation and Your Next Steps",
+    description: "What to do after a car accident: stay safe, get medical care, gather evidence, report the crash, and understand how a car accident claim works.",
+    url: "https://www.tasdi.foo/blog/what-to-do-after-a-car-accident",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What to Do After a Car Accident: Claims, Compensation and Your Next Steps",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-to-do-after-a-car-accident"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do first after a car accident?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Move to safety, switch on your hazard lights, and call for emergency help if anyone is hurt. Exchange details with the other driver, take photographs if it is safe, and ask witnesses for their contact details. Get medical care promptly, even if your symptoms seem minor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I go to hospital if I feel fine after a crash?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it is wise to be checked. Some injuries, including neck, back and head injuries, do not cause clear symptoms straight away, and an examination creates a record linking any injury to the crash. If you develop pain, stiffness, headaches or dizziness in the days after the crash, seek care at once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to make a car accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The time limit depends on the state where the crash happened and the type of claim, and it can be shorter if a government vehicle is involved. There may also be separate deadlines for reporting the crash. Check it early. See our guide to what a statute of limitations is for the general picture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the other driver says the accident was my fault?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not argue about fault at the scene and do not admit fault. Fault is decided on the evidence, including the police report, witness accounts and photographs. In many states you can still recover compensation if you were partly at fault, although the amount may be reduced."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I accept the first settlement offer from the insurer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not without advice. Early offers are often made before the full medical picture is clear, and once you accept and sign a release you generally cannot seek more later, even if your condition worsens. Wait until your doctors can describe your recovery, and ask an attorney whether the offer fairly covers your losses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an attorney for a car accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not every minor claim needs one, but an attorney is often helpful where someone was injured, fault is disputed, or the offer seems low. Many personal injury attorneys work on a contingency basis. See our guides to how to choose the right type of attorney and how attorney fees work before you decide."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What to Do After a Car Accident: Claims, Compensation and Your Next Steps",
+          "item": "https://www.tasdi.foo/blog/what-to-do-after-a-car-accident"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatToDoAfterACarAccidentPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What to Do After a Car Accident: Claims, Compensation and Your Next Steps</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -88,6 +198,19 @@ export default function WhatToDoAfterACarAccidentPage() {
           <p>Not every minor claim needs one, but an attorney is often helpful where someone was injured, fault is disputed, or the offer seems low. Many personal injury attorneys work on a contingency basis. See our guides to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> before you decide.</p>
 
           <p>After a car accident, the calmest path is usually the most careful one: look after your health first, gather evidence while it is fresh, report the crash promptly, and get advice before you sign anything or accept a settlement. To explore the wider area, visit our <Link href="/practice-areas/personal-injury">personal injury practice area</Link> and our <Link href="/practice-areas">full list of practice areas</Link>, and if you need a lawyer, browse our <Link href="/attorneys">attorney directory</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.nhtsa.gov/road-safety" target="_blank" rel="noreferrer">Road Safety — NHTSA</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=car-accidents">Find a car accidents attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

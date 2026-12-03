@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-discovery-in-a-lawsuit",
   },
+  openGraph: {
+    title: "What Is Discovery in a Lawsuit? The Five Tools, the Timeline, and What You Will Be Asked to Do",
+    description: "What is discovery in a lawsuit? The five tools, the timeline, and what you will be asked to do. General information, not legal advice.",
+    url: "https://www.tasdi.foo/blog/what-is-discovery-in-a-lawsuit",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is Discovery in a Lawsuit? The Five Tools, the Timeline, and What You Will Be Asked to Do",
+      "datePublished": "2026-11-23",
+      "dateModified": "2026-11-23",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-discovery-in-a-lawsuit"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does discovery take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the case. A straightforward dispute may complete discovery in a few months; a complex case can take a year or more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to answer every question the other side asks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not every question. You must answer questions that are relevant and not privileged, but your lawyer can object to questions that are overbroad or protected by privilege."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the other side see my emails and text messages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if they are relevant to the case and not privileged. Emails and text messages are treated as documents for discovery purposes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I miss a discovery deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A late answer to an interrogatory may draw a motion to compel; a missed response to a request for admission is more serious, because the matter is treated as admitted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is everything I produce in discovery made public?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Discovery material is exchanged between the parties and is not automatically filed with the court or made public."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find an attorney to help with my case?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can search for an attorney near you on Justice Connect."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is Discovery in a Lawsuit? The Five Tools, the Timeline, and What You Will Be Asked to Do",
+          "item": "https://www.tasdi.foo/blog/what-is-discovery-in-a-lawsuit"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsDiscoveryInALawsuitPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is Discovery in a Lawsuit? The Five Tools, the Timeline, and What You Will Be Asked to Do</h1>
-        <p className="small muted mb-3">23 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-23">23 November 2026</time> · Last updated 23 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Only a licensed attorney can advise you about your own situation.</p>
@@ -28,7 +138,7 @@ export default function WhatIsDiscoveryInALawsuitPage() {
           <h2>What is discovery in a lawsuit?</h2>
           <p>Discovery is the formal exchange of information between the parties in a lawsuit. Once a case has been filed, each side must share the facts it holds and may learn the facts the other side holds. A trial should be decided on the evidence, not on who kept the best information hidden until the last moment.</p>
           <p>In the United States, discovery is governed by rules of civil procedure. In the federal courts, those are the Federal Rules of Civil Procedure, with the discovery rules sitting mainly in Rules 26 to 37. Each state has its own rules.</p>
-          <p>The scope of discovery is broad. Under Federal Rule 26, a party may obtain discovery about any non-privileged matter that is relevant to a claim or defence and proportional to the needs of the case. That covers documents, emails, and witness testimony. Information protected by attorney-client privilege, or a lawyer's work product, is generally off limits.</p>
+          <p>The scope of discovery is broad. Under <a href="https://www.law.cornell.edu/rules/frcp/rule_26" target="_blank" rel="noreferrer">Federal Rule 26</a>, a party may obtain discovery about any non-privileged matter that is relevant to a claim or defence and proportional to the needs of the case. That covers documents, emails, and witness testimony. Information protected by attorney-client privilege, or a lawyer's work product, is generally off limits.</p>
 
           <h2>Where does discovery fit in a lawsuit?</h2>
           <p>Discovery comes after the answer, and before trial.</p>
@@ -58,10 +168,10 @@ export default function WhatIsDiscoveryInALawsuitPage() {
           <p>Interrogatories are written questions that one party sends to the other, and the other party must answer in writing, under oath. In federal court, Rule 33 limits each side to 25 interrogatories, counting subparts, unless the court allows more. Answers are due within 30 days, and the answering party signs them under oath.</p>
 
           <h2>2. What are requests for production?</h2>
-          <p>Requests for production ask the other side to hand over documents, electronically stored information, and other tangible things. The request must describe the items sought with reasonable particularity — a party cannot simply demand "all your documents". Under Federal Rule 34, responses are due within 30 days, and the responding party must produce the documents as they are ordinarily kept. Privileged material does not have to be produced, but the party withholding it must usually provide a privilege log.</p>
+          <p>Requests for production ask the other side to hand over documents, electronically stored information, and other tangible things. The request must describe the items sought with reasonable particularity — a party cannot simply demand "all your documents". Under <a href="https://www.law.cornell.edu/rules/frcp/rule_34" target="_blank" rel="noreferrer">Federal Rule 34</a>, responses are due within 30 days, and the responding party must produce the documents as they are ordinarily kept. Privileged material does not have to be produced, but the party withholding it must usually provide a privilege log.</p>
 
           <h2>3. What are requests for admission?</h2>
-          <p>Requests for admission ask the other party to admit or deny specific statements of fact, or to admit that a document is genuine. Every fact the other side admits no longer needs to be proved at trial. Under Federal Rule 36, a party has 30 days to respond, and a matter not answered or objected to within that time is treated as admitted. An admission is conclusive: the party cannot later argue the opposite at trial.</p>
+          <p>Requests for admission ask the other party to admit or deny specific statements of fact, or to admit that a document is genuine. Every fact the other side admits no longer needs to be proved at trial. Under <a href="https://www.law.cornell.edu/rules/frcp/rule_36" target="_blank" rel="noreferrer">Federal Rule 36</a>, a party has 30 days to respond, and a matter not answered or objected to within that time is treated as admitted. An admission is conclusive: the party cannot later argue the opposite at trial.</p>
 
           <h2>4. What is a deposition?</h2>
           <p>A deposition is the oral questioning of a witness under oath, outside the courtroom, recorded by a court reporter. Our guide to <Link href="/blog/what-happens-at-a-deposition">what happens at a deposition</Link> explains how to prepare. In a deposition, the witness — called the deponent — answers questions from the other side's lawyer, with their own lawyer present. In federal court, Rule 30 limits a deposition to one day of seven hours of questioning, unless the court orders otherwise or the parties agree.</p>
@@ -124,6 +234,15 @@ export default function WhatIsDiscoveryInALawsuitPage() {
           <p>Not necessarily. Discovery material is exchanged between the parties and is not automatically filed with the court or made public.</p>
           <h3>Where can I find an attorney to help with my case?</h3>
           <p>You can <Link href="/search">search for an attorney near you</Link> on Justice Connect.</p>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_26" target="_blank" rel="noreferrer">Rule 26. Duty to Disclose; General Provisions Governing Discovery — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_34" target="_blank" rel="noreferrer">Rule 34. Producing Documents, Electronically Stored Information, and Tangible Things — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_36" target="_blank" rel="noreferrer">Rule 36. Requests for Admission — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/discovery" target="_blank" rel="noreferrer">Discovery — Cornell LII (Wex)</a></li>
+          </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>

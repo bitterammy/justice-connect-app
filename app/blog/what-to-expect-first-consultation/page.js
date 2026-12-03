@@ -3,20 +3,77 @@ import Link from "next/link";
 export const metadata = {
   title: "What to Expect at Your First Consultation with an Attorney",
   description:
-    "General guidance on what usually happens at a first consultation with an attorney: what to bring, what to ask, how fees are discussed, and how to decide whether to hire them.",
+    "General guidance on what usually happens at a first consultation with an attorney: what to bring, what to ask, how fees are discussed, and how to decide",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-to-expect-first-consultation",
   },
+  openGraph: {
+    title: "What to Expect at Your First Consultation with an Attorney",
+    description: "General guidance on what usually happens at a first consultation with an attorney: what to bring, what to ask, how fees are discussed, and how to decide",
+    url: "https://www.tasdi.foo/blog/what-to-expect-first-consultation",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What to Expect at Your First Consultation with an Attorney",
+      "datePublished": "2026-10-28",
+      "dateModified": "2026-10-28",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-to-expect-first-consultation"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What to Expect at Your First Consultation with an Attorney",
+          "item": "https://www.tasdi.foo/blog/what-to-expect-first-consultation"
+        }
+      ]
+    }
+  ]
 };
 
 export default function FirstConsultationGuidePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What to Expect at Your First Consultation with an Attorney</h1>
-        <p className="small muted mb-3">28 October 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-10-28">28 October 2026</time> · Last updated 28 October 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Consultation practices vary by attorney, firm, and state, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -62,6 +119,14 @@ export default function FirstConsultationGuidePage() {
           <p>— Decision made at your own pace, after comparing options if needed</p>
         </div>
 
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/attorney" target="_blank" rel="noreferrer">Attorney — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/attorney-client_privilege" target="_blank" rel="noreferrer">Attorney-Client Privilege — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/informed_consent" target="_blank" rel="noreferrer">Informed Consent — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
         </div>

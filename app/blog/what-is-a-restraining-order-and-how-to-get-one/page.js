@@ -3,20 +3,122 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is a Restraining Order and How Do You Get One? Types, Steps and What to Expect",
   description:
-    "How to get a restraining order: a plain-language guide to the types (domestic violence, civil harassment, workplace), the steps to apply, what happens at the hearing, how long orders last, and what to do if someone violates one. General information, not legal advice.",
+    "How to get a restraining order: a plain-language guide to the types (domestic violence, civil harassment, workplace), the steps to apply, what happens at",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-restraining-order-and-how-to-get-one",
   },
+  openGraph: {
+    title: "What Is a Restraining Order and How Do You Get One? Types, Steps and What to Expect",
+    description: "How to get a restraining order: a plain-language guide to the types (domestic violence, civil harassment, workplace), the steps to apply, what happens at",
+    url: "https://www.tasdi.foo/blog/what-is-a-restraining-order-and-how-to-get-one",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Restraining Order and How Do You Get One? Types, Steps and What to Expect",
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-11-27",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-restraining-order-and-how-to-get-one"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a lawyer to get a restraining order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You can apply yourself — the forms are designed for people without a lawyer, and court self-help centres and domestic violence advocates can help you complete them. An attorney is worth considering if the case is complex, if children or shared property are involved, or if the respondent has a lawyer. If you cannot afford one, legal aid and advocacy organisations often help for free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can I get a restraining order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A temporary order can often be granted the same day you file, if the judge finds enough evidence of an immediate risk. The longer-term order takes longer — the full hearing is usually held within two to four weeks, because the respondent must be served and given a chance to respond. If you are in immediate danger, call 911 rather than waiting for the court process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the respondent lies at the hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It happens, and judges expect it. The best answer is evidence: messages, photographs, medical records, police reports and witnesses carry far more weight than one person's word against another's. Bring the originals, organise them in order, and let the judge see them. If the respondent makes a claim you can disprove with a document, say so calmly and show the document."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a restraining order if the person has not hurt me yet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In many states, yes — if you can show a credible threat or a pattern of behaviour that gives you a reasonable fear of harm. A restraining order does not always require a physical injury. Threats, stalking, repeated unwanted contact and behaviour that makes you reasonably afraid can all be enough, depending on the type of order and your state's law. What matters is the evidence: specific incidents, dates and messages that show the pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if the other person files a restraining order against me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Take it seriously. Read the order carefully and follow every term in it, even if you think it is unfair or untrue — violating it can lead to arrest, whatever the merits of the underlying claim. Attend the hearing and present your side, with any evidence that supports it. Do not contact the petitioner to discuss it, and do not ask anyone else to contact them on your behalf. If you need advice, speak to an attorney before the hearing. A cease-and-desist letter is sometimes used before court action in other disputes — our guide explains how to respond to a cease-and-desist letter — but once a court order exists, the order is what governs."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Restraining Order and How Do You Get One? Types, Steps and What to Expect",
+          "item": "https://www.tasdi.foo/blog/what-is-a-restraining-order-and-how-to-get-one"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsARestrainingOrderAndHowToGetOnePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Restraining Order and How Do You Get One? Types, Steps and What to Expect</h1>
-        <p className="small muted mb-3">27 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-27">27 November 2026</time> · Last updated 27 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Restraining order law is set state by state, and the names of the orders, the forms, the fees and the procedures vary by jurisdiction. If you are in immediate danger, call 911. For advice about your own situation, speak to a licensed attorney in your state or contact a local domestic violence support organisation.</p>
@@ -89,6 +191,19 @@ export default function WhatIsARestrainingOrderAndHowToGetOnePage() {
           <p>Take it seriously. Read the order carefully and follow every term in it, even if you think it is unfair or untrue — violating it can lead to arrest, whatever the merits of the underlying claim. Attend the hearing and present your side, with any evidence that supports it. Do not contact the petitioner to discuss it, and do not ask anyone else to contact them on your behalf. If you need advice, speak to an attorney before the hearing. A cease-and-desist letter is sometimes used before court action in other disputes — our guide explains <Link href="/blog/how-to-respond-to-a-cease-and-desist-letter">how to respond to a cease-and-desist letter</Link> — but once a court order exists, the order is what governs.</p>
 
           <p>A restraining order is a legal tool, not a guarantee — but for many people it is the tool that makes the difference between living in fear and having the law on their side. If someone is threatening, harassing or hurting you, you do not have to wait for the behaviour to get worse before you act. Find out which type of order fits your situation, gather your evidence, file the petition, and attend the hearing. And if you are in immediate danger, call 911 first. For guidance on your first meeting with an attorney, see our guide to <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link>, and for the red flags to watch for when choosing one, see <Link href="/blog/red-flags-choosing-attorney">red flags to watch for when choosing an attorney</Link>. For disputes that belong in a different court altogether, see our guide to <Link href="/blog/what-is-small-claims-court">what small claims court is</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/restraining_order" target="_blank" rel="noreferrer">Restraining Order — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/34/12291" target="_blank" rel="noreferrer">34 U.S.C. § 12291 (Violence Against Women Act Definitions and Grants) — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/domestic_violence" target="_blank" rel="noreferrer">Domestic Violence — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=family-law">Find a family law attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

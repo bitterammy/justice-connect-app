@@ -3,20 +3,138 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is Bail and How Does It Work? How Bail Is Set, What It Costs, and What Happens If You Miss Court",
   description:
-    "What is bail and how does it work? How bail is set, the types of bail and bonds, what a bail bond costs, and what happens if you miss court. General information, not legal advice.",
+    "What is bail and how does it work? How bail is set, the types of bail and bonds, what a bail bond costs, and what happens if you miss court. General",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-bail-and-how-does-it-work",
   },
+  openGraph: {
+    title: "What Is Bail and How Does It Work? How Bail Is Set, What It Costs, and What Happens If You Miss Court",
+    description: "What is bail and how does it work? How bail is set, the types of bail and bonds, what a bail bond costs, and what happens if you miss court. General",
+    url: "https://www.tasdi.foo/blog/what-is-bail-and-how-does-it-work",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is Bail and How Does It Work? How Bail Is Set, What It Costs, and What Happens If You Miss Court",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-bail-and-how-does-it-work"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is bail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bail is money or property posted with a court so a person charged with a crime can be released from jail while the case is pending, on the condition that they return for every court date. It is security for appearance, not a fine or a punishment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is bail decided?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Either by a preset bail schedule that lists an amount for each charge, or by a judge at the first court appearance, usually within 24 to 48 hours of arrest. The judge weighs the seriousness of the charges, the evidence, criminal history, community ties, and prior failures to appear."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a bail bond cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A bail bond agent usually charges a premium of around 10 percent of the bail amount, set by state law. The premium is the agent's fee and is not refundable, even if the charges are later dropped."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you get bail money back?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cash bail is generally returned at the end of the case if the defendant made every court appearance, though the court may first deduct fines, costs, or restitution. A bail bond premium is never returned."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if you miss your court date while on bail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The court usually issues a bench warrant, the bail money is forfeited, and the defendant can be arrested and held without bail. Failing to appear can also be a separate criminal offence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can bail be denied?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A judge can order pretrial detention — holding the defendant without bail until trial — where the law allows it, usually for the most serious charges. In federal cases this is decided at a detention hearing under the Bail Reform Act of 1984."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find an attorney to help with a bail hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can search for an attorney near you on Justice Connect."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is Bail and How Does It Work? How Bail Is Set, What It Costs, and What Happens If You Miss Court",
+          "item": "https://www.tasdi.foo/blog/what-is-bail-and-how-does-it-work"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsBailAndHowDoesItWorkPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is Bail and How Does It Work? How Bail Is Set, What It Costs, and What Happens If You Miss Court</h1>
-        <p className="small muted mb-3">24 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-24">24 November 2026</time> · Last updated 24 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Bail law is set state by state, so the rules where you live may differ from what is described here. Only a licensed attorney can advise you about your own situation.</p>
@@ -34,8 +152,8 @@ export default function WhatIsBailAndHowDoesItWorkPage() {
           <p>For more serious charges, or where no schedule amount applies, bail is set by a judge or magistrate at the first court appearance, usually within 24 to 48 hours of the arrest. This hearing is often called an arraignment or a bail hearing. The judge can keep the scheduled amount, raise it, lower it, release the person without any money, or — where the law allows — order the person held without bail.</p>
           <p>Whether the judge works from a schedule or starts from scratch, the same concerns drive the decision: how serious the charges are, how strong the evidence appears to be, the defendant's criminal history, their ties to the community — family, a job, a home — whether they have failed to appear before, and whether they were on probation or parole.</p>
 
-          <h2>Can bail be too high? The Eighth Amendment</h2>
-          <p>The Eighth Amendment to the United States Constitution says that excessive bail shall not be required. The Supreme Court explained the limit in Stack v. Boyle in 1951: bail set higher than an amount reasonably calculated to ensure the defendant's appearance is excessive. The amount must fit its purpose — securing appearance — and a figure set so high that it simply keeps the person locked up, when a lower figure would bring them back to court, goes beyond what the Constitution allows.</p>
+          <h2>Can bail be too high? The <a href="https://www.law.cornell.edu/constitution/eighth_amendment" target="_blank" rel="noreferrer">Eighth Amendment</a></h2>
+          <p>The Eighth Amendment to the United States Constitution says that excessive bail shall not be required. The Supreme Court explained the limit in <a href="https://www.law.cornell.edu/supremecourt/text/342/1" target="_blank" rel="noreferrer">Stack v. Boyle</a> in 1951: bail set higher than an amount reasonably calculated to ensure the defendant's appearance is excessive. The amount must fit its purpose — securing appearance — and a figure set so high that it simply keeps the person locked up, when a lower figure would bring them back to court, goes beyond what the Constitution allows.</p>
           <p>That does not mean bail must be affordable for every defendant: the Constitution guarantees that the amount is not excessive in relation to its purpose, not that the defendant can personally pay it. If a defendant believes bail is too high, their lawyer can ask for a bail reduction hearing, where the judge reconsiders the amount in light of the same factors — ties to the community, record, and the strength of the case.</p>
           <p>Some charges allow a judge to deny bail altogether and order the person held until trial. That is called pretrial detention, and the rules for when it is allowed vary by state.</p>
 
@@ -95,8 +213,18 @@ export default function WhatIsBailAndHowDoesItWorkPage() {
           <h3>Where can I find an attorney to help with a bail hearing?</h3>
           <p>You can <Link href="/search">search for an attorney near you</Link> on Justice Connect.</p>
         </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/constitution/eighth_amendment" target="_blank" rel="noreferrer">Eighth Amendment — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/18/3142" target="_blank" rel="noreferrer">18 U.S.C. § 3142 (Release or Detention Pending Trial) — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/supremecourt/text/342/1" target="_blank" rel="noreferrer">Stack v. Boyle, 342 U.S. 1 — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/bail" target="_blank" rel="noreferrer">Bail — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
+          <p className="small muted"><Link href="/search?practiceArea=criminal-defense">Find a criminal defense attorney →</Link></p>
           <p className="small muted mt-2">Related guides: <Link href="/blog/what-happens-if-you-ignore-a-court-summons">What Happens If You Ignore a Court Summons?</Link> · <Link href="/blog/what-to-do-if-you-receive-a-subpoena">What to Do If You Receive a Subpoena</Link> · <Link href="/blog/cannot-afford-attorney-options">What to Do If You Cannot Afford an Attorney</Link> · <Link href="/blog/what-to-expect-first-consultation">What to Expect at Your First Consultation</Link> · <Link href="/blog/choose-right-type-attorney">How to Choose the Right Type of Attorney for Your Legal Problem</Link> · <Link href="/blog/how-attorney-fees-work">How Attorney Fees Work: Hourly, Flat, and Contingency Explained</Link> · <Link href="/blog/what-happens-if-you-lose-a-lawsuit">What Happens If You Lose a Lawsuit?</Link></p>
         </div>
       </div>

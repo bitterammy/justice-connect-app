@@ -3,20 +3,146 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is a Statute of Limitations and How Long Do You Have to File a Lawsuit?",
   description:
-    "A statute of limitations is the legal deadline for filing a lawsuit. How the clock starts, typical deadlines by claim type, tolling and the discovery rule, claims against the government, and what happens if you miss the deadline.",
+    "A statute of limitations is the legal deadline for filing a lawsuit. How the clock starts, typical deadlines by claim type, tolling and the discovery",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-a-statute-of-limitations",
   },
+  openGraph: {
+    title: "What Is a Statute of Limitations and How Long Do You Have to File a Lawsuit?",
+    description: "A statute of limitations is the legal deadline for filing a lawsuit. How the clock starts, typical deadlines by claim type, tolling and the discovery",
+    url: "https://www.tasdi.foo/blog/what-is-a-statute-of-limitations",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Statute of Limitations and How Long Do You Have to File a Lawsuit?",
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-a-statute-of-limitations"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a statute of limitations in simple terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a legal deadline for starting a lawsuit. After the deadline passes, the claim is usually barred forever, even if the facts are strong. The deadline depends on the type of claim and the state where it would be filed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a personal injury lawsuit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the state, but the most common period is two years from the date of the injury. Some states allow only one year, others allow up to six. Claims against a government body can require a written notice within as little as 90 days. An attorney in your state can confirm the exact deadline for your case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does the statute of limitations start running?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually on the date of the injury or breach. Under the discovery rule, it can start later — when the injured person discovered the harm, or reasonably should have discovered it. The clock can also pause, or toll, while the injured person is a minor or incapacitated, or while the defendant cannot be found."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I miss the statute of limitations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The defendant can ask the court to dismiss the case, and the court will usually do so, even if the claim would have succeeded on the facts. The claim generally cannot be refiled, and the injured person also loses leverage in settlement negotiations. Narrow exceptions exist, such as tolling, but they should never be relied on as a plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does talking to the insurance company extend the deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Negotiating with an insurer, exchanging letters or waiting for a settlement offer does not pause the clock. Only filing the lawsuit stops the deadline. If negotiations are running close to the deadline, the lawsuit should be filed to protect the claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a statute of limitations for murder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no statute of limitations for murder in any US state or under federal law. Other very serious crimes also have no deadline in many states. Less serious criminal offences do have deadlines, which vary by offence and by state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a statute of limitations and a statute of repose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A statute of limitations runs from the injury or its discovery and sets the time to file after that trigger. A statute of repose runs from a fixed event, such as the date a product was sold, and sets an absolute outer limit that applies even if the injury was only just discovered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the deadline be extended?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes, through tolling — for example, while the injured person is a minor or incapacitated, or while the defendant is absent or has concealed the wrongdoing. The rules vary by state and are decided on the facts. The safe approach is to treat the earliest possible deadline as the real one and file well before it."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Statute of Limitations and How Long Do You Have to File a Lawsuit?",
+          "item": "https://www.tasdi.foo/blog/what-is-a-statute-of-limitations"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsAStatuteOfLimitationsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is a Statute of Limitations and How Long Do You Have to File a Lawsuit?</h1>
-        <p className="small muted mb-3">15 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-15">15 November 2026</time> · Last updated 15 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Statutes of limitations vary by state and by the type of claim, and the deadline that applies to your situation depends on the specific facts and the law of the state where the claim would be filed. Only a licensed attorney in your state who has reviewed your situation can tell you which deadline applies to you. If you believe you may have a claim, speak to an attorney promptly — waiting can cost you the right to sue at all.</p>
@@ -129,6 +255,14 @@ export default function WhatIsAStatuteOfLimitationsPage() {
             <li>Have you remembered that each claim from the same events can have its own deadline?</li>
           </ul>
           <p>A statute of limitations is a simple idea with serious consequences: a deadline that, once passed, usually ends the claim for good. The deadline depends on the claim and the state, the clock usually starts on the day of the event, and nothing you do in negotiation pauses it — only filing the lawsuit does. If you think you may have a claim, find out the deadline now and act well before it. If you need help, our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right lawyer, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/statute_of_limitations" target="_blank" rel="noreferrer">Statute of Limitations — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/28/1658" target="_blank" rel="noreferrer">28 U.S.C. § 1658 (Time Limitations on Civil Actions) — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/statute_of_repose" target="_blank" rel="noreferrer">Statute of Repose — Cornell LII (Wex)</a></li>
+          </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>

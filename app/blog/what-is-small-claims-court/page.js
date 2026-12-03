@@ -3,20 +3,122 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is Small Claims Court and When Should You Use It?",
   description:
-    "Small claims court is the part of the civil court system built for smaller money disputes — usually no lawyer needed, modest filing fees, and a hearing that is often over in under an hour. How it works, what it can and cannot do, and how to file.",
+    "Small claims court is the part of the civil court system built for smaller money disputes — usually no lawyer needed, modest filing fees, and a hearing",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-small-claims-court",
   },
+  openGraph: {
+    title: "What Is Small Claims Court and When Should You Use It?",
+    description: "Small claims court is the part of the civil court system built for smaller money disputes — usually no lawyer needed, modest filing fees, and a hearing",
+    url: "https://www.tasdi.foo/blog/what-is-small-claims-court",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is Small Claims Court and When Should You Use It?",
+      "datePublished": "2026-11-06",
+      "dateModified": "2026-11-06",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-small-claims-court"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does it cost to file in small claims court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Filing fees are modest — often roughly $30 to $75, depending on the state and the amount you are claiming. Your local court publishes its exact fee schedule. The winning side can usually ask the court to add the filing fee and service costs to the judgment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a lawyer for small claims court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, in most states. The court is designed for people to represent themselves, and judges are used to working with parties who have no legal training. In a few states, lawyers are not permitted to represent parties at a small claims hearing at all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a small claims case take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After you file, the hearing is typically scheduled within a month or two, and most cases are decided within a few months. A hearing itself often lasts 15 to 30 minutes, and the judge frequently decides on the same day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the maximum amount I can claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your state. Limits vary widely, roughly from a few thousand dollars at the low end to around $25,000 at the high end. For example, Ohio's limit is $6,000. Check your state judiciary's website or your local court for the limit that applies to you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the other side does not turn up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the defendant was properly served and does not appear, the court may issue a default judgment in your favour — a decision made without hearing their side. The same applies in reverse: if you file the claim and then miss the hearing, you may lose automatically. Treat the hearing date as immovable."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is Small Claims Court and When Should You Use It?",
+          "item": "https://www.tasdi.foo/blog/what-is-small-claims-court"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsSmallClaimsCourtPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is Small Claims Court and When Should You Use It?</h1>
-        <p className="small muted mb-3">6 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-06">6 November 2026</time> · Last updated 6 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Court rules, dollar limits, and filing fees vary by state and by county, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -82,6 +184,14 @@ export default function WhatIsSmallClaimsCourtPage() {
             <li>Have you sent a written demand letter with a 10 to 14 day deadline, by a method that proves delivery?</li>
             <li>Do you have documents proving the agreement, the amount owed, and what went wrong?</li>
             <li>Have you paid the filing fee and arranged proper service on the other side?</li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/small_claims_court" target="_blank" rel="noreferrer">Small Claims Court — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases" target="_blank" rel="noreferrer">Civil Cases — uscourts.gov</a></li>
+            <li><a href="https://www.uscourts.gov/about-federal-courts/types-cases" target="_blank" rel="noreferrer">Types of Cases — uscourts.gov</a></li>
           </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>

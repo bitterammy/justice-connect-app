@@ -3,20 +3,122 @@ import Link from "next/link";
 export const metadata = {
   title: "What Is Probate and How Long Does It Take?",
   description:
-    "Probate is the court-supervised process of settling a deceased person's estate. What it involves, the steps and timeline, what affects how long it takes, and when you may not need it.",
+    "Probate is the court-supervised process of settling a deceased person's estate. What it involves, the steps and timeline, what affects how long it takes,",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-is-probate-and-how-long-does-it-take",
   },
+  openGraph: {
+    title: "What Is Probate and How Long Does It Take?",
+    description: "Probate is the court-supervised process of settling a deceased person's estate. What it involves, the steps and timeline, what affects how long it takes,",
+    url: "https://www.tasdi.foo/blog/what-is-probate-and-how-long-does-it-take",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is Probate and How Long Does It Take?",
+      "datePublished": "2026-11-17",
+      "dateModified": "2026-11-17",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-is-probate-and-how-long-does-it-take"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does probate take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A typical uncontested estate takes about 6 to 18 months; simple small estates can close in as little as 4 to 6 months in some states. Complex or contested estates can take two years or more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do all estates have to go through probate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Estates made up only of assets that pass outside probate — jointly owned property, accounts with named beneficiaries, assets in a living trust, and payable-on-death accounts — may need no probate at all. Many states also offer a simplified procedure for small estates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if there is no will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The estate is settled under state intestacy law. The court appoints an administrator, usually a close relative, and the state decides who inherits and in what proportions — typically the surviving spouse and children first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can probate be avoided?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes, at least in part. Joint ownership, beneficiary designations, payable-on-death and transfer-on-death designations, and living trusts all let assets pass outside probate. Whether avoiding probate is the right goal depends on the estate and the state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who pays for probate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Probate costs — court filing fees, executor and attorney fees, and valuation costs — are normally paid from the estate itself, not by the family personally. Debts and taxes are also paid from the estate before anything is distributed."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is Probate and How Long Does It Take?",
+          "item": "https://www.tasdi.foo/blog/what-is-probate-and-how-long-does-it-take"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatIsProbatePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What Is Probate and How Long Does It Take?</h1>
-        <p className="small muted mb-3">17 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-17">17 November 2026</time> · Last updated 17 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Probate law varies by state, and whether an estate needs probate, which procedure applies and how long it takes depend on the law of the state where the person lived and where the property is located. Only a licensed attorney in your state can advise you.</p>
@@ -104,8 +206,17 @@ export default function WhatIsProbatePage() {
           </ul>
           <p>Probate is a process, not a single event: a sequence of steps, each done in the right order, under the court&#39;s supervision, and on the law&#39;s timetable. If you are settling an estate, start by finding the will and listing the assets, and get advice from a licensed attorney early. If you need help finding one, our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right lawyer, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
         </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/probate" target="_blank" rel="noreferrer">Probate — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/estate_planning" target="_blank" rel="noreferrer">Estate Planning — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/will" target="_blank" rel="noreferrer">Will — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
+          <p className="small muted"><Link href="/search?practiceArea=estate-planning">Find an estate planning attorney →</Link></p>
         </div>
       </div>
     </div>

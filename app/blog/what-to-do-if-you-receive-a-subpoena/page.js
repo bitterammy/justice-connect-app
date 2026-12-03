@@ -3,20 +3,138 @@ import Link from "next/link";
 export const metadata = {
   title: "What to Do If You Receive a Subpoena: Steps, Deadlines, and Your Rights",
   description:
-    "A subpoena is a court order to testify or produce documents. What the two types mean, the steps to take, the deadlines, how to object, and what happens if you ignore it. General information, not legal advice.",
+    "A subpoena is a court order to testify or produce documents. What the two types mean, the steps to take, the deadlines, how to object, and what happens if",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-to-do-if-you-receive-a-subpoena",
   },
+  openGraph: {
+    title: "What to Do If You Receive a Subpoena: Steps, Deadlines, and Your Rights",
+    description: "A subpoena is a court order to testify or produce documents. What the two types mean, the steps to take, the deadlines, how to object, and what happens if",
+    url: "https://www.tasdi.foo/blog/what-to-do-if-you-receive-a-subpoena",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What to Do If You Receive a Subpoena: Steps, Deadlines, and Your Rights",
+      "datePublished": "2026-11-18",
+      "dateModified": "2026-11-18",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-to-do-if-you-receive-a-subpoena"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I have to respond to a subpoena?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A subpoena is a court order, and you must respond to it — by complying, by negotiating the terms, or by objecting through the court. Ignoring it can lead to contempt of court, fines, or jail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does receiving a subpoena mean I am in trouble?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. Most subpoenas go to witnesses or to people who hold records, not to people accused of wrongdoing. It means someone in a lawsuit needs your testimony or your documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I object to a subpoena?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you have valid grounds — for example, if it gives you too little time, imposes an undue burden, asks for privileged or irrelevant material, or was not served properly. The objection must be raised promptly and in the proper form, usually through an attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I do not have the documents it asks for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Say so, in writing, through your attorney. A subpoena can only require you to produce documents you actually have or control, and \"I do not have them\" is a proper response — provided it is true, and provided you have not destroyed them after receiving the subpoena."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I get paid for testifying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In federal cases, a subpoenaed witness is entitled to $40 per day of attendance plus travel expenses. Many states provide a similar fee. The fee is set by law and is not negotiable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a subpoena force me to testify against myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The Fifth Amendment protects you from being forced to give testimony or produce documents that would incriminate you. If you think that protection applies, get an attorney's advice before you answer, because invoking the privilege has rules of its own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if a subpoena is real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A genuine subpoena names a real court and a real case number, states clearly what is required and by when, and is signed by a judge, a court clerk, or an attorney. If it demands payment, threatens immediate arrest unless you pay, or asks you to click a link and enter personal details, treat it as suspicious and verify it with the court or an attorney."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What to Do If You Receive a Subpoena: Steps, Deadlines, and Your Rights",
+          "item": "https://www.tasdi.foo/blog/what-to-do-if-you-receive-a-subpoena"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatToDoIfYouReceiveASubpoenaPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">What to Do If You Receive a Subpoena: Steps, Deadlines, and Your Rights</h1>
-        <p className="small muted mb-3">18 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-18">18 November 2026</time> · Last updated 18 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Subpoena rules vary by state and by court, and the right response depends on the exact document you received and the case it belongs to. Only a licensed attorney in your state can advise you on your situation.</p>
@@ -63,7 +181,7 @@ export default function WhatToDoIfYouReceiveASubpoenaPage() {
 
           <h2>Deadlines: how much time you have</h2>
           <p>Every subpoena carries a date for compliance — the day you must appear, or the day the documents are due — and the law requires that you be given a reasonable time to meet it. What counts as reasonable depends on the court and the request: a simple request for a few documents might reasonably allow two weeks, while a request for years of records needs longer.</p>
-          <p>In federal civil cases, the rules give a useful benchmark. Under Rule 45 of the Federal Rules of Civil Procedure, a person served with a subpoena for documents has 14 days from service — or until the compliance date, whichever is earlier — to object in writing. State rules vary, and some give different periods, so the number that matters is the one on your own subpoena and in your own state&#39;s rules. Whatever the period is, calendar the deadline the day you receive the subpoena, and work backwards from it: if you need an attorney&#39;s help, find one immediately, because the days pass faster than people expect.</p>
+          <p>In federal civil cases, the rules give a useful benchmark. Under <a href="https://www.law.cornell.edu/rules/frcp/rule_45" target="_blank" rel="noreferrer">Rule 45 of the Federal Rules of Civil Procedure</a>, a person served with a subpoena for documents has 14 days from service — or until the compliance date, whichever is earlier — to object in writing. State rules vary, and some give different periods, so the number that matters is the one on your own subpoena and in your own state&#39;s rules. Whatever the period is, calendar the deadline the day you receive the subpoena, and work backwards from it: if you need an attorney&#39;s help, find one immediately, because the days pass faster than people expect.</p>
           <p>If the deadline is genuinely impossible — you are travelling, the documents are extensive, or you need time to consult a lawyer — contact the issuing attorney promptly and ask for more time, in writing. Extensions are commonly granted when they are requested early and reasonably. Waiting until the day before the deadline to ask is far less likely to work, and missing the deadline without asking at all is the worst option.</p>
 
           <h2>Objecting to a subpoena: the motion to quash</h2>
@@ -128,6 +246,14 @@ export default function WhatToDoIfYouReceiveASubpoenaPage() {
             <li>Have you kept a copy of everything you produce, and a record of what you delivered, to whom and when?</li>
           </ul>
           <p>A subpoena is an order, not a request — but it is also not a verdict. Read it, preserve what it asks for, get advice, and respond on time through the proper channel. Most subpoenas end quietly: the documents are produced, or the testimony is given, and the matter closes. The trouble starts only when the document is ignored. If you need help finding a lawyer, our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right one, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/rules/frcp/rule_45" target="_blank" rel="noreferrer">Rule 45. Subpoena — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/constitution/fifth_amendment" target="_blank" rel="noreferrer">Fifth Amendment — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/subpoena" target="_blank" rel="noreferrer">Subpoena — Cornell LII (Wex)</a></li>
+          </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
