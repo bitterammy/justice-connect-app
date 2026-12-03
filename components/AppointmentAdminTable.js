@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { apiUrl } from "@/lib/api-url";
 
 const STATUSES = ["pending", "confirmed", "completed", "cancelled"];
 
@@ -11,7 +12,7 @@ export default function AppointmentAdminTable({ appointments }) {
 
   async function setStatus(id, status) {
     setBusy(id);
-    await fetch(`/api/appointments/${id}`, {
+    await fetch(apiUrl(["appointments", id]), {
       method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ status }),
     });
     setBusy(null); router.refresh();
@@ -44,3 +45,4 @@ export default function AppointmentAdminTable({ appointments }) {
     </div>
   );
 }
+
