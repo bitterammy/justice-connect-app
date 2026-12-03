@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/slip-and-fall-claims",
   },
+  openGraph: {
+    title: "Slip and Fall Claims: Proving Fault and Getting Compensation",
+    description: "A guide to slip and fall claims: how premises liability works, how fault is proved, what compensation can cover, and what to do after a fall.",
+    url: "https://www.tasdi.foo/blog/slip-and-fall-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Slip and Fall Claims: Proving Fault and Getting Compensation",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/slip-and-fall-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I claim if I slipped on a wet floor with no warning sign?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a claim may be possible if the floor had been wet for long enough for the owner to have known about it and dealt with it, and no warning sign was in place. Photographs taken at the time, witness accounts and cleaning records are important evidence. The absence of a sign does not by itself prove fault, but it is a strong factor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I fell on ice outside a shop or office?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A claim may be possible if the owner or occupier was responsible for treating the area and failed to do so within a reasonable time, or created a hazard by the way the area was cleared. The duty to treat ice varies by state and by the type of premises, and weather conditions at the time are taken into account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a slip and fall claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every state sets its own time limit for filing a personal injury lawsuit, and the limit can be shorter for claims against a public body. The limit usually runs from the date of the fall, although there are exceptions. Because missing the deadline can end the claim, check the limit that applies in your state early."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my slip and fall claim go to court?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most slip and fall claims settle through negotiation with the insurer and never reach a trial. A lawsuit may be filed if the insurer denies the claim, disputes fault or makes an offer that does not reflect the losses. Even after a lawsuit is filed, many cases settle before trial, during discovery or mediation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if I was partly at fault for the fall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You may still be able to recover compensation, reduced to reflect your share of fault, depending on the rules in your state. Some states allow recovery even when the injured person was mostly at fault, while others bar recovery when the injured person was more at fault than the other party. Evidence about the hazard and the lighting is central."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the shop says there is no incident report?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask for the fall to be recorded in writing, keep your own note of who you spoke to and when, and preserve your own evidence, including photographs and witness details. The absence of an incident report does not defeat a claim, although it can make the evidence harder to gather. An attorney can request records that are not available to the public."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Slip and Fall Claims: Proving Fault and Getting Compensation",
+          "item": "https://www.tasdi.foo/blog/slip-and-fall-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function SlipAndFallClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Slip and Fall Claims: Proving Fault and Getting Compensation</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -101,6 +211,19 @@ export default function SlipAndFallClaimsPage() {
           <p>Ask for the fall to be recorded in writing, keep your own note of who you spoke to and when, and preserve your own evidence, including photographs and witness details. The absence of an incident report does not defeat a claim, although it can make the evidence harder to gather. An attorney can request records that are not available to the public.</p>
 
           <p>A slip and fall can cause lasting harm, but a claim does not have to be a mystery. Report the fall promptly, get medical care, photograph the hazard before it is cleaned up, and keep careful records. If the injuries are serious or fault is disputed, speak to a licensed personal injury attorney about your options. To learn more, visit our <Link href="/practice-areas/slip-and-fall">slip and fall practice area</Link> and our <Link href="/practice-areas/personal-injury">personal injury practice area</Link>, or read our guides to <Link href="/blog/what-is-negligence-and-how-do-you-prove-it">proving negligence</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/duty_of_care" target="_blank" rel="noreferrer">Duty of Care — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=slip-and-fall">Find a slip and fall attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

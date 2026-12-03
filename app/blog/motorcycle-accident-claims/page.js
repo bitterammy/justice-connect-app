@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/motorcycle-accident-claims",
   },
+  openGraph: {
+    title: "Motorcycle Accident Claims: Compensation, Fault and What Riders Should Know",
+    description: "Motorcycle accident claims: what riders should do after a crash, how fault and compensation work, and the issues that make motorcycle claims different.",
+    url: "https://www.tasdi.foo/blog/motorcycle-accident-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Motorcycle Accident Claims: Compensation, Fault and What Riders Should Know",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/motorcycle-accident-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do first after a motorcycle accident?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Move to safety, call emergency services if anyone is hurt, and exchange details with the other driver. Photograph the scene if it is safe, ask witnesses for their contact details, and get medical care promptly, even if your symptoms seem minor at first. Do not remove your helmet if you have a head or neck injury."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if I was not wearing a helmet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the law in your state and on the injury. Helmet laws vary, and what matters most is whether the lack of a helmet caused or worsened the injury. A head injury may be affected, while a broken leg usually is not. Not wearing a helmet does not by itself decide who caused the crash."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the other driver says they did not see my motorcycle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not seeing a motorcycle does not by itself excuse a driver. Fault is decided on the evidence, including the police report, witness accounts, photographs and vehicle damage. A driver who turns across a rider's path or changes lanes without looking may still be at fault. An attorney can help present that evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to make a motorcycle accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The time limit depends on the state where the crash happened and the type of claim, and it can be shorter if a government vehicle is involved. There may also be separate deadlines for reporting the crash. Check it early and do not wait until it is close. See our guide to what a statute of limitations is for the general picture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I accept the first settlement offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not without advice. Early offers are often made before the full medical picture is clear, and once you accept and sign a release you generally cannot seek more later, even if your condition worsens. Wait until your doctors can describe your recovery, and ask an attorney whether the offer fairly covers your losses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an attorney for a motorcycle accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An attorney is often helpful where someone was injured, fault is disputed, the insurer has denied the claim, or the offer seems low. Many personal injury attorneys work on a contingency basis and offer an initial consultation. See our guides to how to choose the right type of attorney and how attorney fees work before you decide."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Motorcycle Accident Claims: Compensation, Fault and What Riders Should Know",
+          "item": "https://www.tasdi.foo/blog/motorcycle-accident-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function MotorcycleAccidentClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Motorcycle Accident Claims: Compensation, Fault and What Riders Should Know</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -84,6 +194,19 @@ export default function MotorcycleAccidentClaimsPage() {
           <p>An attorney is often helpful where someone was injured, fault is disputed, the insurer has denied the claim, or the offer seems low. Many personal injury attorneys work on a contingency basis and offer an initial consultation. See our guides to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> before you decide.</p>
 
           <p>After a motorcycle accident, the calmest path is usually the most careful one: look after your health first, gather evidence while it is fresh, report the crash promptly, and get advice before you sign anything or accept a settlement. A claim is not only about repairs and bills; it is about making sure your medical needs and your recovery are properly recognised. To explore the wider area, visit our <Link href="/practice-areas/personal-injury">personal injury practice area</Link> and our <Link href="/practice-areas">full list of practice areas</Link>, and if you need a lawyer, browse our <Link href="/attorneys">attorney directory</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.nhtsa.gov/road-safety" target="_blank" rel="noreferrer">Road Safety — NHTSA</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=motorcycle-accidents">Find a motorcycle accidents attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

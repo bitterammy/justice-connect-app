@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "Mediation vs Arbitration: What's the Difference, and Which One Fits Your Dispute?",
   description:
-    "Mediation and arbitration are the two main alternatives to going to court, but they work very differently. In mediation you decide the outcome; in arbitration the arbitrator decides. How each one works, what it costs, how long it takes, and which fits your dispute.",
+    "Mediation and arbitration are the two main alternatives to going to court, but they work very differently. In mediation you decide the outcome; in",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/mediation-vs-arbitration",
   },
+  openGraph: {
+    title: "Mediation vs Arbitration: What's the Difference, and Which One Fits Your Dispute?",
+    description: "Mediation and arbitration are the two main alternatives to going to court, but they work very differently. In mediation you decide the outcome; in",
+    url: "https://www.tasdi.foo/blog/mediation-vs-arbitration",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Mediation vs Arbitration: What's the Difference, and Which One Fits Your Dispute?",
+      "datePublished": "2026-11-12",
+      "dateModified": "2026-11-12",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/mediation-vs-arbitration"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is mediation legally binding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not by itself. A mediation produces nothing binding unless both sides sign a written settlement agreement. Once signed, that agreement is a contract and can be enforced like any other contract. If no agreement is signed, either side can walk away and go to court or arbitration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is arbitration legally binding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. In most arbitration agreements, the arbitrator's award is binding and can be confirmed by a court as a judgment, then enforced like any judgment. Check whether your agreement says the arbitration is binding or non-binding — the default in most clauses is binding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which is cheaper, mediation or arbitration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mediation is usually much cheaper. A mediation often takes a day and costs each side a share of the mediator's fee for that day. Arbitration involves administrative fees plus the arbitrator's time over several months, so it usually costs several thousand dollars or more per side. Both are usually cheaper than a full trial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I appeal an arbitration award?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost never. A court can only vacate an arbitration award on narrow grounds under the Federal Arbitration Act, such as corruption, fraud, or the arbitrator exceeding their powers — not because the court disagrees with the result. The Supreme Court confirmed this in Hall Street Associates v. Mattel (2008). A motion to vacate must usually be filed within three months of the award."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an attorney for mediation or arbitration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You are not always required to have one, but it is strongly advisable. In mediation, an attorney helps you judge whether an offer is fair and makes sure the settlement agreement protects you. In arbitration, an attorney presents your case, questions witnesses, and argues the law — much like a trial. If you cannot afford one, our guide to what to do if you cannot afford an attorney covers the low-cost and free options."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if mediation fails?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing is decided, and the case goes back to where it was — toward arbitration or trial. What was said in mediation usually cannot be used against you later, and the mediator cannot be called as a witness. Many cases settle after a failed mediation, once each side has had time to think about what it heard."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mediation vs Arbitration: What's the Difference, and Which One Fits Your Dispute?",
+          "item": "https://www.tasdi.foo/blog/mediation-vs-arbitration"
+        }
+      ]
+    }
+  ]
 };
 
 export default function MediationVsArbitrationPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Mediation vs Arbitration: What&apos;s the Difference, and Which One Fits Your Dispute?</h1>
-        <p className="small muted mb-3">12 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-12">12 November 2026</time> · Last updated 12 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Mediation and arbitration rules vary by state, by court, and by the contract or agreement that applies to your dispute. Only a licensed attorney in your state can advise you on your specific situation. If you are choosing between mediation, arbitration, and court, speak to an attorney before you agree to anything in writing.</p>
@@ -27,7 +137,7 @@ export default function MediationVsArbitrationPage() {
           <p>Mediation is a structured negotiation with help. A neutral third person, the mediator, brings the two sides together — in the same room, in separate rooms, or by video — and helps them talk through the dispute and find an agreement they can both live with. The mediator does not decide who is right, does not hear evidence like a judge, and cannot force either side to accept anything. The mediator&apos;s job is to keep the conversation productive, to test whether each side&apos;s position is realistic, and to help the parties find terms they might not have reached on their own.</p>
           <p>A typical mediation runs for a day, sometimes less. The day usually starts with a short joint session where each side explains its position, then the mediator meets each side separately, in private sessions called caucuses, carrying offers and information back and forth. The private sessions are where most of the real movement happens: a party can tell the mediator what it would actually accept without revealing that to the other side, and the mediator can point out the weaknesses in each side&apos;s case without embarrassing anyone in front of the other party.</p>
           <p>If the sides reach an agreement, it is written down and signed. Once signed, that agreement is a contract, and it can be enforced like any other contract — and in many courts it can be turned into a court order. If the sides do not reach an agreement, nothing is decided, nothing is binding, and either side can walk away and go to court or to arbitration. That is the core of mediation: you keep the decision until you choose to give it away by signing.</p>
-          <p>Mediation is confidential in most settings, but the details depend on where you are. A number of states have adopted the Uniform Mediation Act, which protects mediation communications from being used later in court, and many other states have their own confidentiality statutes or court rules. Court-ordered mediation usually comes with confidentiality rules too. The exact protection varies, so if confidentiality matters to you — for example, if you will admit something in mediation that you would not want repeated in court — ask your attorney what protection applies in your state before the session starts.</p>
+          <p>Mediation is confidential in most settings, but the details depend on where you are. A number of states have adopted the <a href="https://www.uniformlaws.org/acts/uniform-mediation-act" target="_blank" rel="noreferrer">Uniform Mediation Act</a>, which protects mediation communications from being used later in court, and many other states have their own confidentiality statutes or court rules. Court-ordered mediation usually comes with confidentiality rules too. The exact protection varies, so if confidentiality matters to you — for example, if you will admit something in mediation that you would not want repeated in court — ask your attorney what protection applies in your state before the session starts.</p>
 
           <h2>What is arbitration?</h2>
           <p>Arbitration is a private trial. A neutral third person, the arbitrator — or a panel of three arbitrators in larger cases — hears both sides, looks at the evidence, and makes a decision called an award. The award is usually binding, which means it has the force of a court judgment: the winning side can ask a court to enforce it, and the losing side must comply. Unlike mediation, where you decide, in arbitration someone else decides for you.</p>
@@ -68,7 +178,7 @@ export default function MediationVsArbitrationPage() {
           <h2>Arbitration clauses: you may have already agreed to one</h2>
           <p>Many people discover arbitration only when a dispute arises and they find a clause in a contract they signed months or years earlier. Arbitration clauses are common in employment agreements, consumer contracts, credit card and bank agreements, nursing home admission papers, and business-to-business contracts. The clause usually says that any dispute must go to arbitration instead of court, and that you give up the right to a jury trial and, often, the right to join a class action.</p>
           <p>These clauses are generally enforceable in the United States under the Federal Arbitration Act, which Congress passed in 1925 and which the courts have read broadly. The Supreme Court has upheld arbitration clauses in a long series of decisions, including clauses that require individual arbitration and waive class actions. That does not mean every clause is enforceable in every case — a clause that is unconscionable under state law, or that was hidden or misleading, can still be challenged — but the starting point is that a signed arbitration clause usually binds you.</p>
-          <p>There is one important recent exception. The Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act, signed into law in March 2022, amended the Federal Arbitration Act so that a person who brings a claim of sexual assault or sexual harassment can choose not to be bound by a pre-dispute arbitration clause for that claim, even if they signed one. The choice belongs to the person bringing the claim. That Act covers only sexual assault and sexual harassment claims; other employment and consumer claims remain subject to the arbitration clauses people signed.</p>
+          <p>There is one important recent exception. The <a href="https://www.law.cornell.edu/uscode/text/9/402" target="_blank" rel="noreferrer">Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act</a>, signed into law in March 2022, amended the Federal Arbitration Act so that a person who brings a claim of sexual assault or sexual harassment can choose not to be bound by a pre-dispute arbitration clause for that claim, even if they signed one. The choice belongs to the person bringing the claim. That Act covers only sexual assault and sexual harassment claims; other employment and consumer claims remain subject to the arbitration clauses people signed.</p>
           <p>The practical lesson is to read the dispute-resolution clause before you sign a contract, not after a dispute starts. If a contract requires binding arbitration, you are giving up the court, the jury, and almost all appeal rights in exchange for a private, faster process. That can be a fair trade, especially in a business deal between equals. It can be a bad trade in a consumer or employment contract where one side had no real choice. If you are unsure what a clause means, ask an attorney before you sign — after you sign, it is usually too late to change it.</p>
 
           <h2>Can you appeal an arbitration award?</h2>
@@ -77,7 +187,7 @@ export default function MediationVsArbitrationPage() {
           <p>There is one more route worth knowing about. An arbitrator&apos;s award can be challenged if the arbitration agreement itself was invalid — for example, if the clause was never agreed to, or if it was unconscionable. That is a challenge to the agreement, not to the award, and it must be raised early, before the arbitration runs its course. Raising it after you have lost the arbitration is usually too late.</p>
 
           <h2>Court-ordered mediation, and what happens if mediation fails</h2>
-          <p>Not all mediation is voluntary. Many courts require the parties to try mediation before trial, and federal law — the Alternative Dispute Resolution Act of 1998 — requires federal district courts to authorise alternative dispute resolution programmes. A judge may order mediation at any stage of a case, and refusing to attend can lead to sanctions. Court-ordered mediation works the same way as voluntary mediation, with one difference: you must show up and participate in good faith, though you still cannot be forced to agree to a settlement.</p>
+          <p>Not all mediation is voluntary. Many courts require the parties to try mediation before trial, and federal law — the <a href="https://www.law.cornell.edu/uscode/text/28/651" target="_blank" rel="noreferrer">Alternative Dispute Resolution Act of 1998</a> — requires federal district courts to authorise alternative dispute resolution programmes. A judge may order mediation at any stage of a case, and refusing to attend can lead to sanctions. Court-ordered mediation works the same way as voluntary mediation, with one difference: you must show up and participate in good faith, though you still cannot be forced to agree to a settlement.</p>
           <p>If mediation fails, nothing is lost except the time and the fee. The case goes back to the track it was on — toward arbitration, if an arbitration clause applies, or toward trial. Nothing said in mediation can usually be used against you later, because of the confidentiality protections discussed above, and the mediator cannot be called as a witness about what happened in the session. That safety is what makes mediation worth trying even when the chances of settlement look low: a failed mediation costs a day, while a refused mediation can cost goodwill with the judge.</p>
           <p>It is also common for a case to settle after a failed mediation, sometimes days or weeks later. The mediation often narrows the gap between the sides even when it does not close it, and each side leaves with a clearer picture of the other&apos;s case and of the risks of going further. If you mediate and do not settle, keep the door open: tell the mediator you would welcome a follow-up call, and let your attorney keep talking to the other side.</p>
 
@@ -112,6 +222,15 @@ export default function MediationVsArbitrationPage() {
             <li>Have you got advice before signing any agreement to mediate or arbitrate?</li>
           </ul>
           <p>Mediation and arbitration are not two versions of the same thing. Mediation is a negotiation with help, where you keep the decision. Arbitration is a private trial, where the arbitrator decides and the decision is almost always final. The right choice depends on what you need: control and a relationship, or finality and a decision. If you are at the start of a dispute, our guides to <Link href="/blog/what-is-a-demand-letter">what a demand letter is and when to send one</Link> and <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link> explain the first steps, and our guide to <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> explains what each route is likely to cost.</p>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/uscode/text/9" target="_blank" rel="noreferrer">Title 9 — Arbitration — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/9/10" target="_blank" rel="noreferrer">9 U.S.C. § 10 (Vacation of Arbitration Awards) — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/arbitration" target="_blank" rel="noreferrer">Arbitration — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/mediation" target="_blank" rel="noreferrer">Mediation — Cornell LII (Wex)</a></li>
+          </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>

@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/pedestrian-accident-claims",
   },
+  openGraph: {
+    title: "Pedestrian Accident Claims: Your Rights After Being Hit by a Vehicle",
+    description: "Pedestrian accident claims: your rights after being hit by a vehicle, what to do at the scene, how fault works, and what compensation can cover.",
+    url: "https://www.tasdi.foo/blog/pedestrian-accident-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Pedestrian Accident Claims: Your Rights After Being Hit by a Vehicle",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/pedestrian-accident-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do first after being hit by a vehicle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Move to safety if you can, call emergency services, and exchange details with the driver, including the registration number and insurance details. Photograph the scene if you are able, ask witnesses for their contact details, and get medical care promptly, even if your symptoms seem minor at first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if I was not on a marked crossing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Being outside a marked crossing does not by itself mean you were at fault, and a driver still has a duty to take care and keep a proper lookout. Fault is decided on the full evidence, including where you were, what the driver could see, and how fast the vehicle was moving. An attorney can help present that evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the driver says I stepped out suddenly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not argue about fault at the scene. Fault is decided on the evidence, including the police report, witness accounts, photographs and any nearby camera footage. In many states you can still recover compensation if you were partly at fault, although the amount may be reduced."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to make a pedestrian accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The time limit depends on the state where the crash happened and the type of claim, and it can be shorter if a government vehicle is involved. There may also be separate deadlines for reporting the crash. Check it early and do not wait until it is close. See our guide to what a statute of limitations is for the general picture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I accept the first settlement offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not without advice. Early offers are often made before the full medical picture is clear, and once you accept and sign a release you generally cannot seek more later, even if your condition worsens. Wait until your doctors can describe your recovery, and ask an attorney whether the offer fairly covers your losses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an attorney for a pedestrian accident claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An attorney is often helpful where someone was injured, fault is disputed, the insurer has denied the claim, or the offer seems low. Many personal injury attorneys work on a contingency basis and offer an initial consultation. See our guides to how to choose the right type of attorney and how attorney fees work before you decide."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pedestrian Accident Claims: Your Rights After Being Hit by a Vehicle",
+          "item": "https://www.tasdi.foo/blog/pedestrian-accident-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function PedestrianAccidentClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Pedestrian Accident Claims: Your Rights After Being Hit by a Vehicle</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -88,6 +198,19 @@ export default function PedestrianAccidentClaimsPage() {
           <p>An attorney is often helpful where someone was injured, fault is disputed, the insurer has denied the claim, or the offer seems low. Many personal injury attorneys work on a contingency basis and offer an initial consultation. See our guides to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> and <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> before you decide.</p>
 
           <p>After being hit by a vehicle, the calmest path is usually the most careful one: look after your health first, gather evidence while it is fresh, report the crash promptly, and get advice before you sign anything or accept a settlement. A claim is not only about bills; it is about making sure your medical needs and your recovery are properly recognised. To explore the wider area, visit our <Link href="/practice-areas/personal-injury">personal injury practice area</Link> and our <Link href="/practice-areas">full list of practice areas</Link>, and if you need a lawyer, browse our <Link href="/attorneys">attorney directory</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.nhtsa.gov/road-safety" target="_blank" rel="noreferrer">Road Safety — NHTSA</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=pedestrian-accidents">Find a pedestrian accidents attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

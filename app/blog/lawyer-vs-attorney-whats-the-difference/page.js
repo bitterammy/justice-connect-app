@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "Lawyer vs Attorney: What's the Difference in the US?",
   description:
-    "Lawyer vs attorney: in the US the two words mean the same thing — a person licensed to practice law. Why the internet disagrees, and what to check before you hire.",
+    "Lawyer vs attorney: in the US the two words mean the same thing — a person licensed to practice law. Why the internet disagrees, and what to check before",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/lawyer-vs-attorney-whats-the-difference",
   },
+  openGraph: {
+    title: "Lawyer vs Attorney: What's the Difference in the US?",
+    description: "Lawyer vs attorney: in the US the two words mean the same thing — a person licensed to practice law. Why the internet disagrees, and what to check before",
+    url: "https://www.tasdi.foo/blog/lawyer-vs-attorney-whats-the-difference",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Lawyer vs Attorney: What's the Difference in the US?",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/lawyer-vs-attorney-whats-the-difference"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a lawyer the same as an attorney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the United States, yes. Both words mean a person licensed to practise law in a US jurisdiction. Courts, legislatures, bar associations and the American Bar Association use the two words interchangeably."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an attorney higher than a lawyer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Neither title outranks the other, because they describe the same role. A lawyer who has passed the bar exam is an attorney, and an attorney is a lawyer — there is no senior version of either word."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a law school graduate call themselves a lawyer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in the sense the law uses the word. A J.D. is a degree, not a licence, and a graduate who has not been admitted to a bar generally cannot give legal advice independently or represent clients. Some states restrict both titles to admitted practitioners."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an attorney-in-fact?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The agent you name in a power of attorney to act on your behalf — to sign documents or manage accounts, for example. They do not need to be a lawyer, and most are not. The shared word \"attorney\" is a historical accident."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Esq. after a name mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Very little on its own. \"Esquire\" is a courtesy title that lawyers sometimes write after their names. No court or bar grants it, and it is not proof of admission — always check the person's bar status directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do lawyers in other countries use these titles differently?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In England and Wales the profession is split between solicitors and barristers, and \"attorney\" is barely used. In Canada, legal professionals are generally called lawyers. In the US there is one licence, and it carries both names."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lawyer vs Attorney: What's the Difference in the US?",
+          "item": "https://www.tasdi.foo/blog/lawyer-vs-attorney-whats-the-difference"
+        }
+      ]
+    }
+  ]
 };
 
 export default function LawyerVsAttorneyPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Lawyer vs Attorney: What&apos;s the Difference in the US?</h1>
-        <p className="small muted mb-3">30 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-30">30 November 2026</time> · Last updated 30 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. The rules for who may call themselves a lawyer or an attorney, and who may practise law, vary by state, and the exact requirements depend on where the person is admitted. For advice about your own situation, speak to a licensed attorney.</p>
@@ -95,6 +205,14 @@ export default function LawyerVsAttorneyPage() {
           <p>Yes. In England and Wales the profession is split between solicitors and barristers, and &quot;attorney&quot; is barely used. In Canada, legal professionals are generally called lawyers. In the US there is one licence, and it carries both names.</p>
 
           <p>The argument over &quot;lawyer&quot; versus &quot;attorney&quot; survives because both sides sound reasonable — but only one side matches the law. In the United States the two words are synonyms for a single licensed role, earned the same way: a law degree, a bar examination, a character review, an oath, and admission. The distinction that actually matters is not between the two words, but between a person who holds that licence and a person who does not. Check the licence, check the practice area, and hire the lawyer — or attorney — whose admission and experience fit your matter.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/attorney" target="_blank" rel="noreferrer">Attorney — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/lawyer" target="_blank" rel="noreferrer">Lawyer — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.usa.gov/legal-aid" target="_blank" rel="noreferrer">Find a Lawyer for Affordable Legal Aid — USAGov</a></li>
+          </ul>
+        </div>
         </div>
       </div>
     </div>

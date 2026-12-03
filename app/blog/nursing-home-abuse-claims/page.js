@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/nursing-home-abuse-claims",
   },
+  openGraph: {
+    title: "Nursing Home Abuse Claims: Signs, Reporting and Protecting Your Loved One",
+    description: "Nursing home abuse claims explained: the signs of abuse and neglect, how to report it, who can be held responsible, and how claims work.",
+    url: "https://www.tasdi.foo/blog/nursing-home-abuse-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Nursing Home Abuse Claims: Signs, Reporting and Protecting Your Loved One",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/nursing-home-abuse-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do first if I suspect abuse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Make sure your loved one is safe, get medical care, and report it in writing to the home, the state agency and the ombudsman. Keep copies of everything — each report creates a record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I move my loved one to another home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Moving does not end the complaint — the home remains responsible for what happened while your loved one was there. Tell the new home about any injuries or treatment needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every state sets a deadline — a statute of limitations — usually measured in years. See our guide to what a statute of limitations is. Speak to an attorney promptly, because missing the deadline can end the claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I bring a claim on behalf of a parent with dementia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in most cases. A family member, guardian or holder of power of attorney can usually bring the claim on the resident's behalf, and the estate can bring it if the resident has died."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the home denies everything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Denial is common. Medical records, care plans, staffing records, inspection reports and your own diary are the evidence that answers it — and gaps in the home's records can themselves support the claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will making a complaint affect my loved one's care?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It should not. Retaliation against a resident for a complaint is unlawful in most states. If care worsens after a complaint, record it and report it — that too is evidence."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nursing Home Abuse Claims: Signs, Reporting and Protecting Your Loved One",
+          "item": "https://www.tasdi.foo/blog/nursing-home-abuse-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function NursingHomeAbuseClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Nursing Home Abuse Claims: Signs, Reporting and Protecting Your Loved One</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -78,6 +188,19 @@ export default function NursingHomeAbuseClaimsPage() {
           <p>It should not. Retaliation against a resident for a complaint is unlawful in most states. If care worsens after a complaint, record it and report it — that too is evidence.</p>
 
           <p>If you suspect abuse, act on it: visit, listen, write it down, and report it. The record you create protects your loved one and every other resident in the home. To understand the wider picture, start with our <Link href="/practice-areas/nursing-home-abuse">nursing home abuse</Link> practice area, our overview of <Link href="/practice-areas/personal-injury">personal injury</Link>, and our guide to <Link href="/blog/choose-right-type-attorney">choosing the right type of attorney</Link> — or find an attorney through our <Link href="/attorneys">attorney directory</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noreferrer">Care Compare — Medicare.gov</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/42/1395i-3" target="_blank" rel="noreferrer">42 U.S.C. § 1395i-3 (Requirements for Skilled Nursing Facilities) — Cornell LII</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=nursing-home-abuse">Find a nursing home abuse attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

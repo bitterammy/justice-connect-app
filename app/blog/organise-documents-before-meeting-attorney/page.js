@@ -3,20 +3,77 @@ import Link from "next/link";
 export const metadata = {
   title: "How to Organise Your Documents Before You Meet an Attorney",
   description:
-    "General information on gathering and organising the documents for your first meeting with an attorney: what to bring, what to leave out, and how a short timeline helps the attorney help you.",
+    "General information on gathering and organising the documents for your first meeting with an attorney: what to bring, what to leave out, and how a short",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/organise-documents-before-meeting-attorney",
   },
+  openGraph: {
+    title: "How to Organise Your Documents Before You Meet an Attorney",
+    description: "General information on gathering and organising the documents for your first meeting with an attorney: what to bring, what to leave out, and how a short",
+    url: "https://www.tasdi.foo/blog/organise-documents-before-meeting-attorney",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Organise Your Documents Before You Meet an Attorney",
+      "datePublished": "2026-11-04",
+      "dateModified": "2026-11-04",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/organise-documents-before-meeting-attorney"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Organise Your Documents Before You Meet an Attorney",
+          "item": "https://www.tasdi.foo/blog/organise-documents-before-meeting-attorney"
+        }
+      ]
+    }
+  ]
 };
 
 export default function OrganiseDocumentsBeforeMeetingAttorneyPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">How to Organise Your Documents Before You Meet an Attorney</h1>
-        <p className="small muted mb-3">4 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-04">4 November 2026</time> · Last updated 4 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Rules for attorneys vary by state, and only a licensed attorney in your state can advise you on your specific situation.</p>
@@ -46,6 +103,14 @@ export default function OrganiseDocumentsBeforeMeetingAttorneyPage() {
           <p>— Are the documents sorted and labelled, with copies for the attorney and originals kept safe?</p>
           <p>— Have you set aside uncertain items in a separate pile instead of mixing them in?</p>
           <p>— Have you written down your goals, your priorities, and the questions you need answered?</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/attorney-client_privilege" target="_blank" rel="noreferrer">Attorney-Client Privilege — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/evidence" target="_blank" rel="noreferrer">Evidence — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/attorney" target="_blank" rel="noreferrer">Attorney — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
         </div>
       </div>
     </div>

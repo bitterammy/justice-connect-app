@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/spinal-cord-injury-claims",
   },
+  openGraph: {
+    title: "Spinal Cord Injury Claims: Compensation, Care Costs and Long-Term Impact",
+    description: "Spinal cord injury claims explained: types and causes, how liability is proved, what lifetime care costs, and what compensation can cover.",
+    url: "https://www.tasdi.foo/blog/spinal-cord-injury-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Spinal Cord Injury Claims: Compensation, Care Costs and Long-Term Impact",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/spinal-cord-injury-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much is a spinal cord injury claim worth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no standard figure. The value depends on the level and completeness of the injury, the person's age, their earnings before the injury, and the cost of lifetime care. A complete cervical injury in a young person, requiring 24-hour care for life, will be worth far more than a partial injury with a good recovery. Any figure given before the life-care plan is prepared is a guess."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do spinal cord injury claims take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually longer than other injury claims — often two to four years, sometimes more. The claim cannot be properly valued until the medical picture is stable and the life-care plan is complete, and that takes time. Settling early risks undervaluing the claim, so patience is part of getting the right result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if the injury was caused by medical treatment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the treatment fell below the accepted standard of care. Examples include surgery on the spine that goes wrong, a delay in diagnosing a spinal condition, or a failure to treat an infection that compresses the cord. These are medical malpractice claims. See our medical malpractice page for more detail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I was partly at fault for the accident?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most states, being partly at fault does not automatically end your claim. Many states apply comparative fault, which reduces your compensation in proportion to your share of responsibility. A few states apply stricter rules. Discuss the facts honestly with an attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a spinal cord injury claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every state sets a filing deadline through its statute of limitations, and the deadline varies by state and by the type of claim. In some states it is as short as one year. See our guide to what a statute of limitations is, and get advice promptly rather than assuming you have time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the compensation be paid as a lump sum or in instalments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be either. A lump sum gives flexibility but must be managed carefully so it lasts for life. Structured payments — regular instalments for life — give security but less flexibility. Some cases combine the two. The choice should be made with professional financial advice."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Spinal Cord Injury Claims: Compensation, Care Costs and Long-Term Impact",
+          "item": "https://www.tasdi.foo/blog/spinal-cord-injury-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function SpinalCordInjuryClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Spinal Cord Injury Claims: Compensation, Care Costs and Long-Term Impact</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -85,6 +195,19 @@ export default function SpinalCordInjuryClaimsPage() {
           <p>It can be either. A lump sum gives flexibility but must be managed carefully so it lasts for life. Structured payments — regular instalments for life — give security but less flexibility. Some cases combine the two. The choice should be made with professional financial advice.</p>
 
           <p>A spinal cord injury changes everything — for the injured person and for their family. The legal claim cannot undo the injury, but it can pay for the care, the housing, the equipment and the support that make a full life possible, and give the family security for decades to come. Do not settle in a hurry, and make sure the claim is built on a proper assessment of lifetime needs. To learn more, see our <Link href="/practice-areas/spinal-cord-injury">spinal cord injury</Link> practice area, our <Link href="/practice-areas/personal-injury">personal injury</Link> overview, and our guides to <Link href="/blog/what-is-negligence-and-how-do-you-prove-it">what negligence is and how to prove it</Link> and <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.ninds.nih.gov/health-information/disorders/spinal-cord-injury" target="_blank" rel="noreferrer">Spinal Cord Injury — National Institute of Neurological Disorders and Stroke</a></li>
+            <li><a href="https://medlineplus.gov/spinalcordinjuries.html" target="_blank" rel="noreferrer">Spinal Cord Injury — MedlinePlus</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/personal_injury" target="_blank" rel="noreferrer">Personal Injury — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=spinal-cord-injury">Find a spinal cord injury attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

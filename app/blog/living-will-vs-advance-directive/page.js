@@ -3,20 +3,138 @@ import Link from "next/link";
 export const metadata = {
   title: "Living Will vs Advance Directive: What's the Difference, and Which One Do You Need?",
   description:
-    "A living will is one type of advance directive, not a separate category. What each document does, what a health care proxy adds, how POLST and DNR orders differ, and how to choose. General information, not legal advice.",
+    "A living will is one type of advance directive, not a separate category. What each document does, what a health care proxy adds, how POLST and DNR orders",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/living-will-vs-advance-directive",
   },
+  openGraph: {
+    title: "Living Will vs Advance Directive: What's the Difference, and Which One Do You Need?",
+    description: "A living will is one type of advance directive, not a separate category. What each document does, what a health care proxy adds, how POLST and DNR orders",
+    url: "https://www.tasdi.foo/blog/living-will-vs-advance-directive",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Living Will vs Advance Directive: What's the Difference, and Which One Do You Need?",
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/living-will-vs-advance-directive"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a living will the same as an advance directive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An advance directive is the umbrella term for documents that record future health care wishes. A living will is one type; a health care proxy is the other main type."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a living will, a health care proxy, or both?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both. A living will records your treatment preferences; a health care proxy names a person to decide questions you did not foresee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a living will the same as a last will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A last will deals with property after death. A living will deals with medical care while you are alive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a living will mean doctors will not treat me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It records your preferences, which can be for treatment to be continued as long as possible, or for certain treatments to be withheld in certain circumstances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does a living will take effect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only when you cannot make or communicate decisions for yourself and the qualifying medical conditions in your state's law are met."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a POLST the same as a living will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A POLST, and a DNR order, are medical orders signed by a clinician. A living will is a statement of your wishes, written by you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change or cancel my living will?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, at any time while you are able to make decisions. Tell your doctor, your agent, and your family."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Living Will vs Advance Directive: What's the Difference, and Which One Do You Need?",
+          "item": "https://www.tasdi.foo/blog/living-will-vs-advance-directive"
+        }
+      ]
+    }
+  ]
 };
 
 export default function LivingWillVsAdvanceDirectivePage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Living Will vs Advance Directive: What&#39;s the Difference, and Which One Do You Need?</h1>
-        <p className="small muted mb-3">19 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-19">19 November 2026</time> · Last updated 19 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Advance directive rules vary by state, including which forms are recognised, how they must be signed and witnessed, and when they take effect. Only a licensed attorney in your state can advise you on your situation.</p>
@@ -25,7 +143,7 @@ export default function LivingWillVsAdvanceDirectivePage() {
 
           <h2>What is an advance directive?</h2>
           <p>An advance directive is a general name for the documents a person prepares in advance to record their wishes about future medical care, for a time when they cannot make or communicate decisions for themselves. The instructions are written now, while the person is able to decide, so that they can guide doctors and family later, when the person cannot speak. A serious accident, a stroke, or a sudden illness can leave a person unable to decide or communicate, and doctors must still decide what to do.</p>
-          <p>Without written instructions, the decision falls to family members and to the rules of the state where the person is being treated — and those people may not know what the patient would have wanted, or may disagree with each other. An advance directive gives doctors a clear, written record of the person&#39;s own wishes, so family members do not have to guess at a moment of crisis. It is not a single document: it is a category, and the two main documents inside it are the living will and the health care proxy. Under the federal Patient Self-Determination Act of 1990, hospitals in Medicare or Medicaid must inform patients of their right to make advance directives.</p>
+          <p>Without written instructions, the decision falls to family members and to the rules of the state where the person is being treated — and those people may not know what the patient would have wanted, or may disagree with each other. An advance directive gives doctors a clear, written record of the person&#39;s own wishes, so family members do not have to guess at a moment of crisis. It is not a single document: it is a category, and the two main documents inside it are the living will and the health care proxy. Under the federal <a href="https://www.law.cornell.edu/uscode/text/42/1395cc" target="_blank" rel="noreferrer">Patient Self-Determination Act of 1990</a>, hospitals in Medicare or Medicaid must inform patients of their right to make advance directives.</p>
 
           <h2>What is a living will?</h2>
           <p>A living will is a written statement of your treatment preferences, to be followed if you cannot communicate and the medical conditions set out in your state&#39;s law are met. It speaks in your place about the kinds of life-sustaining treatment you would or would not want — for example, whether you would want to be placed on a ventilator, whether you would want tube feeding, whether you would want CPR attempted, and what kind of pain relief and comfort care you would want in any event.</p>
@@ -114,8 +232,17 @@ export default function LivingWillVsAdvanceDirectivePage() {
           </ul>
           <p>A living will is a small document with a large job: it lets your own voice be heard when you most need it to be. It is one part of an advance directive, not the same as a last will, a health care proxy, or a POLST order. Together with a health care proxy and a conversation with your doctor and your family, it is the clearest way to make sure the decisions made about your care are the ones you would have made. Make it while you are well, keep it where it can be found, and review it when life changes. If you need help finding a lawyer, our guide to <Link href="/blog/choose-right-type-attorney">how to choose the right type of attorney</Link> explains how to find the right one, and <Link href="/search">finding an attorney near you</Link> is the next step.</p>
         </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/wex/living_will" target="_blank" rel="noreferrer">Living Will — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/advance_directive" target="_blank" rel="noreferrer">Advance Directive — Cornell LII (Wex)</a></li>
+            <li><a href="https://www.law.cornell.edu/uscode/text/42/1395cc" target="_blank" rel="noreferrer">42 U.S.C. § 1395cc (Agreements With Providers of Services) — Cornell LII</a></li>
+          </ul>
+        </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
+          <p className="small muted"><Link href="/search?practiceArea=estate-planning">Find an estate planning attorney →</Link></p>
         </div>
       </div>
     </div>

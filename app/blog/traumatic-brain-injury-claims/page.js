@@ -7,16 +7,126 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/traumatic-brain-injury-claims",
   },
+  openGraph: {
+    title: "Traumatic Brain Injury Claims: Symptoms, Proof and Compensation",
+    description: "Traumatic brain injury claims explained: symptoms and types, how brain injuries are proved, who can be liable, and what compensation can cover.",
+    url: "https://www.tasdi.foo/blog/traumatic-brain-injury-claims",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Traumatic Brain Injury Claims: Symptoms, Proof and Compensation",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/traumatic-brain-injury-claims"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I claim for a concussion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A concussion is a mild traumatic brain injury, and if it was caused by someone else's negligence, you can claim for it. The challenge is proof: a concussion often does not show up on a scan, so the claim relies on the medical records, the symptom diary, neuropsychological testing and statements from people who have observed the changes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my scan was normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A normal CT or MRI scan does not mean there is no brain injury. Many mild and moderate brain injuries are invisible on standard imaging. Doctors diagnose them from the history of the accident, the symptoms, and neuropsychological testing. An insurer that argues a normal scan proves no injury is misrepresenting the medicine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do brain injury symptoms last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It varies enormously. Many people with a mild injury recover within weeks or a few months. Some have symptoms that last a year or longer. A moderate or severe injury can cause permanent effects. Because the outlook is uncertain, a claim should not be settled until the medical picture is reasonably clear."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim if I was partly at fault?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most states, yes. Many states apply comparative fault, which reduces your compensation in proportion to your share of responsibility. A few states apply stricter rules. Discuss the facts honestly with an attorney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a brain injury claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every state sets a filing deadline through its statute of limitations, and the deadline varies by state and by the type of claim. In some states it is as short as one year. The clock usually starts from the date of the accident, but there are exceptions — for example, where the injury was not discovered straight away, or where the injured person is a child. See our guide to what a statute of limitations is, and get advice promptly rather than assuming you have time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the person who caused the injury has no insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A traumatic brain injury can change a person's life in ways that are invisible to everyone except those closest to them. If you or someone you love has suffered a head injury, get medical care promptly, keep a careful record of symptoms, and speak to a personal injury attorney before talking to the other side's insurer. To learn more, see our traumatic brain injury practice area, our personal injury overview, and our guides to what negligence is and how to prove it and what to expect at your first consultation."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Traumatic Brain Injury Claims: Symptoms, Proof and Compensation",
+          "item": "https://www.tasdi.foo/blog/traumatic-brain-injury-claims"
+        }
+      ]
+    }
+  ]
 };
 
 export default function TraumaticBrainInjuryClaimsPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">Traumatic Brain Injury Claims: Symptoms, Proof and Compensation</h1>
-        <p className="small muted mb-3">29 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-29">29 November 2026</time> · Last updated 29 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. Personal injury law, deadlines and compensation rules vary by state, and the exact steps depend on your situation. For advice about your own case, speak to a licensed personal injury attorney.</p>
@@ -85,6 +195,19 @@ export default function TraumaticBrainInjuryClaimsPage() {
           <h3>What if the person who caused the injury has no insurance?</h3>
           
           <p>A traumatic brain injury can change a person&apos;s life in ways that are invisible to everyone except those closest to them. If you or someone you love has suffered a head injury, get medical care promptly, keep a careful record of symptoms, and speak to a personal injury attorney before talking to the other side&apos;s insurer. To learn more, see our <Link href="/practice-areas/traumatic-brain-injury">traumatic brain injury</Link> practice area, our <Link href="/practice-areas/personal-injury">personal injury</Link> overview, and our guides to <Link href="/blog/what-is-negligence-and-how-do-you-prove-it">what negligence is and how to prove it</Link> and <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link>.</p>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.cdc.gov/traumatic-brain-injury/" target="_blank" rel="noreferrer">Traumatic Brain Injury — CDC</a></li>
+            <li><a href="https://www.ninds.nih.gov/health-information/disorders/traumatic-brain-injury-tbi" target="_blank" rel="noreferrer">Traumatic Brain Injury (TBI) — National Institute of Neurological Disorders and Stroke</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/negligence" target="_blank" rel="noreferrer">Negligence — Cornell LII (Wex)</a></li>
+          </ul>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Need legal help?</h2>
+          <p>Speak to a licensed attorney in your state before you take your next step.</p>
+          <p><Link href="/search?practiceArea=traumatic-brain-injury">Find a traumatic brain injury attorney →</Link> or <Link href="/attorneys">browse attorneys</Link>.</p>
+        </div>
         </div>
       </div>
     </div>

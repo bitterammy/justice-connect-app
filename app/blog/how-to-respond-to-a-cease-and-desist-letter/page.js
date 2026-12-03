@@ -3,20 +3,130 @@ import Link from "next/link";
 export const metadata = {
   title: "How to Respond to a Cease and Desist Letter",
   description:
-    "Got a cease and desist letter? It is a private demand, not a court order. What to do in the first 48 hours, how to tell if it is real or a scam, your four options, and when to get an attorney.",
+    "Got a cease and desist letter? It is a private demand, not a court order. What to do in the first 48 hours, how to tell if it is real or a scam, your four",
   alternates: {
     canonical: "https://www.tasdi.foo/blog/how-to-respond-to-a-cease-and-desist-letter",
   },
+  openGraph: {
+    title: "How to Respond to a Cease and Desist Letter",
+    description: "Got a cease and desist letter? It is a private demand, not a court order. What to do in the first 48 hours, how to tell if it is real or a scam, your four",
+    url: "https://www.tasdi.foo/blog/how-to-respond-to-a-cease-and-desist-letter",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Respond to a Cease and Desist Letter",
+      "datePublished": "2026-11-13",
+      "dateModified": "2026-11-13",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/how-to-respond-to-a-cease-and-desist-letter"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I have to respond to a cease and desist letter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A cease and desist letter is a private demand, not a court order, so there is no legal requirement to answer it. Whether you should answer depends on the claim: complying, negotiating, or disputing in writing are all common responses, and doing nothing is an option for a clearly baseless letter — but only on an attorney's advice, because the sender may follow up with a lawsuit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a cease and desist letter the same as being sued?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A cease and desist letter is not filed in court, no judge has seen it, and it carries no legal force on its own. A lawsuit begins when you are served with papers naming a court and a case number, with a real deadline to respond. If you receive those papers, the situation has changed completely — get an attorney immediately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to respond?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no court deadline, because the letter is not a court document. The deadline in the letter is set by the sender. A common guideline is to respond within two to four weeks, after getting advice and evaluating the claim. A short acknowledgement that you received the letter and are reviewing it can buy time without conceding anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I sign the agreement the letter enclosed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost never without an attorney reviewing it first. The enclosed agreement is usually broad — it may promise more than the letter demands, and it can be used against you later. You can comply with the conduct the letter asks for without signing the sender's agreement. If a signed agreement is appropriate, your attorney should draft or review it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the letter is a scam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not pay anything and do not respond. Verify the attorney on the state bar website and call the firm using a number you find yourself, not the one in the letter. Demands for payment by gift card, wire transfer, or cryptocurrency, threats of immediate arrest, and letters that refuse to identify the client or the right being claimed are all warning signs. The USPTO also warns about trademark scams aimed at trademark owners."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I be sued for ignoring a cease and desist letter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — ignoring the letter does not prevent a lawsuit. The sender can file suit whether or not you replied. What ignoring the letter cannot do on its own is create a penalty: there is no fine or default judgment for not answering a private letter. The risk of ignoring it is that a lawsuit follows, so the decision should be made with an attorney's advice, not alone."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Respond to a Cease and Desist Letter",
+          "item": "https://www.tasdi.foo/blog/how-to-respond-to-a-cease-and-desist-letter"
+        }
+      ]
+    }
+  ]
 };
 
 export default function HowToRespondToACeaseAndDesistLetterPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
         <h1 className="section-title mt-1">How to Respond to a Cease and Desist Letter</h1>
-        <p className="small muted mb-3">13 November 2026</p>
+        <p className="small muted mb-3"><time dateTime="2026-11-13">13 November 2026</time> · Last updated 13 November 2026</p>
 
         <div className="prose">
           <p><strong>Please note:</strong> this guide is general information only — it is not legal advice, and it does not create an attorney-client relationship. A cease and desist letter is a serious document, and the right response depends on the facts of your situation, the law in your state, and the claims being made. Only a licensed attorney who has reviewed your letter can advise you on what to do. If you have received one, consider speaking to an attorney before you reply, sign anything, or change what you are doing.</p>
@@ -88,7 +198,7 @@ export default function HowToRespondToACeaseAndDesistLetterPage() {
           <p>Costs vary widely. A consultation to review a letter often costs a few hundred dollars, and a written response drafted by an attorney can cost from several hundred to a few thousand, depending on the complexity and the practice area. That sounds like a lot until it is compared with the alternative: a lawsuit, where even a simple case can cost far more, and where an early mistake in a reply can be expensive to undo. Our guide to <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> explains hourly, flat-fee, and contingency arrangements, so you know what to ask about before you hire anyone.</p>
 
           <h2>A special case: DMCA takedown notices</h2>
-          <p>One kind of letter looks like a cease and desist but works differently: a takedown notice under the Digital Millennium Copyright Act, or DMCA. If you post content on a platform — YouTube, Instagram, a marketplace, a hosting service — and a copyright owner complains, the platform may remove your content after receiving a DMCA notice. The notice goes to the platform, not to you, and the platform acts to keep its own legal protection.</p>
+          <p>One kind of letter looks like a cease and desist but works differently: a takedown notice under the <a href="https://www.law.cornell.edu/uscode/text/17/512" target="_blank" rel="noreferrer">Digital Millennium Copyright Act</a>, or DMCA. If you post content on a platform — YouTube, Instagram, a marketplace, a hosting service — and a copyright owner complains, the platform may remove your content after receiving a DMCA notice. The notice goes to the platform, not to you, and the platform acts to keep its own legal protection.</p>
           <p>If your content is removed this way, you will usually receive a notice from the platform explaining the claim and the content that was removed. You have a specific remedy: a counter-notice, in which you state under penalty of perjury that the removal was a mistake or that your use was lawful — for example, fair use or a license. If you file a counter-notice, the platform must restore the content within a set period unless the copyright owner files a lawsuit. A counter-notice is a formal legal statement, so do not file one lightly or without understanding the claim. But know that it exists: a DMCA takedown is a platform process with a built-in answer, not a final judgment about your content.</p>
 
           <h2>Frequently asked questions</h2>
@@ -117,6 +227,14 @@ export default function HowToRespondToACeaseAndDesistLetterPage() {
             <li>Have you checked whether the papers you received are a lawsuit instead — a court name and case number mean a real deadline?</li>
           </ul>
           <p>A cease and desist letter is a demand, not a verdict. It is designed to make you act quickly, and the best response is usually the opposite: read it carefully, verify the sender, save everything, and get advice before you reply or sign. Most of these disputes end without a lawsuit, and the ones that end well are usually the ones where the first reply was written carefully, not quickly. If you are at the start of a dispute, our guides to <Link href="/blog/what-is-a-demand-letter">what a demand letter is and when to send one</Link> and <Link href="/blog/what-to-expect-first-consultation">what to expect at your first consultation</Link> explain the first steps, and our guide to <Link href="/blog/how-attorney-fees-work">how attorney fees work</Link> explains what advice is likely to cost.</p>
+        </div>
+        <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1rem" }}>
+          <h2 className="mt-0">Sources</h2>
+          <ul>
+            <li><a href="https://www.law.cornell.edu/uscode/text/17/512" target="_blank" rel="noreferrer">17 U.S.C. § 512 (Limitations on Liability Relating to Material Online) — Cornell LII</a></li>
+            <li><a href="https://www.copyright.gov/dmca/" target="_blank" rel="noreferrer">The Digital Millennium Copyright Act — U.S. Copyright Office</a></li>
+            <li><a href="https://www.law.cornell.edu/wex/copyright" target="_blank" rel="noreferrer">Copyright — Cornell LII (Wex)</a></li>
+          </ul>
         </div>
         <div className="mt-4" style={{ borderTop: "1px solid var(--line)", paddingTop: "1.5rem" }}>
           <p className="small muted">Need legal help? <Link href="/search">Find an attorney near you →</Link></p>
