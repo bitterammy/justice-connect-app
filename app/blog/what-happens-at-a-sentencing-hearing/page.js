@@ -7,11 +7,122 @@ export const metadata = {
   alternates: {
     canonical: "https://www.tasdi.foo/blog/what-happens-at-a-sentencing-hearing",
   },
+  openGraph: {
+    title: "What Happens at a Sentencing Hearing?",
+    description:
+      "A sentencing hearing is where a judge decides the punishment after a guilty plea or verdict. Learn the step-by-step order, the presentence report, allocution, and how the judge chooses the sentence.",
+    url: "https://www.tasdi.foo/blog/what-happens-at-a-sentencing-hearing",
+    type: "article",
+    siteName: "Justice Connect",
+  },
+};
+
+const guideJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Happens at a Sentencing Hearing?",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "author": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Justice Connect",
+        "url": "https://www.tasdi.foo"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.tasdi.foo/blog/what-happens-at-a-sentencing-hearing"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens at a sentencing hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The judge reviews the presentence report, rules on any objections, calculates the guideline range, hears from the prosecutor, the defence, any victims, and the defendant, and then imposes the sentence and explains the reasons for it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you have to attend your sentencing hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The defendant must be present, and the judge addresses the defendant personally before imposing sentence. A defendant who fails to appear can face a warrant, and may be sentenced in their absence in some circumstances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a judge give a sentence below the guidelines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Since Booker, the federal guidelines are advisory. A judge can impose a sentence below the guideline range if the factors in 18 U.S.C. § 3553(a) support it, but must explain the reasons. Mandatory minimums set by statute are a separate limit the judge cannot go below, except in narrow circumstances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a sentencing hearing and a trial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A trial decides whether the defendant is guilty. A sentencing hearing happens after guilt is settled — by plea or verdict — and decides the punishment. There is no jury at sentencing, no witnesses are usually called, and the hearing is much shorter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you appeal a sentence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The judge must advise the defendant of the right to appeal, and in a federal case the notice of appeal must generally be filed within 14 days of the judgment. A plea agreement may include a waiver of the right to appeal, which can limit the grounds for challenging the sentence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do victims get to speak at sentencing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Any victim who is present must be allowed to be reasonably heard, and the Crime Victims' Rights Act gives victims the right to be reasonably heard at sentencing. Victim impact statements describe how the crime affected the victim and their family."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tasdi.foo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tasdi.foo/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Happens at a Sentencing Hearing?",
+          "item": "https://www.tasdi.foo/blog/what-happens-at-a-sentencing-hearing"
+        }
+      ]
+    }
+  ]
 };
 
 export default function WhatHappensAtASentencingHearingPage() {
   return (
     <div className="container section">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideJsonLd) }} />
       <div style={{ maxWidth: 760 }}>
         <Link href="/blog" className="small muted">← All articles</Link>
         <div className="meta mt-2" style={{ color: "var(--gold)" }}>Guides</div>
