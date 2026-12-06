@@ -21,6 +21,7 @@ export default function SiteHeader({ siteName }) {
           <Link href="/search">Find a Lawyer</Link>
           <Link href="/practice-areas">Practice Areas</Link>
           <Link href="/states">States</Link>
+          <Link href="/laws">Laws</Link>
           <Link href="/blog">Insights</Link>
           <Link href="/list-firm">List Your Firm</Link>
           {session ? (
@@ -52,3 +53,4 @@ export default function SiteHeader({ siteName }) {
     </header>
   );
 }
+
