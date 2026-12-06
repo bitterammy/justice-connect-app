@@ -1,5 +1,6 @@
 import { PRACTICE_AREAS, STATES, stateSlug } from "@/lib/content";
 import { STATIC_GUIDES } from "@/lib/static-guides";
+import { LAWS_COUNTRIES } from "@/lib/laws-data";
 
 
 const BASE = "https://www.tasdi.foo";
@@ -31,6 +32,8 @@ export default async function sitemap() {
     "/states",
 
     "/practice-areas",
+
+    "/laws",
 
     "/attorneys",
 
@@ -79,6 +82,14 @@ export default async function sitemap() {
   }));
 
 
+  // Laws by country: index + one page per country. The list lives in
+  // lib/laws-data.js — the single source of truth shared with the /laws
+  // index and country pages. Future batches add a country object there.
+  const lawsRoutes = LAWS_COUNTRIES.map((c) => ({
+    url: `${BASE}/laws/${c.slug}`,
+  }));
+
+
   // Published attorney detail pages, so Google can discover listings via
   // the sitemap. Guarded: if the database is unreachable at sitemap
   // generation time, the sitemap still builds without attorney routes.
@@ -124,8 +135,9 @@ export default async function sitemap() {
   // as a database post.
 
   const seen = new Set();
-  return [...staticRoutes, ...stateRoutes, ...areaRoutes, ...attorneyRoutes, ...blogRoutes].filter(
+  return [...staticRoutes, ...stateRoutes, ...areaRoutes, ...lawsRoutes, ...attorneyRoutes, ...blogRoutes].filter(
     (route) => !seen.has(route.url) && seen.add(route.url)
   );
 
 }
+
