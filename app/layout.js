@@ -26,12 +26,21 @@ export const metadata = {
     url: "https://www.tasdi.foo",
     siteName: "Justice Connect",
     type: "website",
+    images: [
+      {
+        url: "https://www.tasdi.foo/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Justice Connect — Find a USA Attorney You Can Trust",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Justice Connect — Find a USA Attorney You Can Trust",
     description:
       "Free USA attorney directory. Search by state and practice area, read legal guides, and connect with real attorneys.",
+    images: ["https://www.tasdi.foo/og-image.png"],
   },
 };
 
@@ -65,4 +74,3 @@ export default async function RootLayout({ children }) {
     </html>
   );
 }
-
