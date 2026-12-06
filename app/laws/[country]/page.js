@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LAWS_COUNTRIES, LAWS_BY_SLUG } from "@/lib/laws-data";
+import { CRIMES_BY_SLUG } from "@/lib/crimes-data";
 
 export function generateStaticParams() {
   return LAWS_COUNTRIES.map((c) => ({ country: c.slug }));
@@ -136,6 +137,49 @@ export default function LawCountryPage({ params }) {
             </div>
           ))}
 
+          {(() => {
+            const crimes = CRIMES_BY_SLUG[params.country];
+            if (!crimes) return null;
+            const totalCrimes = crimes.groups.reduce((n, g) => n + g.items.length, 0);
+            return (
+              <>
+                <h2>Crimes, punishments &amp; fines ({totalCrimes})</h2>
+                <p>Click any crime to see which law applies, the punishment, and the fine.</p>
+
+                {crimes.groups.map((group) => (
+                  <div key={group.category}>
+                    <h3>{group.category}</h3>
+                    {group.items.map((crime) => (
+                      <details key={crime.name} style={{ borderBottom: "1px solid var(--line)", padding: "0.6rem 0" }}>
+                        <summary style={{ cursor: "pointer" }}>
+                          <strong>{crime.name}</strong> — {crime.law}
+                        </summary>
+                        <div style={{ padding: "0.75rem 0 0.25rem 1.25rem" }}>
+                          <p><strong>What it is:</strong> {crime.details.what}</p>
+                          <p><strong>Applicable law:</strong> {crime.law}</p>
+                          {crime.punishment ? (
+                            <p><strong>Punishment:</strong> {crime.punishment}</p>
+                          ) : null}
+                          {crime.fine ? (
+                            <p><strong>Fine:</strong> {crime.fine}</p>
+                          ) : null}
+                          <p><strong>What it covers:</strong> {crime.details.covers}</p>
+                          <p><strong>Key provisions:</strong></p>
+                          <ul>
+                            {crime.details.provisions.map((p, i) => (
+                              <li key={i}>{p}</li>
+                            ))}
+                          </ul>
+                          <p><strong>Who it applies to:</strong> {crime.details.appliesTo}</p>
+                        </div>
+                      </details>
+                    ))}
+                  </div>
+                ))}
+              </>
+            );
+          })()}
+
           <h2>Frequently asked questions</h2>
           {c.faqs.map((f) => (
             <div key={f.q}>
@@ -163,3 +207,4 @@ export default function LawCountryPage({ params }) {
     </div>
   );
 }
+
