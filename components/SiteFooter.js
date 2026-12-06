@@ -34,6 +34,7 @@ export default function SiteFooter({ siteName, contactEmail, contactPhone }) {
             <ul>
               <li><Link href="/search">Find a Lawyer</Link></li>
               <li><Link href="/states">Browse by State</Link></li>
+              <li><Link href="/laws">Laws by Country</Link></li>
               <li><Link href="/list-firm">List Your Firm (Free)</Link></li>
               <li><Link href="/blog">Legal Insights</Link></li>
               <li><Link href="/contact">Contact</Link></li>
@@ -56,3 +57,4 @@ export default function SiteFooter({ siteName, contactEmail, contactPhone }) {
     </footer>
   );
 }
+
