@@ -14,7 +14,7 @@ export const metadata = {
   openGraph: {
     images: [
       {
-        url: "https://www.tasdi.foo/og-image.svg",
+        url: "https://www.tasdi.foo/og-image.png",
         width: 1200,
         height: 630,
         alt: "Justice Connect — Find a USA Attorney You Can Trust",
@@ -292,4 +292,5 @@ export default async function Home() {
     </>
   );
 }
+
 
