@@ -114,7 +114,14 @@ export async function generateMetadata({ params }) {
     title,
     description,
     alternates: { canonical },
-    openGraph: { title, description, url: canonical, type: "profile", siteName: "Justice Connect" },
+    openGraph: {
+      title,
+      description,
+      url: canonical,
+      type: "profile",
+      siteName: "Justice Connect",
+      images: [{ url: "https://www.tasdi.foo/og-image.png", width: 1200, height: 630, alt: "Justice Connect \u2014 Find a USA Attorney You Can Trust" }],
+    },
   };
 }
 
@@ -304,3 +311,4 @@ export default async function AttorneyPage({ params }) {
     </>
   );
 }
+
