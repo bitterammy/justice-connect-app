@@ -13,6 +13,7 @@ export const metadata = {
     url: "https://www.tasdi.foo/blog/felony-vs-misdemeanor-whats-the-difference",
     type: "article",
     siteName: "Justice Connect",
+    images: [{ url: "https://www.tasdi.foo/og-image.png", width: 1200, height: 630, alt: "Justice Connect — Find a USA Attorney You Can Trust" }],
   },
 };
 
@@ -235,3 +236,4 @@ export default function FelonyVsMisdemeanorWhatsTheDifferencePage() {
     </div>
   );
 }
+
