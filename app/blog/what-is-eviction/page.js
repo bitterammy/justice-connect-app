@@ -88,7 +88,7 @@ const guideJsonLd = {
           "name": "Does an eviction affect renting again or credit?",
           "acceptedAnswer": {
             "@type": "Answer",
-          <p>An eviction filing or judgment may appear in <strong>tenant-screening reports</strong> future landlords buy, and some treat any filing as negative even if the case was dismissed; a few jurisdictions restrict reporting or allow sealing in defined circumstances. A money judgment or collections balance may also affect <strong>credit</strong>. Check screening and credit reports, dispute inaccuracies, and keep proof of dismissals and payments.</p>
+            "text": "An eviction filing or judgment may appear in tenant-screening reports future landlords buy, and some treat any filing as negative even if the case was dismissed; a few jurisdictions restrict reporting or allow sealing in defined circumstances. A money judgment or collections balance may also affect credit. Check screening and credit reports, dispute inaccuracies, and keep proof of dismissals and payments."
           }
         }
       ]
